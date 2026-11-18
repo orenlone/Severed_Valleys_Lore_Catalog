@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "concept.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "concept" },
+        "concept": {
+          "type": "object",
+          "properties": {
+            "concept_kind": {
+              "type": "string",
+              "enum": ["cosmology", "metaphysical-law", "cultural-practice", "doctrine", "terminology", "historical-topic", "world-rule"]
+            },
+            "definition": { "type": "string", "minLength": 1 },
+            "preferred_term": { "type": "string" },
+            "deprecated_terms": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "scope_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "examples": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "exceptions": { "$ref": "common.schema.json#/$defs/uniqueStrings" }
+          },
+          "required": ["concept_kind", "definition", "preferred_term", "deprecated_terms", "scope_ids", "examples", "exceptions"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["concept"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "story.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "story" },
+        "story": {
+          "type": "object",
+          "properties": {
+            "story_kind": {
+              "type": "string",
+              "enum": ["narrative-thread", "historical-account", "legend", "myth", "prophecy", "campaign-arc"]
+            },
+            "subject_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "concept_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "adventure_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "chronology_notes": { "type": "string" },
+            "narrative_summary": { "type": "string" }
+          },
+          "required": ["story_kind", "subject_ids", "event_ids", "concept_ids", "adventure_ids", "chronology_notes", "narrative_summary"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["story"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

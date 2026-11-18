@@ -1,0 +1,52 @@
+schema_version: 2
+id: relationship.collection-id.stable-slug
+record_type: relationship
+title: Display Title
+aliases: []
+status: draft
+visibility: gm-only
+summary: Precise statement of the relationship.
+collection_ids:
+  - collection-id
+location_ids: []
+area_ids: []
+keywords: []
+tags: []
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+
+relationship_type: member-of
+subject_ids:
+  - npc.collection-id.subject-slug
+object_ids:
+  - faction.collection-id.object-slug
+reciprocal: false
+reciprocal_type: null
+start_event_id: null
+end_event_id: null
+point_of_view_id: null
+epistemic_status: objective
+details: ""
+
+provenance:
+  source_type: operator-authored
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ""
+  source: ""
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations: []
+  notes: ""
+
+publication:
+  intended_game: "None"
+  foundry_targets: []
+
+notes: ""

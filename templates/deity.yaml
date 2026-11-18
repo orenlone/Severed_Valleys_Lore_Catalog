@@ -1,0 +1,51 @@
+schema_version: 2
+id: deity.collection-id.stable-slug
+record_type: deity
+title: Display Title
+aliases: []
+status: draft
+visibility: gm-only
+summary: Concise routing statement for the non-actor deity or patron.
+collection_ids:
+  - collection-id
+location_ids: []
+area_ids: []
+keywords: []
+tags: []
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+
+deity:
+  deity_kind: unknown
+  epithets: []
+  domains: []
+  symbols: []
+  tenets: []
+  associated_faction_ids: []
+  associated_location_ids: []
+  associated_concept_ids: []
+  direct_play_presence: unknown
+  interaction_notes: ""
+
+provenance:
+  source_type: source-extraction
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ""
+  source: ""
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations: []
+  notes: ""
+
+publication:
+  intended_game: "None"
+  foundry_targets: []
+
+notes: ""

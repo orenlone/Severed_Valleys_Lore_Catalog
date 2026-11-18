@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "creature.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "creature" },
+        "identity": {
+          "type": "object",
+          "properties": {
+            "creature_kind": { "type": "string", "enum": ["species", "unique", "variant"] },
+            "parent_creature_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+            "classification": { "type": "string" },
+            "sapience_notes": { "type": "string" },
+            "distinguishing_features": { "$ref": "common.schema.json#/$defs/uniqueStrings" }
+          },
+          "required": ["creature_kind", "parent_creature_id", "classification", "sapience_notes", "distinguishing_features"],
+          "additionalProperties": false
+        },
+        "ecology": {
+          "type": "object",
+          "properties": {
+            "habitat_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "biome_tags": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "diet": { "type": "string" },
+            "behavior": { "type": "string" },
+            "society": { "type": "string" },
+            "corruption_notes": { "type": "string" },
+            "harvested_material_item_ids": { "$ref": "common.schema.json#/$defs/stableIds" }
+          },
+          "required": ["habitat_location_ids", "biome_tags", "diet", "behavior", "society", "corruption_notes", "harvested_material_item_ids"],
+          "additionalProperties": false
+        },
+        "mechanics": {
+          "type": "object",
+          "properties": {
+            "system": { "type": "string" },
+            "dossier_status": { "type": "string", "enum": ["not-started", "draft", "complete"] },
+            "stat_block_references": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "tactical_roles": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "abilities": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "weaknesses": { "$ref": "common.schema.json#/$defs/uniqueStrings" }
+          },
+          "required": ["system", "dossier_status", "stat_block_references", "tactical_roles", "abilities", "weaknesses"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["identity", "ecology", "mechanics"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

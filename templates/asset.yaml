@@ -1,0 +1,55 @@
+schema_version: 2
+id: asset.collection-id.stable-slug
+record_type: asset
+title: Display Title
+aliases: []
+status: draft
+visibility: internal
+summary: What this asset depicts and how it is intended to be used.
+collection_ids:
+  - collection-id
+location_ids: []
+area_ids: []
+keywords: []
+tags: []
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+
+file:
+  path: assets/category/example.png
+  media_type: image/png
+  sha256: ""
+  byte_size: null
+  width: null
+  height: null
+  duration_seconds: null
+
+usage:
+  subject_ids: []
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []
+
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ""
+  source: ""
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations: []
+  notes: ""
+
+publication:
+  intended_game: "None"
+  foundry_targets: []
+
+notes: ""

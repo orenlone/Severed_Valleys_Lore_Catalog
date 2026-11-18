@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "map.schema.json",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/baseRecord"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "map"
+        },
+        "map_data": {
+          "type": "object",
+          "properties": {
+            "backstory": {
+              "type": "string",
+              "description": "Approved backstory belonging to this map record. Preserve locked source wording."
+            },
+            "synopsis": {
+              "type": "string",
+              "description": "Complete supplied map synopsis, retained as map information. Source corrections are identified in notes and operator decisions."
+            },
+            "map_kind": {
+              "type": "string",
+              "enum": [
+                "regional-wireframe",
+                "planar-overview",
+                "tactical-grid",
+                "area-overview",
+                "settlement-map",
+                "dungeon-layout"
+              ]
+            },
+            "areas": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "area_id": {
+                    "$ref": "common.schema.json#/$defs/stableId"
+                  },
+                  "display_number": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "zone": {
+                    "type": "string"
+                  },
+                  "atmosphere": {
+                    "type": "string"
+                  },
+                  "location_ids": {
+                    "$ref": "common.schema.json#/$defs/stableIds"
+                  }
+                },
+                "required": [
+                  "area_id",
+                  "display_number",
+                  "name",
+                  "zone",
+                  "atmosphere",
+                  "location_ids"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "transit_nexus_ids": {
+              "$ref": "common.schema.json#/$defs/stableIds"
+            },
+            "wireframe_ascii": {
+              "type": "string"
+            },
+            "cartographic_notes": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "map_kind",
+            "areas",
+            "transit_nexus_ids",
+            "wireframe_ascii",
+            "cartographic_notes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "map_data"
+      ]
+    }
+  ],
+  "unevaluatedProperties": false
+}

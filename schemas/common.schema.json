@@ -1,0 +1,403 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "$defs": {
+    "stableId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "nullableStableId": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/stableId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "stableIds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/stableId"
+      },
+      "uniqueItems": true
+    },
+    "nonEmptyStableIds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/stableId"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "manuscriptId": {
+      "type": "string",
+      "pattern": "^manuscript\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "nullableManuscriptId": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/manuscriptId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "manuscriptIds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/manuscriptId"
+      },
+      "uniqueItems": true
+    },
+    "localId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+    },
+    "nullableLocalId": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/localId"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "localIds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/localId"
+      },
+      "uniqueItems": true
+    },
+    "uniqueStrings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      },
+      "uniqueItems": true
+    },
+    "sourceReference": {
+      "type": "object",
+      "properties": {
+        "source_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ingestion_batch_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^ingest-[0-9]{8}-[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "evidence_kind": {
+          "type": "string",
+          "enum": [
+            "direct",
+            "inferred",
+            "aggregated",
+            "operator-ruling"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_path",
+        "ingestion_batch_id",
+        "locator",
+        "evidence_kind",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "sourceReferences": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sourceReference"
+      }
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "claim_id": {
+          "$ref": "#/$defs/localId"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "epistemic_status": {
+          "type": "string",
+          "enum": [
+            "objective",
+            "attributed-belief",
+            "rumor",
+            "known-falsehood",
+            "uncertain",
+            "conditional",
+            "alternate-outcome"
+          ]
+        },
+        "asserted_by_ids": {
+          "$ref": "#/$defs/stableIds"
+        },
+        "about_ids": {
+          "$ref": "#/$defs/stableIds"
+        },
+        "truth_record_ids": {
+          "$ref": "#/$defs/stableIds"
+        },
+        "valid_from_event_id": {
+          "$ref": "#/$defs/nullableStableId"
+        },
+        "valid_to_event_id": {
+          "$ref": "#/$defs/nullableStableId"
+        },
+        "condition": {
+          "type": "string"
+        },
+        "source_references": {
+          "$ref": "#/$defs/sourceReferences"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "summary",
+        "epistemic_status",
+        "asserted_by_ids",
+        "about_ids",
+        "truth_record_ids",
+        "valid_from_event_id",
+        "valid_to_event_id",
+        "condition",
+        "source_references",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim"
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "source_paths": {
+          "$ref": "#/$defs/uniqueStrings"
+        },
+        "ingestion_batch_ids": {
+          "$ref": "#/$defs/uniqueStrings"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "created_or_acquired": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ownership_or_license": {
+          "type": "string"
+        },
+        "source_asset_id": {
+          "$ref": "#/$defs/nullableStableId"
+        },
+        "transformations": {
+          "$ref": "#/$defs/uniqueStrings"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_type",
+        "source_paths",
+        "ingestion_batch_ids",
+        "creator",
+        "source",
+        "created_or_acquired",
+        "ownership_or_license",
+        "source_asset_id",
+        "transformations",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "publication": {
+      "type": "object",
+      "properties": {
+        "intended_game": {
+          "type": "string",
+          "enum": [
+            "None"
+          ]
+        },
+        "foundry_targets": {
+          "$ref": "#/$defs/uniqueStrings"
+        }
+      },
+      "required": [
+        "intended_game",
+        "foundry_targets"
+      ],
+      "additionalProperties": false
+    },
+    "baseRecord": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 2
+        },
+        "id": {
+          "$ref": "#/$defs/stableId"
+        },
+        "record_type": {
+          "type": "string",
+          "enum": [
+            "npc",
+            "npc-hireling",
+            "creature",
+            "deity",
+            "location",
+            "faction",
+            "story",
+            "adventure",
+            "encounter",
+            "event",
+            "concept",
+            "item",
+            "asset",
+            "relationship",
+            "map"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "aliases": {
+          "$ref": "#/$defs/uniqueStrings"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "canon",
+            "disputed",
+            "deprecated"
+          ]
+        },
+        "visibility": {
+          "type": "string",
+          "enum": [
+            "public",
+            "player-facing",
+            "gm-only",
+            "internal"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "collection_ids": {
+          "$ref": "#/$defs/uniqueStrings"
+        },
+        "location_ids": {
+          "$ref": "#/$defs/stableIds"
+        },
+        "area_ids": {
+          "$ref": "#/$defs/stableIds"
+        },
+        "keywords": {
+          "$ref": "#/$defs/uniqueStrings"
+        },
+        "tags": {
+          "$ref": "#/$defs/uniqueStrings"
+        },
+        "canon_dependencies": {
+          "$ref": "#/$defs/stableIds"
+        },
+        "related_ids": {
+          "$ref": "#/$defs/stableIds"
+        },
+        "source_manuscripts": {
+          "$ref": "#/$defs/manuscriptIds"
+        },
+        "asset_ids": {
+          "$ref": "#/$defs/stableIds"
+        },
+        "conflict_ids": {
+          "$ref": "#/$defs/uniqueStrings"
+        },
+        "source_references": {
+          "$ref": "#/$defs/sourceReferences"
+        },
+        "claims": {
+          "$ref": "#/$defs/claims"
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        },
+        "publication": {
+          "$ref": "#/$defs/publication"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "record_type",
+        "title",
+        "aliases",
+        "status",
+        "visibility",
+        "summary",
+        "collection_ids",
+        "location_ids",
+        "area_ids",
+        "keywords",
+        "tags",
+        "canon_dependencies",
+        "related_ids",
+        "source_manuscripts",
+        "asset_ids",
+        "conflict_ids",
+        "source_references",
+        "claims",
+        "provenance",
+        "publication",
+        "notes"
+      ]
+    }
+  }
+}

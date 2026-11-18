@@ -1,0 +1,102 @@
+schema_version: 2
+id: adventure.collection-id.stable-slug
+record_type: adventure
+title: Display Title
+aliases: []
+status: draft
+visibility: gm-only
+summary: Concise routing summary of the adventure premise and importance.
+collection_ids:
+  - collection-id
+location_ids: []
+area_ids: []
+keywords: []
+tags: []
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+
+adventure:
+  identity:
+    adventure_kind: one-shot
+    development_stage: seed
+    premise: One-sentence statement of the actionable adventure concept.
+    content_warnings: []
+  play_profile:
+    level_min: null
+    level_max: null
+    party_size_min: null
+    party_size_max: null
+    estimated_hours_min: null
+    estimated_hours_max: null
+    expected_sessions_min: null
+    expected_sessions_max: null
+    play_modes: []
+  grouping:
+    parent_adventure_id: null
+    component_adventure_ids: []
+    ordered_component_adventure_ids: []
+  content_links:
+    npc_ids: []
+    creature_ids: []
+    deity_ids: []
+    faction_ids: []
+    item_ids: []
+    encounter_ids: []
+    event_ids: []
+    concept_ids: []
+  dm_quick_reference:
+    hook: ""
+    primary_objective: ""
+    stakes: ""
+    starting_state: ""
+    prerequisites: []
+    preparation: []
+    rewards: []
+    rules_references: []
+  structure:
+    acts: []
+    scenes: []
+    revelations: []
+    branches: []
+    outcomes: []
+  continuity:
+    reusable_fact_ids: []
+    resulting_event_ids: []
+    temporary_state_notes: []
+    canon_impact_notes: []
+  runnable_manuscript_id: null
+  source_variants: []
+  publication_support:
+    map_asset_ids: []
+    handout_asset_ids: []
+    art_asset_ids: []
+    audio_asset_ids: []
+    snapshot_notes: ""
+  readiness:
+    gate_exceptions: []
+    playtest_evidence: []
+    operator_waiver_notes: ""
+    publication_notes: ""
+
+provenance:
+  source_type: source-extraction
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ""
+  source: ""
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations: []
+  notes: ""
+
+publication:
+  intended_game: "None"
+  foundry_targets: []
+
+notes: ""

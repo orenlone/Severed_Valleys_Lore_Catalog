@@ -1,0 +1,58 @@
+schema_version: 2
+id: event.collection-id.stable-slug
+record_type: event
+title: Display Title
+aliases: []
+status: draft
+visibility: gm-only
+summary: Concise statement of what occurred and why it matters.
+collection_ids:
+  - collection-id
+location_ids: []
+area_ids: []
+keywords: []
+tags: []
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+
+event:
+  time:
+    time_kind: unknown
+    display: ""
+    start: null
+    end: null
+    relative_to_event_ids: []
+    sequence_order: null
+    certainty: unknown
+    notes: ""
+  participant_ids: []
+  faction_ids: []
+  cause_event_ids: []
+  consequence_event_ids: []
+  preceding_event_ids: []
+  following_event_ids: []
+  outcome_of_adventure_id: null
+  details: ""
+
+provenance:
+  source_type: source-extraction
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ""
+  source: ""
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations: []
+  notes: ""
+
+publication:
+  intended_game: "None"
+  foundry_targets: []
+
+notes: ""

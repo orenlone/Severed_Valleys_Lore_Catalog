@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "location-index.schema.json",
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "properties": {
+        "id": { "$ref": "common.schema.json#/$defs/stableId" },
+        "path": { "type": "string", "pattern": "^catalog/locations/.*\\.ya?ml$" },
+        "title": { "type": "string", "minLength": 1 },
+        "aliases": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+        "status": { "type": "string", "enum": ["draft", "canon", "disputed", "deprecated"] },
+        "location_kind": { "type": "string", "enum": ["world", "continent", "region", "area", "location", "point-of-interest", "dungeon", "settlement", "room"] },
+        "parent_location_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+        "area_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+        "ancestor_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+        "child_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+        "contained_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+        "connected_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+        "keywords": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+        "tags": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+        "summary": { "type": "string", "minLength": 1 }
+      },
+      "required": ["id", "path", "title", "aliases", "status", "location_kind", "parent_location_id", "area_ids", "ancestor_location_ids", "child_location_ids", "contained_location_ids", "connected_location_ids", "keywords", "tags", "summary"],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "schema_version": { "const": 2 },
+    "last_updated": { "type": "string" },
+    "locations": { "type": "array", "items": { "$ref": "#/$defs/entry" } }
+  },
+  "required": ["schema_version", "last_updated", "locations"],
+  "additionalProperties": false
+}

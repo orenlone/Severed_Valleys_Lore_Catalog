@@ -1,0 +1,209 @@
+schema_version: 2
+world_id: severed-valleys
+product_id: None
+record_types:
+- npc
+- npc-hireling
+- creature
+- deity
+- location
+- faction
+- story
+- adventure
+- encounter
+- event
+- concept
+- item
+- asset
+- relationship
+- map
+editorial_statuses:
+- draft
+- canon
+- disputed
+- deprecated
+visibility_levels:
+- public
+- player-facing
+- gm-only
+- internal
+collections:
+- id: severed-valleys
+  title: Severed Valleys
+  description: The Severed Valleys setting and campaign continuity.
+geography_kinds:
+- world
+- continent
+- region
+- area
+- location
+- point-of-interest
+- dungeon
+- settlement
+- room
+relationship_types:
+- appears-in
+- causes
+- connected-to
+- contains
+- controls
+- family
+- knows
+- located-in
+- member-of
+- opposed-to
+- owns
+- part-of
+- participates-in
+- resides-in
+- serves
+- succeeds
+- travels-to
+biome_roles:
+- primary
+- secondary
+- hazard
+epistemic_statuses:
+- objective
+- attributed-belief
+- rumor
+- known-falsehood
+- uncertain
+- conditional
+- alternate-outcome
+evidence_kinds:
+- direct
+- inferred
+- aggregated
+- operator-ruling
+source_contribution_types:
+- origin
+- duplicate
+- expansion
+- rewrite
+- alternate
+- conflicting
+source_family_relationships:
+- exact-duplicate
+- formatting-duplicate
+- revision
+- aggregation
+- derivative-rewrite
+- independent-overlap
+- unresolved
+adventure_identity_outcomes:
+- exact-existing-match
+- alias-or-rename
+- expansion
+- rewrite
+- alternate-version
+- distinct-adventure
+- unresolved-candidate
+ingestion_batch_statuses:
+- open
+- blocked
+- complete
+manuscript_roles:
+- source-preservation
+- maintained-lore
+- runnable-adventure
+- supporting-reference
+manuscript_source_modes:
+- original-source
+- content-preserving-normalization
+- editorial-synthesis
+- maintained-prose
+- operator-authored
+adventure_kinds:
+- one-shot
+- multi-session
+- campaign-chapter
+- campaign
+adventure_development_stages:
+- seed
+- outline
+- developed-draft
+- runnable
+- playtested
+- publication-ready
+adventure_play_modes:
+- combat
+- social
+- exploration
+- investigation
+- horror
+- survival
+- travel
+- puzzle
+- dungeon
+- sandbox
+adventure_scene_types:
+- roleplay
+- exploration
+- investigation
+- combat
+- social
+- travel
+- puzzle
+- hazard
+- downtime
+- transition
+- cutscene
+- finale
+- sandbox
+adventure_outcome_kinds:
+- success
+- partial-success
+- failure
+- conditional
+- alternate
+encounter_kinds:
+- combat
+- social
+- exploration
+- investigation
+- hazard
+- puzzle
+- chase
+- travel
+- mixed
+event_time_kinds:
+- absolute
+- relative
+- era
+- sequence
+- unknown
+temporal_certainties:
+- exact
+- approximate
+- disputed
+- unknown
+concept_kinds:
+- cosmology
+- metaphysical-law
+- cultural-practice
+- doctrine
+- terminology
+- historical-topic
+- world-rule
+deity_kinds:
+- deity
+- patron
+- primordial
+- demigod
+- cosmic-power
+- unknown
+deity_play_presence_modes:
+- never
+- indirect-only
+- avatar-only
+- unknown
+story_kinds:
+- narrative-thread
+- historical-account
+- legend
+- myth
+- prophecy
+- campaign-arc
+intended_games:
+- None

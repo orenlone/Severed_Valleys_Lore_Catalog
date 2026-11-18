@@ -1,0 +1,76 @@
+schema_version: 2
+id: faction.severed-valleys.agromancers
+record_type: faction
+title: The Agromancers
+aliases: []
+status: draft
+visibility: gm-only
+summary: A diverse occult tradition of mathematicians, arcanists, philosophers, healers,
+  artists, and other reality-workers who discovered the mathematical structure of
+  consciousness.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- The Agromancers
+tags:
+- faction
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Agromancers
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  faction_kind: occult tradition
+  public_description: A diverse occult tradition of mathematicians, arcanists, philosophers,
+    healers, artists, and other reality-workers who discovered the mathematical structure
+    of consciousness.
+  symbols: []
+organization:
+  leader_ids: []
+  parent_faction_id: null
+  branch_faction_ids: []
+  territory_location_ids: []
+  goals:
+  - Understand and work with consciousness, information, energy, matter, perception,
+    and manifestation.
+  - Restrict Gar De Shah's access across connected realities.
+  doctrines: []
+  methods: []
+  organization_notes: ''

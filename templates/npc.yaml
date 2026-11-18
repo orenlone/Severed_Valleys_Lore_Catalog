@@ -1,0 +1,77 @@
+schema_version: 2
+id: npc.collection-id.stable-slug
+record_type: npc
+title: Display Name
+aliases: []
+status: draft
+visibility: gm-only
+summary: Brief identity, role, and continuity summary.
+collection_ids:
+  - collection-id
+location_ids: []
+area_ids: []
+keywords: []
+tags: []
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+
+identity:
+  pronouns: ""
+  ancestry_or_species: ""
+  species_id: null
+  occupation: ""
+  narrative_roles: []
+  distinguishing_features: []
+
+continuity:
+  current_status: unknown
+  home_location_id: null
+  current_location_id: null
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ""
+
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+
+presentation:
+  personality: ""
+  motivations: []
+  voice_notes: ""
+  appearance: ""
+
+mechanics:
+  system: "None"
+  dossier_status: not-started
+  actor_notes: ""
+  stat_block_ids: []
+
+voice:
+  provider: fish-audio
+  model_id: NA
+
+provenance:
+  source_type: operator-authored
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ""
+  source: ""
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations: []
+  notes: ""
+
+publication:
+  intended_game: "None"
+  foundry_targets: []
+
+notes: ""

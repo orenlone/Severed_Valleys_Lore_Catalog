@@ -1,0 +1,273 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "canon-index.schema.json",
+  "$defs": {
+    "adventureFacets": {
+      "type": "object",
+      "properties": {
+        "adventure_kind": {
+          "type": "string",
+          "enum": [
+            "one-shot",
+            "multi-session",
+            "campaign-chapter",
+            "campaign"
+          ]
+        },
+        "development_stage": {
+          "type": "string",
+          "enum": [
+            "seed",
+            "outline",
+            "developed-draft",
+            "runnable",
+            "playtested",
+            "publication-ready"
+          ]
+        },
+        "level_min": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "level_max": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "estimated_hours_min": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "estimated_hours_max": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "play_modes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "combat",
+              "social",
+              "exploration",
+              "investigation",
+              "horror",
+              "survival",
+              "travel",
+              "puzzle",
+              "dungeon",
+              "sandbox"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "faction_ids": {
+          "$ref": "common.schema.json#/$defs/stableIds"
+        },
+        "deity_ids": {
+          "$ref": "common.schema.json#/$defs/stableIds"
+        },
+        "participant_ids": {
+          "$ref": "common.schema.json#/$defs/stableIds"
+        },
+        "parent_adventure_id": {
+          "$ref": "common.schema.json#/$defs/nullableStableId"
+        },
+        "component_adventure_ids": {
+          "$ref": "common.schema.json#/$defs/stableIds"
+        }
+      },
+      "required": [
+        "adventure_kind",
+        "development_stage",
+        "level_min",
+        "level_max",
+        "estimated_hours_min",
+        "estimated_hours_max",
+        "play_modes",
+        "faction_ids",
+        "deity_ids",
+        "participant_ids",
+        "parent_adventure_id",
+        "component_adventure_ids"
+      ],
+      "additionalProperties": false
+    },
+    "entry": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^catalog/.*\\.ya?ml$"
+        },
+        "record_type": {
+          "type": "string",
+          "enum": [
+            "npc",
+            "npc-hireling",
+            "creature",
+            "deity",
+            "location",
+            "faction",
+            "story",
+            "adventure",
+            "encounter",
+            "event",
+            "concept",
+            "item",
+            "asset",
+            "relationship",
+            "map"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aliases": {
+          "$ref": "common.schema.json#/$defs/uniqueStrings"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "canon",
+            "disputed",
+            "deprecated"
+          ]
+        },
+        "collection_ids": {
+          "$ref": "common.schema.json#/$defs/uniqueStrings"
+        },
+        "location_ids": {
+          "$ref": "common.schema.json#/$defs/stableIds"
+        },
+        "area_ids": {
+          "$ref": "common.schema.json#/$defs/stableIds"
+        },
+        "keywords": {
+          "$ref": "common.schema.json#/$defs/uniqueStrings"
+        },
+        "tags": {
+          "$ref": "common.schema.json#/$defs/uniqueStrings"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adventure_facets": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/adventureFacets"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "record_type",
+        "title",
+        "aliases",
+        "status",
+        "collection_ids",
+        "location_ids",
+        "area_ids",
+        "keywords",
+        "tags",
+        "summary",
+        "adventure_facets"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "repository": {
+      "const": "Severed_Valleys_Lore_Catalog"
+    },
+    "repository_role": {
+      "const": "authoritative Severed Valleys world-information library"
+    },
+    "world_id": {
+      "const": "severed-valleys"
+    },
+    "primary_collection_id": {
+      "const": "severed-valleys"
+    },
+    "product_id": {
+      "const": "None"
+    },
+    "intended_games": {
+      "type": "array",
+      "items": {
+        "const": "None"
+      }
+    },
+    "game": {
+      "const": "None"
+    },
+    "runtime_target": {
+      "const": "None"
+    },
+    "publication_target": {
+      "const": "None"
+    },
+    "handoff_target": {
+      "const": "None"
+    },
+    "consumer_relationship": {
+      "const": "None"
+    },
+    "last_updated": {
+      "type": "string"
+    },
+    "mandatory_context": {
+      "$ref": "common.schema.json#/$defs/uniqueStrings"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "repository",
+    "repository_role",
+    "world_id",
+    "primary_collection_id",
+    "product_id",
+    "intended_games",
+    "game",
+    "runtime_target",
+    "publication_target",
+    "handoff_target",
+    "consumer_relationship",
+    "last_updated",
+    "mandatory_context",
+    "records"
+  ],
+  "additionalProperties": false
+}

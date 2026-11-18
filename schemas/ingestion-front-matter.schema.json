@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ingestion-front-matter.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": { "const": 2 },
+    "batch_id": { "type": "string", "pattern": "^ingest-[0-9]{8}-[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "status": { "type": "string", "enum": ["open", "blocked", "complete"] },
+    "source_root": { "type": "string", "minLength": 1 },
+    "scope": { "type": "string", "minLength": 1 },
+    "protected_source_paths": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+    "started_on": { "type": "string" },
+    "completed_on": { "type": ["string", "null"] }
+  },
+  "required": ["schema_version", "batch_id", "status", "source_root", "scope", "protected_source_paths", "started_on", "completed_on"],
+  "additionalProperties": false
+}

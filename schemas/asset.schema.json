@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "asset.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "asset" },
+        "file": {
+          "type": "object",
+          "properties": {
+            "path": { "type": "string", "pattern": "^assets/" },
+            "media_type": { "type": "string", "minLength": 3 },
+            "sha256": { "type": "string", "pattern": "^$|^[a-fA-F0-9]{64}$" },
+            "byte_size": { "type": ["integer", "null"], "minimum": 0 },
+            "width": { "type": ["integer", "null"], "minimum": 1 },
+            "height": { "type": ["integer", "null"], "minimum": 1 },
+            "duration_seconds": { "type": ["number", "null"], "minimum": 0 }
+          },
+          "required": ["path", "media_type", "sha256", "byte_size", "width", "height", "duration_seconds"],
+          "additionalProperties": false
+        },
+        "usage": {
+          "type": "object",
+          "properties": {
+            "subject_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "manuscript_ids": { "$ref": "common.schema.json#/$defs/manuscriptIds" },
+            "allowed_transformations": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "publication_restrictions": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "derivative_asset_ids": { "$ref": "common.schema.json#/$defs/stableIds" }
+          },
+          "required": ["subject_ids", "manuscript_ids", "allowed_transformations", "publication_restrictions", "derivative_asset_ids"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["file", "usage"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

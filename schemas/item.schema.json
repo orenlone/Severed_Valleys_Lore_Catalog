@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "item.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "item" },
+        "item": {
+          "type": "object",
+          "properties": {
+            "identity": {
+              "type": "object",
+              "properties": {
+                "item_kind": { "type": "string" },
+                "unique": { "type": "boolean" },
+                "rarity_or_significance": { "type": "string" },
+                "creator_ids": { "$ref": "common.schema.json#/$defs/stableIds" }
+              },
+              "required": ["item_kind", "unique", "rarity_or_significance", "creator_ids"],
+              "additionalProperties": false
+            },
+            "ownership": {
+              "type": "object",
+              "properties": {
+                "current_owner_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "current_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "relationship_ids": { "$ref": "common.schema.json#/$defs/stableIds" }
+              },
+              "required": ["current_owner_ids", "current_location_ids", "relationship_ids"],
+              "additionalProperties": false
+            },
+            "history": {
+              "type": "object",
+              "properties": {
+                "event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "history_notes": { "type": "string" }
+              },
+              "required": ["event_ids", "history_notes"],
+              "additionalProperties": false
+            },
+            "mechanics": {
+              "type": "object",
+              "properties": {
+                "system": { "type": "string" },
+                "rules_references": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+                "mechanics_notes": { "type": "string" }
+              },
+              "required": ["system", "rules_references", "mechanics_notes"],
+              "additionalProperties": false
+            },
+            "adventure_functions": { "$ref": "common.schema.json#/$defs/uniqueStrings" }
+          },
+          "required": ["identity", "ownership", "history", "mechanics", "adventure_functions"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["item"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

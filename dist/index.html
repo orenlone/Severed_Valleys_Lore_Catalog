@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Severed Valleys Catalog Search</title>
+  <meta name="description" content="Offline search and filtering for the Severed Valleys lore catalog.">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./catalog-data.js"></script>
+  <script defer src="./markdown.js"></script>
+  <script defer src="./app.js?v=20261026-direct-hub-link"></script>
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to results</a>
+
+  <header class="masthead">
+    <div>
+      <a href="../../Main_Hub/index.html" class="main-hub-link" id="main-hub-nav-button" title="Return to Main Hub">
+        <span class="hub-arrow">⟵</span>
+        <span class="hub-icon">🏰</span>
+        <span class="hub-text">Main Hub</span>
+      </a>
+      <p class="eyebrow">Severed Valleys</p>
+      <h1>Lore Catalog Search</h1>
+      <p class="lede">Search the maintained catalog, follow its relationships, and open complete human-readable record sheets.</p>
+    </div>
+    <div class="catalog-stamp" aria-label="Catalog snapshot information">
+      <span id="record-total">— records</span>
+      <span id="source-date">Index date —</span>
+      <span id="catalog-revision">Revision —</span>
+      <span class="offline-mark">Offline · read only</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-panel" id="search-panel" aria-labelledby="search-heading">
+      <div class="search-copy">
+        <p class="section-label" id="search-heading">Search everything</p>
+        <label class="search-box" for="search-input">
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" autocomplete="off" spellcheck="false"
+            placeholder="Try an NPC, location, creature, faction, deity, tag, or stable ID…">
+        </label>
+        <p class="search-help">All words must match. Use Top-tier location for regional boundaries and Specific location for an exact place.</p>
+      </div>
+      <div class="search-actions">
+        <button class="button" id="clear-filters" type="button">Clear filters</button>
+      </div>
+    </section>
+
+    <div class="workspace" id="search-workspace">
+      <aside class="filters" aria-label="Search filters">
+        <div class="filter-heading">
+          <div>
+            <p class="section-label">Refine</p>
+            <h2>Filters</h2>
+          </div>
+          <span id="active-filter-count" class="filter-count" aria-live="polite">0 active</span>
+        </div>
+
+        <details open>
+          <summary>Record type</summary>
+          <div class="check-list" id="type-filters"></div>
+        </details>
+
+        <details>
+          <summary>Editorial status</summary>
+          <div class="check-list" id="status-filters"></div>
+        </details>
+
+        <details open>
+          <summary>Token assets</summary>
+          <div class="check-list">
+            <label class="check-option" title="Record is a rendered token asset or is an NPC/creature with a linked rendered token image.">
+              <input id="rendered-token-filter" type="checkbox">
+              <span>Has rendered token</span>
+              <span class="option-count" id="rendered-token-count">—</span>
+            </label>
+          </div>
+        </details>
+
+        <div class="select-filters">
+          <label for="area-filter">Top-tier location</label>
+          <select id="area-filter">
+            <option value="">Any location tier</option>
+            <option value="location.severed-valleys.blackwood-basin">Blackwood Basin</option>
+            <option value="location.severed-valleys.reliquary-road">Reliquary Road</option>
+            <option value="location.severed-valleys.unassigned">Unassigned</option>
+          </select>
+
+          <label for="location-filter">Specific location / site</label>
+          <select id="location-filter">
+            <option value="">Any specific location</option>
+          </select>
+
+          <label for="faction-filter">Associated faction</label>
+          <select id="faction-filter">
+            <option value="">Any faction</option>
+          </select>
+
+          <label for="deity-filter">Associated deity</label>
+          <select id="deity-filter">
+            <option value="">Any deity</option>
+          </select>
+        </div>
+      </aside>
+
+      <section class="results-panel" id="results" aria-labelledby="results-heading">
+        <div class="results-toolbar">
+          <div>
+            <p class="section-label">Matches</p>
+            <h2 id="results-heading"><span id="result-count">0</span> results</h2>
+            <p class="showing-count" id="showing-count" aria-live="polite">Showing 0 of 0</p>
+          </div>
+          <label class="sort-control" for="sort-order">
+            Sort
+            <select id="sort-order">
+              <option value="relevance">Best match</option>
+              <option value="title">Title A–Z</option>
+              <option value="type">Record type</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="active-filters" class="active-filters" aria-live="polite"></div>
+        <div id="result-list" class="result-list"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <p class="empty-symbol" aria-hidden="true">∅</p>
+          <h3>No records match</h3>
+          <p>Try fewer filters, a broader term, or the stable ID of a known record.</p>
+          <button class="button" id="empty-clear" type="button">Clear filters</button>
+        </div>
+        <button class="button load-more" id="load-more" type="button" hidden>Show more results</button>
+      </section>
+    </div>
+
+    <article class="detail-view" id="detail-view" aria-labelledby="detail-title" hidden>
+      <nav class="detail-nav" aria-label="Record navigation">
+        <button class="back-link" id="detail-back" type="button">← Back to results</button>
+        <span id="detail-position" class="detail-position"></span>
+      </nav>
+
+      <header class="detail-header">
+        <div class="detail-heading">
+          <div class="badges" id="detail-badges"></div>
+          <h2 id="detail-title" tabindex="-1"></h2>
+          <p class="detail-id" id="detail-id"></p>
+          <p class="detail-summary" id="detail-summary"></p>
+        </div>
+        <div class="detail-actions">
+          <a class="button secondary" id="detail-yaml" target="_blank" rel="noopener">Open YAML</a>
+          <button class="button secondary" id="copy-id" type="button">Copy ID</button>
+          <button class="button" id="copy-link" type="button">Copy record link</button>
+          <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+        </div>
+      </header>
+
+      <div class="detail-layout">
+        <div class="detail-main" id="detail-main"></div>
+        <aside class="detail-sidebar" id="detail-sidebar" aria-label="Record at a glance"></aside>
+      </div>
+    </article>
+
+    <article class="detail-view manuscript-view" id="manuscript-view" aria-labelledby="manuscript-title" hidden>
+      <nav class="detail-nav" aria-label="Manuscript navigation">
+        <button class="back-link" id="manuscript-back" type="button">← Back to record</button>
+        <span class="detail-position">Source manuscript viewer</span>
+      </nav>
+
+      <header class="detail-header manuscript-header">
+        <div class="detail-heading">
+          <div class="badges" id="manuscript-badges"></div>
+          <h2 id="manuscript-title" tabindex="-1"></h2>
+          <p class="detail-id" id="manuscript-id"></p>
+          <p class="detail-summary" id="manuscript-summary">Rendered from the maintained Markdown source. The source file remains authoritative.</p>
+        </div>
+        <div class="detail-actions">
+          <a class="button secondary" id="manuscript-raw" target="_blank" rel="noopener">Open raw Markdown</a>
+          <button class="button" id="copy-manuscript-link" type="button">Copy document link</button>
+          <span class="copy-feedback" id="manuscript-copy-feedback" role="status" aria-live="polite"></span>
+        </div>
+      </header>
+
+      <div class="detail-layout manuscript-layout">
+        <div class="manuscript-document" id="manuscript-content"></div>
+        <aside class="detail-sidebar manuscript-sidebar" id="manuscript-sidebar" aria-label="Manuscript context and contents"></aside>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>This page is a derived read-only view. YAML catalog records remain the authoring authority.</p>
+    <p id="snapshot-source"></p>
+  </footer>
+
+  <template id="result-template">
+    <article class="result-card">
+      <div class="result-topline">
+        <div class="badges"></div>
+        <a class="source-link" target="_blank" rel="noopener">Open YAML</a>
+      </div>
+      <h3><a class="result-title"></a></h3>
+      <p class="result-id"></p>
+      <p class="result-summary"></p>
+      <div class="result-facets"></div>
+      <div class="result-links"></div>
+    </article>
+  </template>
+
+  <template id="badge-template">
+    <span class="badge"></span>
+  </template>
+
+  <noscript>
+    <div class="fatal-error">This search page requires JavaScript, which is normally enabled by default in modern browsers.</div>
+  </noscript>
+</body>
+</html>

@@ -1,0 +1,372 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "adventure.schema.json",
+  "$defs": {
+    "act": {
+      "type": "object",
+      "properties": {
+        "act_id": { "$ref": "common.schema.json#/$defs/localId" },
+        "title": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string" },
+        "scene_ids": { "$ref": "common.schema.json#/$defs/localIds" }
+      },
+      "required": ["act_id", "title", "summary", "scene_ids"],
+      "additionalProperties": false
+    },
+    "scene": {
+      "type": "object",
+      "properties": {
+        "scene_id": { "$ref": "common.schema.json#/$defs/localId" },
+        "title": { "type": "string", "minLength": 1 },
+        "scene_type": {
+          "type": "string",
+          "enum": [
+            "roleplay",
+            "exploration",
+            "investigation",
+            "combat",
+            "social",
+            "travel",
+            "puzzle",
+            "hazard",
+            "downtime",
+            "transition",
+            "cutscene",
+            "finale",
+            "sandbox"
+          ]
+        },
+        "objective": { "type": "string" },
+        "location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+        "participant_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+        "encounter_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+        "prerequisite_scene_ids": { "$ref": "common.schema.json#/$defs/localIds" },
+        "revelation_ids": { "$ref": "common.schema.json#/$defs/localIds" },
+        "outcome_ids": { "$ref": "common.schema.json#/$defs/localIds" },
+        "optional": { "type": "boolean" },
+        "manuscript_anchor": { "type": "string" },
+        "source_references": { "$ref": "common.schema.json#/$defs/sourceReferences" },
+        "notes": { "type": "string" }
+      },
+      "required": [
+        "scene_id",
+        "title",
+        "scene_type",
+        "objective",
+        "location_ids",
+        "participant_ids",
+        "encounter_ids",
+        "prerequisite_scene_ids",
+        "revelation_ids",
+        "outcome_ids",
+        "optional",
+        "manuscript_anchor",
+        "source_references",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "revelation": {
+      "type": "object",
+      "properties": {
+        "revelation_id": { "$ref": "common.schema.json#/$defs/localId" },
+        "summary": { "type": "string", "minLength": 1 },
+        "epistemic_status": {
+          "type": "string",
+          "enum": [
+            "objective",
+            "attributed-belief",
+            "rumor",
+            "known-falsehood",
+            "uncertain",
+            "conditional",
+            "alternate-outcome"
+          ]
+        },
+        "about_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+        "available_in_scene_ids": { "$ref": "common.schema.json#/$defs/localIds" },
+        "prerequisite_revelation_ids": { "$ref": "common.schema.json#/$defs/localIds" },
+        "player_facing": { "type": "boolean" },
+        "source_references": { "$ref": "common.schema.json#/$defs/sourceReferences" },
+        "notes": { "type": "string" }
+      },
+      "required": [
+        "revelation_id",
+        "summary",
+        "epistemic_status",
+        "about_ids",
+        "available_in_scene_ids",
+        "prerequisite_revelation_ids",
+        "player_facing",
+        "source_references",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "branch": {
+      "type": "object",
+      "properties": {
+        "branch_id": { "$ref": "common.schema.json#/$defs/localId" },
+        "from_scene_id": { "$ref": "common.schema.json#/$defs/localId" },
+        "trigger": { "type": "string", "minLength": 1 },
+        "to_scene_ids": { "$ref": "common.schema.json#/$defs/localIds" },
+        "outcome_ids": { "$ref": "common.schema.json#/$defs/localIds" },
+        "optional": { "type": "boolean" },
+        "notes": { "type": "string" }
+      },
+      "required": [
+        "branch_id",
+        "from_scene_id",
+        "trigger",
+        "to_scene_ids",
+        "outcome_ids",
+        "optional",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "outcome": {
+      "type": "object",
+      "properties": {
+        "outcome_id": { "$ref": "common.schema.json#/$defs/localId" },
+        "outcome_kind": {
+          "type": "string",
+          "enum": ["success", "partial-success", "failure", "conditional", "alternate"]
+        },
+        "summary": { "type": "string", "minLength": 1 },
+        "condition": { "type": "string" },
+        "affects_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+        "next_scene_ids": { "$ref": "common.schema.json#/$defs/localIds" },
+        "canon_promotion_required": { "type": "boolean" },
+        "claims": { "$ref": "common.schema.json#/$defs/claims" },
+        "source_references": { "$ref": "common.schema.json#/$defs/sourceReferences" },
+        "notes": { "type": "string" }
+      },
+      "required": [
+        "outcome_id",
+        "outcome_kind",
+        "summary",
+        "condition",
+        "affects_ids",
+        "next_scene_ids",
+        "canon_promotion_required",
+        "claims",
+        "source_references",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "sourceVariant": {
+      "type": "object",
+      "properties": {
+        "contribution_type": {
+          "type": "string",
+          "enum": ["origin", "duplicate", "expansion", "rewrite", "alternate", "conflicting"]
+        },
+        "source_title": { "type": "string" },
+        "sha256": { "type": "string", "pattern": "^$|^[a-fA-F0-9]{64}$" },
+        "source_reference": { "$ref": "common.schema.json#/$defs/sourceReference" },
+        "notes": { "type": "string" }
+      },
+      "required": ["contribution_type", "source_title", "sha256", "source_reference", "notes"],
+      "additionalProperties": false
+    }
+  },
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "adventure" },
+        "adventure": {
+          "type": "object",
+          "properties": {
+            "identity": {
+              "type": "object",
+              "properties": {
+                "adventure_kind": {
+                  "type": "string",
+                  "enum": ["one-shot", "multi-session", "campaign-chapter", "campaign"]
+                },
+                "development_stage": {
+                  "type": "string",
+                  "enum": ["seed", "outline", "developed-draft", "runnable", "playtested", "publication-ready"]
+                },
+                "premise": { "type": "string", "minLength": 1 },
+                "content_warnings": { "$ref": "common.schema.json#/$defs/uniqueStrings" }
+              },
+              "required": ["adventure_kind", "development_stage", "premise", "content_warnings"],
+              "additionalProperties": false
+            },
+            "play_profile": {
+              "type": "object",
+              "properties": {
+                "level_min": { "type": ["integer", "null"], "minimum": 1 },
+                "level_max": { "type": ["integer", "null"], "minimum": 1 },
+                "party_size_min": { "type": ["integer", "null"], "minimum": 1 },
+                "party_size_max": { "type": ["integer", "null"], "minimum": 1 },
+                "estimated_hours_min": { "type": ["number", "null"], "minimum": 0 },
+                "estimated_hours_max": { "type": ["number", "null"], "minimum": 0 },
+                "expected_sessions_min": { "type": ["integer", "null"], "minimum": 1 },
+                "expected_sessions_max": { "type": ["integer", "null"], "minimum": 1 },
+                "play_modes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "combat",
+                      "social",
+                      "exploration",
+                      "investigation",
+                      "horror",
+                      "survival",
+                      "travel",
+                      "puzzle",
+                      "dungeon",
+                      "sandbox"
+                    ]
+                  },
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "level_min",
+                "level_max",
+                "party_size_min",
+                "party_size_max",
+                "estimated_hours_min",
+                "estimated_hours_max",
+                "expected_sessions_min",
+                "expected_sessions_max",
+                "play_modes"
+              ],
+              "additionalProperties": false
+            },
+            "grouping": {
+              "type": "object",
+              "properties": {
+                "parent_adventure_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+                "component_adventure_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "ordered_component_adventure_ids": { "$ref": "common.schema.json#/$defs/stableIds" }
+              },
+              "required": ["parent_adventure_id", "component_adventure_ids", "ordered_component_adventure_ids"],
+              "additionalProperties": false
+            },
+            "content_links": {
+              "type": "object",
+              "properties": {
+                "npc_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "creature_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "deity_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "faction_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "item_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "encounter_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "concept_ids": { "$ref": "common.schema.json#/$defs/stableIds" }
+              },
+              "required": [
+                "npc_ids",
+                "creature_ids",
+                "deity_ids",
+                "faction_ids",
+                "item_ids",
+                "encounter_ids",
+                "event_ids",
+                "concept_ids"
+              ],
+              "additionalProperties": false
+            },
+            "dm_quick_reference": {
+              "type": "object",
+              "properties": {
+                "hook": { "type": "string" },
+                "primary_objective": { "type": "string" },
+                "stakes": { "type": "string" },
+                "starting_state": { "type": "string" },
+                "prerequisites": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+                "preparation": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+                "rewards": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+                "rules_references": { "$ref": "common.schema.json#/$defs/uniqueStrings" }
+              },
+              "required": [
+                "hook",
+                "primary_objective",
+                "stakes",
+                "starting_state",
+                "prerequisites",
+                "preparation",
+                "rewards",
+                "rules_references"
+              ],
+              "additionalProperties": false
+            },
+            "structure": {
+              "type": "object",
+              "properties": {
+                "acts": { "type": "array", "items": { "$ref": "#/$defs/act" } },
+                "scenes": { "type": "array", "items": { "$ref": "#/$defs/scene" } },
+                "revelations": { "type": "array", "items": { "$ref": "#/$defs/revelation" } },
+                "branches": { "type": "array", "items": { "$ref": "#/$defs/branch" } },
+                "outcomes": { "type": "array", "items": { "$ref": "#/$defs/outcome" } }
+              },
+              "required": ["acts", "scenes", "revelations", "branches", "outcomes"],
+              "additionalProperties": false
+            },
+            "continuity": {
+              "type": "object",
+              "properties": {
+                "reusable_fact_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "resulting_event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "temporary_state_notes": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+                "canon_impact_notes": { "$ref": "common.schema.json#/$defs/uniqueStrings" }
+              },
+              "required": ["reusable_fact_ids", "resulting_event_ids", "temporary_state_notes", "canon_impact_notes"],
+              "additionalProperties": false
+            },
+            "runnable_manuscript_id": { "$ref": "common.schema.json#/$defs/nullableManuscriptId" },
+            "source_variants": { "type": "array", "items": { "$ref": "#/$defs/sourceVariant" } },
+            "publication_support": {
+              "type": "object",
+              "properties": {
+                "map_asset_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "handout_asset_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "art_asset_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "audio_asset_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "snapshot_notes": { "type": "string" }
+              },
+              "required": ["map_asset_ids", "handout_asset_ids", "art_asset_ids", "audio_asset_ids", "snapshot_notes"],
+              "additionalProperties": false
+            },
+            "readiness": {
+              "type": "object",
+              "properties": {
+                "gate_exceptions": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+                "playtest_evidence": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+                "operator_waiver_notes": { "type": "string" },
+                "publication_notes": { "type": "string" }
+              },
+              "required": ["gate_exceptions", "playtest_evidence", "operator_waiver_notes", "publication_notes"],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "identity",
+            "play_profile",
+            "grouping",
+            "content_links",
+            "dm_quick_reference",
+            "structure",
+            "continuity",
+            "runnable_manuscript_id",
+            "source_variants",
+            "publication_support",
+            "readiness"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": ["adventure"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

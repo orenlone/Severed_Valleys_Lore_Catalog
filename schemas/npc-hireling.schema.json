@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "npc-hireling.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "npc-hireling" },
+        "identity": {
+          "type": "object",
+          "properties": {
+            "pronouns": { "type": "string" },
+            "ancestry_or_species": { "type": "string" },
+            "species_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+            "occupation": { "type": "string" },
+            "narrative_roles": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "distinguishing_features": { "$ref": "common.schema.json#/$defs/uniqueStrings" }
+          },
+          "required": ["pronouns", "ancestry_or_species", "species_id", "occupation", "narrative_roles", "distinguishing_features"],
+          "additionalProperties": false
+        },
+        "continuity": {
+          "type": "object",
+          "properties": {
+            "current_status": { "type": "string" },
+            "home_location_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+            "current_location_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+            "faction_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "relationship_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "chronology_notes": { "type": "string" }
+          },
+          "required": ["current_status", "home_location_id", "current_location_id", "faction_ids", "relationship_ids", "event_ids", "chronology_notes"],
+          "additionalProperties": false
+        },
+        "knowledge": {
+          "type": "object",
+          "properties": {
+            "public_facts": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "gm_only_facts": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "secrets": { "$ref": "common.schema.json#/$defs/uniqueStrings" }
+          },
+          "required": ["public_facts", "gm_only_facts", "secrets"],
+          "additionalProperties": false
+        },
+        "presentation": {
+          "type": "object",
+          "properties": {
+            "personality": { "type": "string" },
+            "motivations": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "voice_notes": { "type": "string" },
+            "appearance": { "type": "string" }
+          },
+          "required": ["personality", "motivations", "voice_notes", "appearance"],
+          "additionalProperties": false
+        },
+        "mechanics": {
+          "type": "object",
+          "properties": {
+            "system": { "type": "string" },
+            "dossier_status": { "type": "string", "enum": ["not-started", "draft", "complete"] },
+            "actor_notes": { "type": "string" },
+            "stat_block_ids": { "$ref": "common.schema.json#/$defs/stableIds" }
+          },
+          "required": ["system", "dossier_status", "actor_notes", "stat_block_ids"],
+          "additionalProperties": false
+        },
+        "voice": {
+          "type": "object",
+          "properties": {
+            "provider": { "type": "string" },
+            "model_id": { "type": "string" },
+            "character_voice_name": { "type": "string" }
+          },
+          "required": ["model_id"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["identity", "continuity", "knowledge", "presentation", "mechanics", "voice"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

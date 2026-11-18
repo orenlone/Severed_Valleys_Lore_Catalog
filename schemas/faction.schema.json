@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "faction.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "faction" },
+        "identity": {
+          "type": "object",
+          "properties": {
+            "faction_kind": { "type": "string" },
+            "public_description": { "type": "string" },
+            "symbols": { "$ref": "common.schema.json#/$defs/uniqueStrings" }
+          },
+          "required": ["faction_kind", "public_description", "symbols"],
+          "additionalProperties": false
+        },
+        "organization": {
+          "type": "object",
+          "properties": {
+            "leader_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "parent_faction_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+            "branch_faction_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "territory_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "goals": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "doctrines": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "methods": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "organization_notes": { "type": "string" }
+          },
+          "required": ["leader_ids", "parent_faction_id", "branch_faction_ids", "territory_location_ids", "goals", "doctrines", "methods", "organization_notes"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["identity", "organization"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

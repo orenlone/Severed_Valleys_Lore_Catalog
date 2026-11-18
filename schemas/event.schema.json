@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "event" },
+        "event": {
+          "type": "object",
+          "properties": {
+            "time": {
+              "type": "object",
+              "properties": {
+                "time_kind": { "type": "string", "enum": ["absolute", "relative", "era", "sequence", "unknown"] },
+                "display": { "type": "string" },
+                "start": { "type": ["string", "null"] },
+                "end": { "type": ["string", "null"] },
+                "relative_to_event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "sequence_order": { "type": ["integer", "null"] },
+                "certainty": { "type": "string", "enum": ["exact", "approximate", "disputed", "unknown"] },
+                "notes": { "type": "string" }
+              },
+              "required": ["time_kind", "display", "start", "end", "relative_to_event_ids", "sequence_order", "certainty", "notes"],
+              "additionalProperties": false
+            },
+            "participant_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "faction_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "cause_event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "consequence_event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "preceding_event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "following_event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "outcome_of_adventure_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+            "details": { "type": "string" }
+          },
+          "required": [
+            "time",
+            "participant_ids",
+            "faction_ids",
+            "cause_event_ids",
+            "consequence_event_ids",
+            "preceding_event_ids",
+            "following_event_ids",
+            "outcome_of_adventure_id",
+            "details"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": ["event"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

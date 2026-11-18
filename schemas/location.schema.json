@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "location.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "location" },
+        "geography": {
+          "type": "object",
+          "properties": {
+            "location_kind": {
+              "type": "string",
+              "enum": ["world", "continent", "region", "area", "location", "point-of-interest", "dungeon", "settlement", "room"]
+            },
+            "parent_location_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+            "child_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "contained_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "connected_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "biomes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": "string", "minLength": 1 },
+                  "role": { "type": "string", "enum": ["primary", "secondary", "hazard"] },
+                  "notes": { "type": "string" }
+                },
+                "required": ["name", "role", "notes"],
+                "additionalProperties": false
+              }
+            },
+            "access_notes": { "type": "string" },
+            "spatial_notes": { "type": "string" }
+          },
+          "required": ["location_kind", "parent_location_id", "child_location_ids", "contained_location_ids", "connected_location_ids", "biomes", "access_notes", "spatial_notes"],
+          "additionalProperties": false
+        },
+        "population": {
+          "type": "object",
+          "properties": {
+            "resident_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "creature_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "faction_ids": { "$ref": "common.schema.json#/$defs/stableIds" }
+          },
+          "required": ["resident_ids", "creature_ids", "faction_ids"],
+          "additionalProperties": false
+        },
+        "story_links": {
+          "type": "object",
+          "properties": {
+            "story_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "adventure_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "encounter_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "event_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "concept_ids": { "$ref": "common.schema.json#/$defs/stableIds" }
+          },
+          "required": ["story_ids", "adventure_ids", "encounter_ids", "event_ids", "concept_ids"],
+          "additionalProperties": false
+        },
+        "maps": {
+          "type": "object",
+          "properties": {
+            "primary_map_asset_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+            "other_map_asset_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "map_revision_notes": { "type": "string" }
+          },
+          "required": ["primary_map_asset_id", "other_map_asset_ids", "map_revision_notes"],
+          "additionalProperties": false
+        },
+        "current_condition": {
+          "type": "object",
+          "properties": {
+            "summary": { "type": "string" },
+            "effective_from_event_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+            "source_references": { "$ref": "common.schema.json#/$defs/sourceReferences" },
+            "notes": { "type": "string" }
+          },
+          "required": ["summary", "effective_from_event_id", "source_references", "notes"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["geography", "population", "story_links", "maps", "current_condition"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

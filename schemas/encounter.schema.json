@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "encounter.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "encounter" },
+        "encounter": {
+          "type": "object",
+          "properties": {
+            "encounter_kind": {
+              "type": "string",
+              "enum": ["combat", "social", "exploration", "investigation", "hazard", "puzzle", "chase", "travel", "mixed"]
+            },
+            "reusable": { "type": "boolean" },
+            "adventure_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "scene_references": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "participant_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "objectives": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "setup": { "type": "string" },
+            "triggers": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "difficulty_notes": { "type": "string" },
+            "tactics_or_procedure": { "type": "string" },
+            "resolution": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "rewards": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "consequences": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "rules_references": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "mechanics": {
+              "type": "object",
+              "properties": {
+                "system": { "type": "string" },
+                "stat_block_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+                "hazard_or_dc_notes": { "type": "string" }
+              },
+              "required": ["system", "stat_block_ids", "hazard_or_dc_notes"],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "encounter_kind",
+            "reusable",
+            "adventure_ids",
+            "scene_references",
+            "participant_ids",
+            "objectives",
+            "setup",
+            "triggers",
+            "difficulty_notes",
+            "tactics_or_procedure",
+            "resolution",
+            "rewards",
+            "consequences",
+            "rules_references",
+            "mechanics"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": ["encounter"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

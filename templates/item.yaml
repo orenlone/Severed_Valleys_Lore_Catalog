@@ -1,0 +1,58 @@
+schema_version: 2
+id: item.collection-id.stable-slug
+record_type: item
+title: Display Title
+aliases: []
+status: draft
+visibility: gm-only
+summary: Concise identity, history, and use summary.
+collection_ids:
+  - collection-id
+location_ids: []
+area_ids: []
+keywords: []
+tags: []
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+
+item:
+  identity:
+    item_kind: ""
+    unique: false
+    rarity_or_significance: ""
+    creator_ids: []
+  ownership:
+    current_owner_ids: []
+    current_location_ids: []
+    relationship_ids: []
+  history:
+    event_ids: []
+    history_notes: ""
+  mechanics:
+    system: "None"
+    rules_references: []
+    mechanics_notes: ""
+  adventure_functions: []
+
+provenance:
+  source_type: source-extraction
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ""
+  source: ""
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations: []
+  notes: ""
+
+publication:
+  intended_game: "None"
+  foundry_targets: []
+
+notes: ""

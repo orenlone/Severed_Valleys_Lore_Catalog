@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "relationship.schema.json",
+  "$defs": {
+    "relationshipType": {
+      "type": "string",
+      "enum": [
+        "appears-in",
+        "causes",
+        "connected-to",
+        "contains",
+        "controls",
+        "family",
+        "knows",
+        "located-in",
+        "member-of",
+        "opposed-to",
+        "owns",
+        "part-of",
+        "participates-in",
+        "resides-in",
+        "serves",
+        "succeeds",
+        "travels-to"
+      ]
+    },
+    "nullableRelationshipType": {
+      "oneOf": [
+        { "$ref": "#/$defs/relationshipType" },
+        { "type": "null" }
+      ]
+    }
+  },
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "relationship" },
+        "relationship_type": { "$ref": "#/$defs/relationshipType" },
+        "subject_ids": { "$ref": "common.schema.json#/$defs/nonEmptyStableIds" },
+        "object_ids": { "$ref": "common.schema.json#/$defs/nonEmptyStableIds" },
+        "reciprocal": { "type": "boolean" },
+        "reciprocal_type": { "$ref": "#/$defs/nullableRelationshipType" },
+        "start_event_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+        "end_event_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+        "point_of_view_id": { "$ref": "common.schema.json#/$defs/nullableStableId" },
+        "epistemic_status": {
+          "type": "string",
+          "enum": [
+            "objective",
+            "attributed-belief",
+            "rumor",
+            "known-falsehood",
+            "uncertain",
+            "conditional",
+            "alternate-outcome"
+          ]
+        },
+        "details": { "type": "string" }
+      },
+      "required": [
+        "relationship_type",
+        "subject_ids",
+        "object_ids",
+        "reciprocal",
+        "reciprocal_type",
+        "start_event_id",
+        "end_event_id",
+        "point_of_view_id",
+        "epistemic_status",
+        "details"
+      ]
+    }
+  ],
+  "unevaluatedProperties": false
+}

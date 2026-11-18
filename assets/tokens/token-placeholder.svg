@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">Token pending</title>
+  <desc id="description">Neutral placeholder used until an approved Adventure token is supplied.</desc>
+  <defs>
+    <radialGradient id="background" cx="50%" cy="38%" r="68%">
+      <stop offset="0" stop-color="#24313a"/>
+      <stop offset="1" stop-color="#080d11"/>
+    </radialGradient>
+  </defs>
+  <circle cx="256" cy="256" r="246" fill="#05080a" stroke="#00d4ff" stroke-width="12"/>
+  <circle cx="256" cy="256" r="222" fill="url(#background)" stroke="#ff00ea" stroke-width="4" stroke-dasharray="18 12"/>
+  <circle cx="256" cy="190" r="70" fill="#60717c"/>
+  <path d="M120 397c13-87 61-130 136-130s123 43 136 130" fill="#60717c"/>
+  <rect x="76" y="406" width="360" height="54" rx="12" fill="#080d11" stroke="#00d4ff" stroke-width="3"/>
+  <text x="256" y="442" fill="#dffaff" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="3">TOKEN PENDING</text>
+</svg>

@@ -1,0 +1,36 @@
+schema_version: 2
+id: record-type.collection-id.stable-slug
+record_type: record-type
+title: Display Title
+aliases: []
+status: draft
+visibility: gm-only
+summary: Brief factual summary used for canon discovery.
+collection_ids:
+  - collection-id
+location_ids: []
+area_ids: []
+keywords: []
+tags: []
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-authored
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ""
+  source: ""
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations: []
+  notes: ""
+publication:
+  intended_game: "None"
+  foundry_targets: []
+notes: ""

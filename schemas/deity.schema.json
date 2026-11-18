@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "deity.schema.json",
+  "allOf": [
+    { "$ref": "common.schema.json#/$defs/baseRecord" },
+    {
+      "type": "object",
+      "properties": {
+        "record_type": { "const": "deity" },
+        "deity": {
+          "type": "object",
+          "properties": {
+            "deity_kind": {
+              "type": "string",
+              "enum": ["deity", "patron", "primordial", "demigod", "cosmic-power", "unknown"]
+            },
+            "epithets": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "domains": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "symbols": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "tenets": { "$ref": "common.schema.json#/$defs/uniqueStrings" },
+            "associated_faction_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "associated_location_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "associated_concept_ids": { "$ref": "common.schema.json#/$defs/stableIds" },
+            "direct_play_presence": {
+              "type": "string",
+              "enum": ["never", "indirect-only", "avatar-only", "unknown"]
+            },
+            "interaction_notes": { "type": "string" }
+          },
+          "required": [
+            "deity_kind",
+            "epithets",
+            "domains",
+            "symbols",
+            "tenets",
+            "associated_faction_ids",
+            "associated_location_ids",
+            "associated_concept_ids",
+            "direct_play_presence",
+            "interaction_notes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": ["deity"]
+    }
+  ],
+  "unevaluatedProperties": false
+}

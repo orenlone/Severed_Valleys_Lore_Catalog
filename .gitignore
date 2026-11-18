@@ -1,0 +1,23 @@
+# Operating-system and editor residue
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.tmp
+*.bak
+*~
+
+# Local tooling caches
+.cache/
+.pytest_cache/
+__pycache__/
+node_modules/
+.venv/
+.validation-venv/
+
+# Generated exports and indexes remain reproducible and non-authoritative.
+exports/foundry/*
+!exports/foundry/.gitkeep
+indexes/generated/*
+!indexes/generated/.gitkeep

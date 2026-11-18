@@ -1,0 +1,48 @@
+schema_version: 2
+id: map.severed-valleys.example-map
+record_type: map
+title: Example Map
+aliases: []
+status: draft
+visibility: gm-only
+summary: An example map record template.
+collection_ids:
+- severed-valleys
+location_ids: []
+area_ids: []
+keywords:
+- map
+- wireframe
+tags:
+- map
+- maps
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: template
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ''
+  source: Template
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations: []
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+map_data:
+  backstory: ''
+  synopsis: ''
+  map_kind: regional-wireframe
+  areas: []
+  transit_nexus_ids: []
+  wireframe_ascii: ''
+  cartographic_notes: ''

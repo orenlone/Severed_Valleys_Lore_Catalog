@@ -1,0 +1,59 @@
+schema_version: 2
+id: encounter.collection-id.stable-slug
+record_type: encounter
+title: Display Title
+aliases: []
+status: draft
+visibility: gm-only
+summary: Concise statement of the reusable encounter situation.
+collection_ids:
+  - collection-id
+location_ids: []
+area_ids: []
+keywords: []
+tags: []
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+
+encounter:
+  encounter_kind: mixed
+  reusable: true
+  adventure_ids: []
+  scene_references: []
+  participant_ids: []
+  objectives: []
+  setup: ""
+  triggers: []
+  difficulty_notes: ""
+  tactics_or_procedure: ""
+  resolution: []
+  rewards: []
+  consequences: []
+  rules_references: []
+  mechanics:
+    system: "None"
+    stat_block_ids: []
+    hazard_or_dc_notes: ""
+
+provenance:
+  source_type: source-extraction
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ""
+  source: ""
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations: []
+  notes: ""
+
+publication:
+  intended_game: "None"
+  foundry_targets: []
+
+notes: ""
