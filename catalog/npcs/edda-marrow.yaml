@@ -84,13 +84,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Forest Gnome
   species_id: null
-  occupation: ''
+  occupation: snarf naturalist
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Freckled olive Forest Gnome with unruly copper curls, green eyes, field vest, specimen vials, seed pouches, and behavioral diagrams.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -107,12 +108,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Freckled olive Forest Gnome with unruly copper curls, green eyes, field vest, specimen vials, seed pouches, and behavioral diagrams.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Druid / snarf naturalist. Token source: SV_105_Nimzi_Orrivell.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

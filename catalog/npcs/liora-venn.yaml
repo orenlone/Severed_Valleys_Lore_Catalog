@@ -54,13 +54,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Air Genasi
   species_id: null
-  occupation: ''
+  occupation: DFA cartographer
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Sky-blue Air Genasi with drifting vapor at her temples, floating silver hair, cerulean eyes, field coat, astrolabe, calipers, and terrain chart.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -78,12 +79,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Sky-blue Air Genasi with drifting vapor at her temples, floating silver hair, cerulean eyes, field coat, astrolabe, calipers, and terrain chart.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Artificer / DFA cartographer. Token source: SV_119_Sahira_Zephryne.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

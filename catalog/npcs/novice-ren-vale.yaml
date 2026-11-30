@@ -53,13 +53,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: they/them
+  ancestry_or_species: Aasimar
   species_id: null
-  occupation: novice
+  occupation: grieving novice
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Young Aasimar novice with warm copper skin, shaved head, faint radiant tear tracks, simple gray robes, prayer beads, and a posture weighted by suppressed grief.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -77,12 +78,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Young Aasimar novice with warm copper skin, shaved head, faint radiant tear tracks, simple gray robes, prayer beads, and a posture weighted by suppressed grief.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Monk / grieving novice. Token source: SV_135_Novice_Seraphel_Aven.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

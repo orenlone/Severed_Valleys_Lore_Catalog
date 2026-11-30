@@ -54,13 +54,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Half-Elf
   species_id: null
-  occupation: ''
+  occupation: bride
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Young Half-Elf with caramel-bronze skin, auburn hair woven with lavender and silver thread, hazel-gold eyes, and an ivory-and-sage bridal tunic.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -77,12 +78,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Young Half-Elf with caramel-bronze skin, auburn hair woven with lavender and silver thread, hazel-gold eyes, and an ivory-and-sage bridal tunic.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Commoner / bride. Token source: SV_107_Seyra_Kethari.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

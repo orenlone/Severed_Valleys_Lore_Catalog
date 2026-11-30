@@ -6,7 +6,8 @@ aliases:
 - Factor Rogha Varkesh
 status: canon
 visibility: internal
-summary: 'Factor Rogha Varkesh — Front desk toll collector, corrupt tariff officer, Syndicate fence. in Map 1A-v3, Room 1 (Gatehouse Airlock & Ledger Desk).'
+summary: Factor Rogha Varkesh — Front desk toll collector, corrupt tariff officer,
+  Syndicate fence. in Map 1A-v3, Room 1 (Gatehouse Airlock & Ledger Desk).
 collection_ids:
 - severed-valleys
 location_ids:
@@ -37,15 +38,21 @@ source_references: []
 claims: []
 identity:
   name: Factor Rogha Varkesh
-  lineage: 'Half-Orc Woman (she/her), alpine intake factor'
-  occupation: 'Front desk toll collector, corrupt tariff officer, Syndicate fence.'
-  location: 'Map 1A-v3, Room 1 (Gatehouse Airlock & Ledger Desk)'
+  lineage: Half-Orc Woman (she/her), alpine intake factor
+  occupation: Front desk toll collector, corrupt tariff officer, Syndicate fence.
+  location: Map 1A-v3, Room 1 (Gatehouse Airlock & Ledger Desk)
+  ancestry_or_species: Half-Orc
+  pronouns: she/her
 appearance:
-  visual_description: 'Front desk toll collector, corrupt tariff officer, Syndicate fence. (Half-Orc Woman (she/her), alpine intake factor). Depicted in token SV_158_Factor_Rogha_Varkesh.png.'
+  visual_description: Front desk toll collector, corrupt tariff officer, Syndicate
+    fence. (Half-Orc Woman (she/her), alpine intake factor). Depicted in token SV_158_Factor_Rogha_Varkesh.png.
 personality:
-  traits: 'Fawning, nervous, greedy, constantly calculating numbers; sweating in heavy fur robes despite the cold drafts; bureaucratic and averse to physical confrontation.'
+  traits: Fawning, nervous, greedy, constantly calculating numbers; sweating in heavy
+    fur robes despite the cold drafts; bureaucratic and averse to physical confrontation.
 background:
-  history: 'Manages the daily extortion scam for Trade-Factor Sula Vahn. Charges private "inspection fees" on every cart and takes personal cuts to look the other way when unmanifested star-iron crates come up from 1D.'
+  history: Manages the daily extortion scam for Trade-Factor Sula Vahn. Charges private
+    "inspection fees" on every cart and takes personal cuts to look the other way
+    when unmanifested star-iron crates come up from 1D.
 voice:
-  model_id: 'a17f4c3938264d7b9c2a4aa324250e2d'
+  model_id: a17f4c3938264d7b9c2a4aa324250e2d
 notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

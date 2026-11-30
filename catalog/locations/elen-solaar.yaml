@@ -47,7 +47,7 @@ provenance:
 publication:
   intended_game: None
   foundry_targets: []
-notes: "Elen-Solaar ('The Sunken Halls of the Star-Weavers') is an ancient elven ruin complex situated in the deep valley below Vey's Fortress (Silvaren)."
+notes: "Elen-Solaar ('The Sunken Halls of the Star-Weavers') is an ancient elven ruin complex situated in the deep valley below Vey's Fortress."
 geography:
   location_kind: location
   parent_location_id: location.severed-valleys.severed-valleys

@@ -5,7 +5,7 @@ title: "Last Command"
 aliases: []
 status: canon
 visibility: gm-only
-summary: "An ancient elven-forged longsword displayed in the sealed vault (1G-v1 Room G07) of Vey's Fortress."
+summary: "An ancient longsword displayed in the sealed vault (1G-v1 Room G07) of Vey's Fortress."
 collection_ids:
 - severed-valleys
 location_ids:
@@ -43,7 +43,7 @@ provenance:
   ownership_or_license: operator-supplied
   source_asset_id: null
   transformations:
-  - Clarified ancient elven (Silvaren) origin in 1G-v1 per operator ruling (2026-11-10).
+  - Updated vault item description for 1G-v1 Room G07.
   notes: ''
 publication:
   intended_game: None
@@ -62,7 +62,7 @@ item:
     relationship_ids: []
   history:
     event_ids: []
-    history_notes: "Forged by the ancient elven builders of Silvaren (Vey's Fortress), not dwarves."
+    history_notes: ''
   mechanics:
     system: None
     rules_references: []

@@ -5,7 +5,7 @@ title: 1G-v1
 aliases: []
 status: canon
 visibility: gm-only
-summary: "Sealed ancient elven weapon stores and armory vault beneath Vey's Fortress, where the G02 scout camp holds the secret that the Town Mayor of Eagle's Nest is a Syndicate spy, the Animated Flying Longswords (G05) are diffused using Vey's Scroll of Sword Diffusion from 1C-v1, and the Fire Beetles (G04) are killed by dipping those longswords into the runoff water on the West side of the map (G03)."
+summary: "Sealed weapon stores and armory vault beneath Vey's Fortress, where the G02 scout camp holds the secret that the Town Mayor of Eagle's Nest is a Syndicate spy, the Animated Flying Longswords (G05) are diffused using Vey's Scroll of Sword Diffusion from 1C-v1, and the Fire Beetles (G04) are killed by dipping those longswords into the runoff water on the West side of the map (G03)."
 collection_ids:
 - severed-valleys
 location_ids:
@@ -15,7 +15,6 @@ keywords:
 - 1G-v1
 - "Vey's Dungeon"
 - "Vey's Fortress"
-- "Silvaren"
 - "Eagle's Nest"
 - "Fire Beetles"
 - "Animated Flying Longswords"
@@ -42,12 +41,12 @@ source_references:
   ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
   locator: Entire locked synopsis
   evidence_kind: direct
-  notes: Reconciled with operator lore rulings (2026-11-10) on ancient elven architecture, the Eagle's Nest Mayor spy secret in G02, Vey's Scroll of Sword Diffusion for the G05 longswords, dipping the longswords in G03 West runoff water to kill the G04 Fire Beetles, and complete removal of 1H-v1.
+  notes: Reconciled with operator lore rulings on the Eagle's Nest Mayor spy secret in G02, Vey's Scroll of Sword Diffusion for the G05 longswords, dipping the longswords in G03 West runoff water to kill the G04 Fire Beetles, and complete removal of 1H-v1.
 - source_path: C:/Work/DungeonDraft/Maps/docs/MAP_BACKSTORIES.md
   ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
   locator: Map 1G-v1
   evidence_kind: direct
-  notes: Reconciled with operator lore rulings (2026-11-10).
+  notes: Reconciled with operator lore rulings.
 - source_path: docs/logs/canon-decisions/decision-20261101-veys-dungeon-maps.md
   ingestion_batch_id: ingest-20261101-veys-dungeon-maps
   locator: Owner approval and controlling corrections
@@ -63,28 +62,28 @@ provenance:
   - ingest-20261101-veys-dungeon-maps
   - ingest-20261102-veys-fortress-and-idea-group
   creator: ''
-  source: Operator-approved DungeonDraft map documents and 2026-11-10 lore rulings
+  source: Operator-approved DungeonDraft map documents and lore rulings
   created_or_acquired: '2026-11-01'
   ownership_or_license: operator-supplied
   source_asset_id: null
   transformations:
-  - Reconciled with operator lore rulings (2026-11-10): ancient elven (Silvaren) architecture rather than dwarven; G02 scout camp holds the secret that the Town Mayor of Eagle's Nest is a Syndicate spy; G05 Animated Flying Longswords are diffused with Vey's Scroll of Sword Diffusion from 1C-v1; G04 Fire Beetles (replacing rust beetles) are killed by dipping those longswords in the West runoff water (G03); removed all legacy references to decoupled map 1H-v1.
+  - Reconciled with operator lore rulings: G02 scout camp holds the secret that the Town Mayor of Eagle's Nest is a Syndicate spy; G05 Animated Flying Longswords are diffused with Vey's Scroll of Sword Diffusion from 1C-v1; G04 Fire Beetles (replacing rust beetles) are killed by dipping those longswords in the West runoff water (G03); removed all legacy references to decoupled map 1H-v1.
   notes: ''
 publication:
   intended_game: None
   foundry_targets: []
-notes: "1G-v1 is the terminal subterranean vault of Vey's Fortress (Silvaren); the G07 eastern bulkhead is permanently sealed and has no connection to decoupled Idea Group map 1H-v1. Operator ruling establishes three core mechanics: (1) G02 scout camp holds the secret that the Town Mayor of Eagle's Nest is a Syndicate spy; (2) G05 Animated Flying Longswords are diffused using Vey's Scroll of Sword Diffusion from 1C-v1; (3) G04 Fire Beetles are killed by dipping those diffused longswords in the runoff water on the West side of the map (G03)."
+notes: "1G-v1 is the terminal subterranean vault of Vey's Fortress; the G07 eastern bulkhead is permanently sealed and has no connection to decoupled Idea Group map 1H-v1. Operator ruling establishes three core mechanics: (1) G02 scout camp holds the secret that the Town Mayor of Eagle's Nest is a Syndicate spy; (2) G05 Animated Flying Longswords are diffused using Vey's Scroll of Sword Diffusion from 1C-v1; (3) G04 Fire Beetles are killed by dipping those diffused longswords in the runoff water on the West side of the map (G03)."
 map_data:
-  backstory: "The ancient elven builders of Silvaren stored valuable weapons here, and Magister Aurel Vey later added magical guardians to protect them. After maintenance ceased, mountain runoff water flowed through the western canal (G03) and invasive Fire Beetles established a nest in the slag warrens (G04). A Syndicate scout camp in the northwest (G02) holds secret dispatches proving that the Town Mayor of Eagle's Nest is a covert Syndicate spy. Using Vey's Scroll of Sword Diffusion obtained in 1C-v1, the party can diffuse the Animated Flying Longswords (G05), dip the blades into the western runoff water (G03) to kill the Fire Beetles (G04), and recover the vault's signature weapons."
+  backstory: "Valuable weapons were stored in this deep vault beneath Vey's Fortress, and Magister Aurel Vey later added magical guardians to protect them. After maintenance ceased, mountain runoff water flowed through the western canal (G03) and invasive Fire Beetles established a nest in the slag warrens (G04). A Syndicate scout camp in the northwest (G02) holds secret dispatches proving that the Town Mayor of Eagle's Nest is a covert Syndicate spy. Using Vey's Scroll of Sword Diffusion obtained in 1C-v1, the party can diffuse the Animated Flying Longswords (G05), dip the blades into the western runoff water (G03) to kill the Fire Beetles (G04), and recover the vault's signature weapons."
   synopsis: |
     # STORY AND MAP SYNOPSIS: 1G-v1
     ================================================================================
     Map Identifier: 1G-v1
-    Working Title:  The Haunted Elven Arsenal & Terminal Vault
-    Project:        Project 1 — Vey's Fortress (Silvaren)
+    Working Title:  The Haunted Arsenal & Terminal Vault
+    Project:        Project 1 — Vey's Fortress
     Canvas Scale:   51 tiles wide × 33 tiles high (255 × 165 ft)
     Pixel Scale:    5100 × 3300 px (100 ppi reference) / 13056 × 8448 woxels
-    Palette:        Fluted Ancient Elven Granite Pillars, Inlaid Brass Guide Rails,
+    Palette:        Fluted Granite Pillars, Inlaid Brass Guide Rails,
                     Slag Cavern Breach, Frost-Moss Flume, Hydraulic Stone Partitions
     Status:         Approved Design Baseline (Canonical Severed Valleys Lore & Geometry)
 
@@ -92,7 +91,7 @@ map_data:
     1. EXECUTIVE STORY & NARRATIVE SYNOPSIS
     --------------------------------------------------------------------------------
     Deep beneath the subterranean botanical threshold of Map 1C-v1 lies the sealed
-    ancient elven armory and utility vault of Vey's Fortress (*Silvaren*).
+    armory and utility vault of Vey's Fortress.
 
     Rather than a static dungeon crawl, Map 1G-v1 revolves around three interconnected
     secrets and puzzle-combat mechanics:
@@ -153,7 +152,7 @@ map_data:
 
     Keyed Chambers (8 Functional Areas):
     - G01 — The Ingress Gatehouse (7 vertices; x: 8..15, y: 0..4)
-      Hewn ancient elven granite walls reinforced with copper banding, cold alchemical
+      Hewn granite walls reinforced with copper banding, cold alchemical
       sconces, murder-hole ceiling, and an iron portcullis crank.
 
     - G02 — The Syndicate Scout Camp (8 vertices; x: 2..12, y: 4..9)
@@ -163,7 +162,7 @@ map_data:
       Syndicate spy**.
 
     - G03 — The Western Hydraulic Runoff Canal & Moss Pool (10 vertices; x: 1..10, y: 9..15)
-      A 4-foot-deep ancient elven stone canal on the **West side of the map** carrying
+      A 4-foot-deep stone canal on the **West side of the map** carrying
       icy mountain runoff water illuminated by cyan *Frost-Moss*. **Dipping the diffused
       longswords from G05 into this western runoff water** empowers them to kill the
       Fire Beetles in G04.
@@ -174,7 +173,7 @@ map_data:
       in the western runoff water of G03.
 
     - G05 — The Clockwork Rail Gallery (12 vertices; x: 13..23, y: 3..12)
-      A vaulted hall supported by fluted ancient elven pillars with concentric brass
+      A vaulted hall supported by fluted stone pillars with concentric brass
       floor tracks patrolled by **Animated Flying Longswords**. Reading **Vey's Scroll
       of Sword Diffusion** (given by Vey in `1C-v1`) diffuses the blades so the party
       can wield them and dip them in the G03 runoff water.

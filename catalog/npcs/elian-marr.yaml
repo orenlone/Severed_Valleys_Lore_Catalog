@@ -52,13 +52,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Halfling
   species_id: null
-  occupation: ''
+  occupation: displaced child
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Halfling boy with golden-tan skin, unruly dark curls, hazel-green eyes, patched sheepskin vest, and a carved toy stag.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -75,12 +76,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Halfling boy with golden-tan skin, unruly dark curls, hazel-green eyes, patched sheepskin vest, and a carved toy stag.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Commoner / displaced child. Token source: SV_108_Ilyo_Namar.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

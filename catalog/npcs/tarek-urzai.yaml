@@ -6,7 +6,8 @@ aliases:
 - Tarek Urzai
 status: canon
 visibility: internal
-summary: 'Tarek Urzai — Weaponsmith, farrier, iron rim and wagon axle repairs. in Waystation Forge & Wheelwright Shed.'
+summary: Tarek Urzai — Weaponsmith, farrier, iron rim and wagon axle repairs. in Waystation
+  Forge & Wheelwright Shed.
 collection_ids:
 - severed-valleys
 location_ids:
@@ -37,15 +38,22 @@ source_references: []
 claims: []
 identity:
   name: Tarek Urzai
-  lineage: 'Tiefling Man (he/him), slate-charred horns and cinder-flecked brow'
-  occupation: 'Weaponsmith, farrier, iron rim and wagon axle repairs.'
-  location: 'Waystation Forge & Wheelwright Shed'
+  lineage: Tiefling Man (he/him), slate-charred horns and cinder-flecked brow
+  occupation: Weaponsmith, farrier, iron rim and wagon axle repairs.
+  location: Waystation Forge & Wheelwright Shed
+  ancestry_or_species: Half-Orc
+  pronouns: he/him
 appearance:
-  visual_description: 'Weaponsmith, farrier, iron rim and wagon axle repairs. (Tiefling Man (he/him), slate-charred horns and cinder-flecked brow). Depicted in token SV_168_Tarek_Urzai.png.'
+  visual_description: Weaponsmith, farrier, iron rim and wagon axle repairs. (Tiefling
+    Man (he/him), slate-charred horns and cinder-flecked brow). Depicted in token
+    SV_168_Tarek_Urzai.png.
 personality:
-  traits: 'Laconic, unhurried, judges people by how they maintain their blades. Speaks with steady, rumbling weight.'
+  traits: Laconic, unhurried, judges people by how they maintain their blades. Speaks
+    with steady, rumbling weight.
 background:
-  history: 'Apprenticed in the high-pass ironworks before the Synod closed independent foundries. Set up shop at Talon Outpost where merchants pay top copper for cold-iron nails and ice-cleats.'
+  history: Apprenticed in the high-pass ironworks before the Synod closed independent
+    foundries. Set up shop at Talon Outpost where merchants pay top copper for cold-iron
+    nails and ice-cleats.
 voice:
-  model_id: '8ec9973300874562962bbcb300f82213'
+  model_id: 8ec9973300874562962bbcb300f82213
 notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

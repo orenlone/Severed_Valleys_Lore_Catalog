@@ -54,13 +54,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Orc
   species_id: null
-  occupation: ''
+  occupation: retired tracker
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Elder Orc with deep olive skin, white braids, weathered tusks, a missing ear tip, fur-lined coat, walking staff, and a family token from Tavin.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -78,12 +79,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Elder Orc with deep olive skin, white braids, weathered tusks, a missing ear tip, fur-lined coat, walking staff, and a family token from Tavin.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Ranger / retired tracker. Token source: SV_136_Elder_Azruk_Urzai.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

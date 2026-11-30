@@ -72,13 +72,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Changeling
   species_id: null
-  occupation: ''
+  occupation: inheritance broker
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Changeling woman with pearl-gray skin, white hair, ink-dark eyes, tailored broker’s coat, signet samples, sealed inheritance papers, and guarded poise.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -95,12 +96,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Changeling woman with pearl-gray skin, white hair, ink-dark eyes, tailored broker’s coat, signet samples, sealed inheritance papers, and guarded poise.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Rogue / inheritance broker. Token source: SV_151_Sable_Seven_Seals.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

@@ -6,7 +6,8 @@ aliases:
 - Factor Devika Vekar
 status: canon
 visibility: internal
-summary: 'Factor Devika Vekar — Official representative of Eagle''s Nest regional council; collects road tolls and inspects manifests. in Outpost Customs House & Toll Gate.'
+summary: Factor Devika Vekar — Official representative of Eagle's Nest regional council;
+  collects road tolls and inspects manifests. in Outpost Customs House & Toll Gate.
 collection_ids:
 - severed-valleys
 location_ids:
@@ -37,15 +38,23 @@ source_references: []
 claims: []
 identity:
   name: Factor Devika Vekar
-  lineage: 'Human Man (he/him), alpine civic official'
-  occupation: 'Official representative of Eagle''s Nest regional council; collects road tolls and inspects manifests.'
-  location: 'Outpost Customs House & Toll Gate'
+  lineage: Human Man (he/him), alpine civic official
+  occupation: Official representative of Eagle's Nest regional council; collects road
+    tolls and inspects manifests.
+  location: Outpost Customs House & Toll Gate
+  ancestry_or_species: Human (South Asian)
+  pronouns: she/her
 appearance:
-  visual_description: 'Official representative of Eagle''s Nest regional council; collects road tolls and inspects manifests. (Human Man (he/him), alpine civic official). Depicted in token SV_170_Factor_Devika_Vekar.png.'
+  visual_description: Official representative of Eagle's Nest regional council; collects
+    road tolls and inspects manifests. (Human Man (he/him), alpine civic official).
+    Depicted in token SV_170_Factor_Devika_Vekar.png.
 personality:
-  traits: 'Stiff, legalistic, exhausted by corruption he lacks the troops to enforce; distrustful of Sula Vahn''s private "customs" up the gorge.'
+  traits: Stiff, legalistic, exhausted by corruption he lacks the troops to enforce;
+    distrustful of Sula Vahn's private "customs" up the gorge.
 background:
-  history: 'Appointed by Eagle''s Nest town council to ensure caravans pay their legitimate civic tariffs. Deeply suspicious of Vey''s Fortress operating an unauthorized parallel toll-gate up the valley.'
+  history: Appointed by Eagle's Nest town council to ensure caravans pay their legitimate
+    civic tariffs. Deeply suspicious of Vey's Fortress operating an unauthorized parallel
+    toll-gate up the valley.
 voice:
-  model_id: '094e73cb70ee47778ed42e3599b519dc'
+  model_id: 094e73cb70ee47778ed42e3599b519dc
 notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

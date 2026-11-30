@@ -6,7 +6,8 @@ aliases:
 - Broker Kaela Aglasi
 status: canon
 visibility: internal
-summary: 'Broker Kaela Aglasi — Quartermaster for covert shipments; bridges Sula Vahn''s front with valley smugglers. in Map 1D-v1 (Cliffside Shelter & Cargo Staging Alcove).'
+summary: Broker Kaela Aglasi — Quartermaster for covert shipments; bridges Sula Vahn's
+  front with valley smugglers. in Map 1D-v1 (Cliffside Shelter & Cargo Staging Alcove).
 collection_ids:
 - severed-valleys
 location_ids:
@@ -37,15 +38,23 @@ source_references: []
 claims: []
 identity:
   name: Broker Kaela Aglasi
-  lineage: 'Human Woman (she/her) (Mediterranean), calculating black-market fence'
-  occupation: 'Quartermaster for covert shipments; bridges Sula Vahn''s front with valley smugglers.'
-  location: 'Map 1D-v1 (Cliffside Shelter & Cargo Staging Alcove)'
+  lineage: Human Woman (she/her) (Mediterranean), calculating black-market fence
+  occupation: Quartermaster for covert shipments; bridges Sula Vahn's front with valley
+    smugglers.
+  location: Map 1D-v1 (Cliffside Shelter & Cargo Staging Alcove)
+  ancestry_or_species: Human (Mediterranean)
+  pronouns: she/her
 appearance:
-  visual_description: 'Quartermaster for covert shipments; bridges Sula Vahn''s front with valley smugglers. (Human Woman (she/her) (Mediterranean), calculating black-market fence). Depicted in token SV_163_Broker_Kaela_Aglasi.png.'
+  visual_description: Quartermaster for covert shipments; bridges Sula Vahn's front
+    with valley smugglers. (Human Woman (she/her) (Mediterranean), calculating black-market
+    fence). Depicted in token SV_163_Broker_Kaela_Aglasi.png.
 personality:
-  traits: 'Quiet, observant, wrapped in thick furs; speaks in transaction values and checks every crate''s balance personally.'
+  traits: Quiet, observant, wrapped in thick furs; speaks in transaction values and
+    checks every crate's balance personally.
 background:
-  history: 'Handles the off-the-books trade that never passes through Factor Varkesh''s gatehouse ledger. Coordinates directly with valley smugglers and the Syndicate''s covert couriers.'
+  history: Handles the off-the-books trade that never passes through Factor Varkesh's
+    gatehouse ledger. Coordinates directly with valley smugglers and the Syndicate's
+    covert couriers.
 voice:
-  model_id: '9a9cf47702da476aa4629e2506d4a857'
+  model_id: 9a9cf47702da476aa4629e2506d4a857
 notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

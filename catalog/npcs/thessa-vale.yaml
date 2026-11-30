@@ -57,13 +57,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Human
   species_id: null
-  occupation: ''
+  occupation: caravan master
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Mature Black human woman with deep mahogany skin, silver-threaded locs, weatherproof caravan coat, route book, brass keys, and a steady command presence.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -80,12 +81,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Mature Black human woman with deep mahogany skin, silver-threaded locs, weatherproof caravan coat, route book, brass keys, and a steady command presence.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Ranger / caravan master. Token source: SV_148_Adesewa_Aderin.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

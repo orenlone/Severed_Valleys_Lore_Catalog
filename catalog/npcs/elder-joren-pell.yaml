@@ -55,13 +55,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Human
   species_id: null
-  occupation: elder
+  occupation: parish elder
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Elder Levantine-inspired human with olive-brown skin, cropped steel-gray beard, weary eyes, wool mantle, and carved olivewood prayer torque.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -79,12 +80,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Elder Levantine-inspired human with olive-brown skin, cropped steel-gray beard, weary eyes, wool mantle, and carved olivewood prayer torque.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Cleric / parish elder. Token source: SV_106_Elder_Samir_Qattan.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

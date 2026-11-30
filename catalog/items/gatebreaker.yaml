@@ -5,7 +5,7 @@ title: "Gatebreaker"
 aliases: []
 status: canon
 visibility: gm-only
-summary: "An ancient elven-forged warhammer stored in the sealed armory vault (1G-v1 Room G06) of Vey's Fortress."
+summary: "An ancient warhammer stored in the sealed armory vault (1G-v1 Room G06) of Vey's Fortress."
 collection_ids:
 - severed-valleys
 location_ids:
@@ -43,7 +43,7 @@ provenance:
   ownership_or_license: operator-supplied
   source_asset_id: null
   transformations:
-  - Removed legacy reference to decoupled Idea Group map 1H-v1 per operator ruling (2026-11-10).
+  - Removed legacy reference to decoupled Idea Group map 1H-v1 per operator ruling.
   notes: ''
 publication:
   intended_game: None

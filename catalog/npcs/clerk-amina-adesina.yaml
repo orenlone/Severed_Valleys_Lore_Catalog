@@ -6,7 +6,8 @@ aliases:
 - Clerk Amina Adesina
 status: canon
 visibility: internal
-summary: 'Clerk Amina Adesina — Trade record-keeper, weigh-scale operator, caravan manifest accountant. in Map 1B-v1, Room B01 (Outer Counting Tables).'
+summary: Clerk Amina Adesina — Trade record-keeper, weigh-scale operator, caravan
+  manifest accountant. in Map 1B-v1, Room B01 (Outer Counting Tables).
 collection_ids:
 - severed-valleys
 location_ids:
@@ -37,15 +38,21 @@ source_references: []
 claims: []
 identity:
   name: Clerk Amina Adesina
-  lineage: 'Human Woman (she/her) (African diaspora), frail, ink-stained spectacles'
-  occupation: 'Trade record-keeper, weigh-scale operator, caravan manifest accountant.'
-  location: 'Map 1B-v1, Room B01 (Outer Counting Tables)'
+  lineage: Human Woman (she/her) (African diaspora), frail, ink-stained spectacles
+  occupation: Trade record-keeper, weigh-scale operator, caravan manifest accountant.
+  location: Map 1B-v1, Room B01 (Outer Counting Tables)
+  ancestry_or_species: Human (African diaspora)
+  pronouns: she/her
 appearance:
-  visual_description: 'Trade record-keeper, weigh-scale operator, caravan manifest accountant. (Human Woman (she/her) (African diaspora), frail, ink-stained spectacles). Depicted in token SV_182_Clerk_Amina_Adesina.png.'
+  visual_description: Trade record-keeper, weigh-scale operator, caravan manifest
+    accountant. (Human Woman (she/her) (African diaspora), frail, ink-stained spectacles).
+    Depicted in token SV_182_Clerk_Amina_Adesina.png.
 personality:
-  traits: 'Terrified of Sula Vahn, obsessive about ledgers, hides behind stacks of parchment when raised voices occur.'
+  traits: Terrified of Sula Vahn, obsessive about ledgers, hides behind stacks of
+    parchment when raised voices occur.
 background:
-  history: 'Distant relative of an Oakhaven merchant who fell into debt with the Syndicate. Working off the family ledger debt by balancing Sula''s fraudulent customs books.'
+  history: Distant relative of an Oakhaven merchant who fell into debt with the Syndicate.
+    Working off the family ledger debt by balancing Sula's fraudulent customs books.
 voice:
-  model_id: '1ca7bc02099d47f1ae06b31f26875523'
+  model_id: 1ca7bc02099d47f1ae06b31f26875523
 notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

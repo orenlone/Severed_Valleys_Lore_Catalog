@@ -5,7 +5,7 @@ title: 1B-v1
 aliases: []
 status: canon
 visibility: gm-only
-summary: "Upper halls of Vey's Fortress (Silvaren) where Vey's corrupt former friend runs a dubious trading operation powered by the furious Fire Elemental whom Vey kidnapped and mistreated for power. Releasing the elemental kills many of the upstairs guards so the party can rob the upper room."
+summary: "Upper halls of Vey's Fortress where Vey's corrupt former friend runs a dubious trading operation powered by the furious Fire Elemental whom Vey kidnapped and mistreated for power. Releasing the elemental kills many of the upstairs guards so the party can rob the upper room."
 collection_ids:
 - severed-valleys
 location_ids:
@@ -15,7 +15,6 @@ keywords:
 - 1B-v1
 - "Vey's Dungeon"
 - "Vey's Fortress"
-- "Silvaren"
 - "Fire Elemental"
 tags:
 - map
@@ -38,12 +37,12 @@ source_references:
   ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
   locator: Entire locked synopsis
   evidence_kind: direct
-  notes: Reconciled with operator lore rulings (2026-11-10) on Vey's corrupt former friend, ancient elven architecture, and the Fire Elemental upper-room heist.
+  notes: Reconciled with operator lore rulings on Vey's corrupt former friend and the Fire Elemental upper-room heist.
 - source_path: C:/Work/DungeonDraft/Maps/docs/MAP_BACKSTORIES.md
   ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
   locator: Map 1B-v1
   evidence_kind: direct
-  notes: Reconciled with operator lore rulings (2026-11-10).
+  notes: Reconciled with operator lore rulings.
 - source_path: docs/logs/canon-decisions/decision-20261101-veys-dungeon-maps.md
   ingestion_batch_id: ingest-20261101-veys-dungeon-maps
   locator: Owner approval and controlling corrections
@@ -59,19 +58,19 @@ provenance:
   - ingest-20261101-veys-dungeon-maps
   - ingest-20261102-veys-fortress-and-idea-group
   creator: ''
-  source: Operator-approved DungeonDraft map documents and 2026-11-10 lore rulings
+  source: Operator-approved DungeonDraft map documents and lore rulings
   created_or_acquired: '2026-11-01'
   ownership_or_license: operator-supplied
   source_asset_id: null
   transformations:
-  - Reconciled with operator lore rulings (2026-11-10): Vey allowed one former friend to run a business upstairs who became corrupt and hired questionable people; Vey kidnapped and mistreated the Fire Elemental for power and now has regrets; the elemental did NOT burn down Vey's house and will NOT blow a hole in the roof, but is angry and kills many of the guards if released during the upper-room heist; architecture is ancient elven (Silvaren), not dwarven.
+  - Reconciled with operator lore rulings: Vey allowed one former friend to run a business upstairs who became corrupt and hired local thieves and mercenaries; Vey kidnapped and mistreated the Fire Elemental for power and now has regrets; the elemental did NOT burn down Vey's house and will NOT blow a hole in the roof, but is angry and kills many of the guards if released during the upper-room heist.
   notes: ''
 publication:
   intended_game: None
   foundry_targets: []
 notes: "Operator ruling: Vey had one former friend whom he allowed to run a business out of his old fortress as long as they stayed upstairs (1A-v3, 1B-v1). Over the years, the friend became corrupt and hired questionable people. Vey has no love for the upstairs people and would rather they be cleared out. The entire Fire Elemental backstory involves robbing the upper room (1B-v1): Vey mistreated and kidnapped the Fire Elemental for power and now has regrets. It did NOT burn down Vey's house and will NOT blow a hole in the roof, but it IS angry and will kill a lot of the guards if let out."
 map_data:
-  backstory: "Magister Aurel Vey allowed one former friend to run a business out of these upper elven halls so long as they stayed upstairs, but over the years the friend became corrupt and hired questionable mercenaries and fences. The upper complex's boiler machinery is powered by a captive Fire Elemental in Room B04 whom Vey kidnapped and mistreated for power years ago—an act Vey now deeply regrets. The Fire Elemental did not burn down Vey's home and will not blow a hole in the roof, but it is furious: if let out during a heist on the upper room, it slaughters many of the corrupt guards."
+  backstory: "Magister Aurel Vey allowed one former friend to run a business out of these upper fortress halls so long as they stayed upstairs, but over the years the friend became corrupt and hired local thieves, mercenaries, and fences. The upper complex's boiler machinery is powered by a captive Fire Elemental in Room B04 whom Vey kidnapped and mistreated for power years ago—an act Vey now deeply regrets. The Fire Elemental did not burn down Vey's home and will not blow a hole in the roof, but it is furious: if let out during a heist on the upper room, it slaughters many of the corrupt guards."
   synopsis: |
     # STORY AND MAP SYNOPSIS: 1B-v1
     ================================================================================
@@ -81,7 +80,7 @@ map_data:
     Canvas Scale:   34 tiles wide × 22 tiles high (170 × 110 ft)
     Pixel Scale:    3400 × 2200 px (100 ppi reference) / 8704 × 5632 px (256 ppi source)
                     Finished PNG: 5056 × 3392 px (exports/1B-v1-G.png)
-    Architecture:   Organic faceted ancient elven masonry (7 functional chambers B01–B07)
+    Architecture:   Mountain stone masonry (7 functional chambers B01–B07)
                     transitioning from western mountain granite to eastern woodland.
     Status:         Owner-Confirmed Complete Native Master & Finished Master Render
 
@@ -89,11 +88,11 @@ map_data:
     1. EXECUTIVE STORY & NARRATIVE SYNOPSIS
     --------------------------------------------------------------------------------
     Above the fortified entrance gatehouse (Map 1A-v3) lies the upper commercial hall
-    of Vey's Fortress (*Silvaren*). Magister Aurel Vey originally permitted **one
-    former friend** (the Caravan Master / Head Factor in B05) to run a trading business
-    out of his old fortress as long as they stayed upstairs. Over the years, however,
-    the friend became corrupt, hired questionable mercenaries, and allowed covert
-    Syndicate saboteurs and fences to mingle in the trade hall. Vey has no love for
+    of Vey's Fortress. Magister Aurel Vey originally permitted **one former friend**
+    (the Caravan Master / Head Factor in B05) to run a trading business out of his
+    old fortress as long as they stayed upstairs. Over the years, however, the friend
+    became corrupt, hired local thieves and mercenaries, and allowed a few covert
+    Syndicate operatives and fences to mingle in the trade hall. Vey has no love for
     the upstairs people and would rather they be cleared out—though the party probably
     has not met Vey unless they descend into the deeper levels (Map 1C-v1) to look
     for him.
@@ -133,12 +132,12 @@ map_data:
 
     Key Chambers (B01–B07):
     - B01 — Western Mountain Entry & Winch Hall (x: 64..2048, y: 1280..3584 woxels)
-      Receives traffic from Map 1A-v3 via ascending ancient elven stone stairs.
+      Receives traffic from Map 1A-v3 via ascending stone stairs.
       Fitted with a heavy timber cargo crane, dual iron winches, shipping crates,
       barrels, a freight hand-cart, and an inspection desk with wax seals.
 
     - B02 — Vandalized Sanctuary & Reliquary Assay Hall (x: 2048..4736, y: 768..3584 woxels)
-      An octagonal ancient elven hall repurposed by the corrupt upstairs operation as
+      An octagonal stone hall repurposed by the corrupt upstairs operation as
       an assay and treasury vault. The northern stone dais holds the **Plundered
       Ceremonial Reliquary**, flanked by locked iron strongboxes and assay crates.
 
@@ -168,7 +167,7 @@ map_data:
     --------------------------------------------------------------------------------
     3. ONE-SHOT SUITE INTEGRATION & CROSS-MAP CONNECTIVITY
     --------------------------------------------------------------------------------
-    - West Stairs (B01): Elven stone stairs descend to Map 1A-v3's eastern exit (Room 5).
+    - West Stairs (B01): Stone stairs descend to Map 1A-v3's eastern exit (Room 5).
     - Northwest Stairwell: Descends into the upper threshold (C01) of Map 1C-v1.
     - Southeast Road (B07): Dirt wagon trace curves down the mountain.
     - Upper-Room Heist & Fire Elemental Arc: Releasing the angry Fire Elemental in B04

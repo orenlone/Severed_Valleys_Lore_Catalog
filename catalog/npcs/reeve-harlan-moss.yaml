@@ -53,13 +53,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Firbolg
   species_id: null
-  occupation: reeve
+  occupation: settlement reeve
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Older Firbolg with blue-gray skin, broad features, dark curly beard, heavy village mantle, ancestral ritual ledger, and a protective but frightened expression.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -76,12 +77,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Older Firbolg with blue-gray skin, broad features, dark curly beard, heavy village mantle, ancestral ritual ledger, and a protective but frightened expression.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Expert / settlement reeve. Token source: SV_140_Reeve_Keeps_The_Embers.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

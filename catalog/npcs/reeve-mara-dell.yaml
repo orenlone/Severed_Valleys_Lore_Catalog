@@ -53,13 +53,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Hobgoblin
   species_id: null
-  occupation: reeve
+  occupation: settlement reeve and mediator
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Hobgoblin woman with copper-red skin, black hair streaked white, practical mail beneath civic robes, a reeve’s chain, and open-handed peacemaker stance.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -76,12 +77,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Hobgoblin woman with copper-red skin, black hair streaked white, practical mail beneath civic robes, a reeve’s chain, and open-handed peacemaker stance.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Paladin / settlement reeve and mediator. Token source: SV_141_Reeve_Arkaia_Dhur.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

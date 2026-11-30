@@ -52,13 +52,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Stout Halfling
   species_id: null
-  occupation: ''
+  occupation: parent and guardian
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Stout Halfling guardian with warm brown skin, graying curls, sturdy village clothes, a protective wool shawl, house keys, and a child’s carved keepsake.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -75,12 +76,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Stout Halfling guardian with warm brown skin, graying curls, sturdy village clothes, a protective wool shawl, house keys, and a child’s carved keepsake.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Commoner / parent and guardian. Token source: SV_127_Mavra_Namar.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

@@ -57,13 +57,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Human
   species_id: null
-  occupation: ''
+  occupation: smuggler-mercenary
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - South Asian-inspired human man with deep brown skin, trimmed beard, narrow scar, layered traveling leathers, concealed lockpicks, and a private patron’s sealed letter.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -80,12 +81,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: South Asian-inspired human man with deep brown skin, trimmed beard, narrow scar, layered traveling leathers, concealed lockpicks, and a private patron’s sealed letter.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Rogue / smuggler-mercenary. Token source: SV_142_Rajan_Vekar.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

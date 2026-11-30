@@ -53,13 +53,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Deep Gnome (Svirfneblin)
   species_id: null
-  occupation: master
+  occupation: historical scholar
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Elder Deep Gnome with charcoal-gray skin, luminous lavender eyes, bald crown, layered archival robes, mirror diagrams, and a silver stylus.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -76,12 +77,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Elder Deep Gnome with charcoal-gray skin, luminous lavender eyes, bald crown, layered archival robes, mirror diagrams, and a silver stylus.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Wizard / historical scholar. Token source: SV_130_Master_Orryx_Nivrix.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

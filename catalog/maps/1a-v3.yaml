@@ -5,7 +5,7 @@ title: 1A-v3
 aliases: []
 status: canon
 visibility: gm-only
-summary: "Guarded front gatehouse and intake chambers of Vey's Fortress (Silvaren), operated by hirelings of Vey's corrupt former friend alongside a concealed Syndicate specimen laboratory (Room 3), prison cells (Room 4), and routes to 1B-v1, 1C-v1, and 1D-v1."
+summary: "Guarded front gatehouse and intake chambers of Vey's Fortress, operated by hirelings of Vey's corrupt former friend alongside a concealed Syndicate specimen laboratory (Room 3), prison cells (Room 4), and routes to 1B-v1, 1C-v1, and 1D-v1."
 collection_ids:
 - severed-valleys
 location_ids:
@@ -15,7 +15,6 @@ keywords:
 - 1A-v3
 - "Vey's Dungeon"
 - "Vey's Fortress"
-- "Silvaren"
 - "Talon Outpost"
 tags:
 - map
@@ -40,12 +39,12 @@ source_references:
   ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
   locator: Entire locked synopsis
   evidence_kind: direct
-  notes: Reconciled with operator lore rulings (2026-11-10) on elven architecture, Vey's corrupt former friend upstairs, and the covert Syndicate specimen lab.
+  notes: Reconciled with operator lore rulings on Vey's corrupt former friend upstairs and the covert Syndicate specimen lab.
 - source_path: C:/Work/DungeonDraft/Maps/docs/MAP_BACKSTORIES.md
   ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
   locator: Map 1A-v3
   evidence_kind: direct
-  notes: Reconciled with operator lore rulings (2026-11-10).
+  notes: Reconciled with operator lore rulings.
 - source_path: docs/logs/canon-decisions/decision-20261101-veys-dungeon-maps.md
   ingestion_batch_id: ingest-20261101-veys-dungeon-maps
   locator: Owner approval and controlling corrections
@@ -61,19 +60,19 @@ provenance:
   - ingest-20261101-veys-dungeon-maps
   - ingest-20261102-veys-fortress-and-idea-group
   creator: ''
-  source: Operator-approved DungeonDraft map documents and 2026-11-10 lore rulings
+  source: Operator-approved DungeonDraft map documents and lore rulings
   created_or_acquired: '2026-11-01'
   ownership_or_license: operator-supplied
   source_asset_id: null
   transformations:
-  - Reconciled with operator lore rulings (2026-11-10): ancient elven (Silvaren) architecture rather than dwarven; upper business run by Vey's corrupt former friend; covert Syndicate specimen lab behind the barracks.
+  - Reconciled with operator lore rulings: upper business run by Vey's corrupt former friend; covert Syndicate specimen lab behind the barracks.
   notes: ''
 publication:
   intended_game: None
   foundry_targets: []
-notes: "The public map name is 1A-v3. Vey's Fortress (Silvaren) is of ancient elven construction, not dwarven. Vey allowed one former friend to run a business out of the upper levels (1A-v3, 1B-v1) so long as they stayed upstairs; over the years the friend became corrupt and hired questionable mercenaries, while the low-profile Syndicate established a covert specimen lab in Room 3."
+notes: "The public map name is 1A-v3. Vey allowed one former friend to run a business out of the upper levels (1A-v3, 1B-v1) so long as they stayed upstairs; over the years the friend became corrupt and hired local thieves and mercenaries, while a few operatives of the low-profile Syndicate established a covert specimen lab in Room 3."
 map_data:
-  backstory: "Magister Aurel Vey allowed one former friend to run a trading business out of the upper chambers of his ancient elven fortress (Silvaren) beside the mountain road from Talon Outpost, so long as they stayed upstairs. Over the years, the friend became corrupt and hired questionable guards who now intercept valuable cargo and hold captives in the cells. Meanwhile, the covert Syndicate maintains a hidden specimen laboratory behind the barracks. Rescuing a captive or infiltrating the corrupt upstairs operation provides an immediate reason to enter."
+  backstory: "Magister Aurel Vey allowed one former friend to run a trading business out of the upper chambers of Vey's Fortress beside the mountain road from Talon Outpost, so long as they stayed upstairs. Over the years, the friend became corrupt and hired local thieves and guards who now intercept valuable cargo and hold captives in the cells. Meanwhile, the covert Syndicate maintains a hidden specimen laboratory behind the barracks. Rescuing a captive or infiltrating the corrupt upstairs operation provides an immediate reason to enter."
   synopsis: |
     # STORY AND MAP SYNOPSIS: 1A-v3
     ================================================================================
@@ -83,17 +82,17 @@ map_data:
     Project:        The Fallen Fortress of Wizard Vey (One-Shot Suite)
     Canvas Scale:   35 tiles wide × 26 tiles high (175 × 130 ft)
     Pixel Scale:    3500 × 2600 px (100 ppi reference) / 8960 × 6656 px (256 ppi master)
-    Palette:        Ancient Elven Slate Masonry, Ashen Timber, Rusted Iron, Blood & Sludge
+    Palette:        Mountain Slate Masonry, Ashen Timber, Rusted Iron, Blood & Sludge
     Status:         Completed Production Benchmark / Working Reference
 
     --------------------------------------------------------------------------------
     1. EXECUTIVE STORY & NARRATIVE SYNOPSIS
     --------------------------------------------------------------------------------
     High atop the Mount Vey spur east of Talon Outpost, Magister Aurel Vey allowed
-    one former friend to run a commercial enterprise out of the upper halls of his
-    ancient elven fortress (*Silvaren*), provided they stayed upstairs. Over the
-    years, that former friend grew corrupt and hired questionable mercenaries, while
-    a low-profile criminal and occult Syndicate infiltrated the complex through the
+    one former friend to run a commercial enterprise out of the upper halls of Vey's
+    Fortress, provided they stayed upstairs. Over the years, that former friend grew
+    corrupt and hired local thieves and mercenaries, while a few operatives of a
+    low-profile criminal and occult Syndicate infiltrated the complex through the
     rear pass (Map 1D-v1) and established a covert foothold behind the barracks.
 
     The introductory adventure begins at nearby **Talon Outpost** (in *The Wayfarer's
@@ -120,10 +119,10 @@ map_data:
     - Behind a concealed rotating stone door in Room 2 lies a hidden Syndicate research
       laboratory (Room 3) containing an alchemical dissection slab and a glowing blue
       Ceremorph Brain Jar, revealing covert trafficking in forbidden aberrations.
-    - Further south, a natural subterranean cavern breaks through the ancient elven
+    - Further south, a natural subterranean cavern breaks through the stone
       masonry floor, where double stone doors pulse with cerulean light—the subterranean
       ingress leading into the deeper sanctum of Magister Aurel Vey (Map 1C-v1).
-    - At the eastern end of the complex, a flight of broad elven stone stairs ascends
+    - At the eastern end of the complex, a flight of broad stone stairs ascends
       directly toward the upper trading halls and elemental boiler works (Map 1B-v1).
 
     --------------------------------------------------------------------------------
@@ -156,7 +155,7 @@ map_data:
     Key Chambers:
     - Zone 0: Exterior Canyon Approach Gorge (y: 0..1536 woxels)
       Sunlit alpine gorge carved between sheer granite bedrock, framed by pine trees
-      and mountain scrub. Ancient elven stone stairs ascend south toward the fortified
+      and mountain scrub. Stone stairs ascend south toward the fortified
       entrance to Vey's Fortress. Tactical connection to exterior cliff trails (Map 1D-v1).
 
     - Room 1: Fortified Guard Airlock & Armory (x: 2816..6144, y: 1536..2816 woxels)
@@ -184,12 +183,12 @@ map_data:
       manacles, skeletal remains, and the living VIP captive (Scholar Lyra Vance).
 
     - Room 5: Eastern Steps / Upstairs Exit (x: 6144..8192, y: 4352..5000 woxels)
-      A wide corridor finished in dressed elven masonry with steps ascending eastward
+      A wide corridor finished in dressed stone masonry with steps ascending eastward
       toward an open landing leading directly into the upper trade halls of Map 1B-v1.
 
     - Subterranean Cave & Ceremorph Portal (y: 5888..6656 woxels)
       A dark natural limestone cavern reached via a curved southern corridor. Bedrock
-      walls open onto an ancient threshold where heavy stone double doors radiate a
+      walls open onto a threshold where heavy stone double doors radiate a
       pulsing blue planar light, marking the gateway into Map 1C-v1.
 
     --------------------------------------------------------------------------------
@@ -197,7 +196,7 @@ map_data:
     --------------------------------------------------------------------------------
     - Exterior Ingress (Zone 0): Connects to the spur from Talon Outpost and the rear
       cliff trail (Map 1D-v1).
-    - Upstairs Ascent (Room 5): Broad elven stone stairs connect to the western receiving
+    - Upstairs Ascent (Room 5): Broad stone stairs connect to the western receiving
       hall of Map 1B-v1 (Upper Level).
     - Downstairs Descent (Cave Portal): Double stone doors connect directly into the
       upper threshold (C01/C02) of Map 1C-v1.

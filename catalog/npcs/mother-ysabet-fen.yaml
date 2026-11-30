@@ -65,13 +65,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Stout Halfling
   species_id: null
-  occupation: mother
+  occupation: village witch-healer
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Elder Stout Halfling with dark brown skin, white coiled hair, ritual shawl, herb bundle, blessing bowl, protective chalk, and seasonal charms.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -88,12 +89,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Elder Stout Halfling with dark brown skin, white coiled hair, ritual shawl, herb bundle, blessing bowl, protective chalk, and seasonal charms.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Druid / village witch-healer. Token source: SV_132_Mother_Safiya_Belu.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

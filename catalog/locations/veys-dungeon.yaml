@@ -4,11 +4,10 @@ record_type: location
 title: "Vey's Dungeon"
 aliases:
 - "Vey's Fortress"
-- "Silvaren"
 - "Bastion of the Whispering Crags"
 status: canon
 visibility: gm-only
-summary: "An ancient elven mountain fortress (Silvaren) in the Alpine range near Talon Outpost. Magister Aurel Vey allowed one former friend to run a business upstairs (1A-v3, 1B-v1), but over the years the friend became corrupt and hired questionable people while the Syndicate infiltrated the complex from the rear cliff pass (1D-v1)."
+summary: "A fortified mountain complex in the Alpine range near Talon Outpost. Magister Aurel Vey allowed one former friend to run a business upstairs (1A-v3, 1B-v1), but over the years the friend became corrupt and hired local thieves and mercenaries while a few operatives of the Syndicate infiltrated the complex from the rear cliff pass (1D-v1)."
 collection_ids:
 - severed-valleys
 location_ids:
@@ -17,14 +16,12 @@ area_ids: []
 keywords:
 - "Vey's Dungeon"
 - "Vey's Fortress"
-- "Silvaren"
 - "Talon Outpost"
 - "Elen-Solaar"
 - "Harrowed Verge"
 tags:
 - veys-dungeon
 - alpine
-- elven-ruins
 canon_dependencies: []
 related_ids:
 - npc.severed-valleys.aurel-vey
@@ -98,12 +95,12 @@ provenance:
   ownership_or_license: operator-supplied
   source_asset_id: null
   transformations:
-  - Reconciled with operator lore rulings (2026-11-10): elven (Silvaren) origin, Vey's corrupt former friend upstairs, Fire Elemental upper-room heist mechanics, Syndicate rear-pass operations, and complete removal of Idea Group maps (1E-v1, 1F-v1, 1H-v1).
+  - Reconciled with operator lore rulings: Vey's corrupt former friend upstairs with local thieves and mercenaries, Fire Elemental upper-room heist mechanics, Syndicate rear-pass operations, and complete removal of Idea Group maps (1E-v1, 1F-v1, 1H-v1).
   notes: ''
 publication:
   intended_game: None
   foundry_targets: []
-notes: "Vey's Fortress (Silvaren) is of ancient elven architecture, not dwarven. Magister Aurel Vey allowed one former friend to run a business out of the upper levels (1A-v3 and 1B-v1) so long as they stayed upstairs. Over the years, the friend became corrupt and hired questionable mercenaries. Vey has no love for the upstairs crew and would prefer they be cleared out, though the party probably does not meet Vey unless they descend into the deeper levels (1C-v1) and look for him. Meanwhile, the low-profile Syndicate operates primarily through the rear cliff pass (1D-v1) and a secret lab behind the 1A-v3 barracks. Former Idea Group maps (1E-v1, 1F-v1, 1H-v1) have been completely decoupled and stripped of all Vey references."
+notes: "Magister Aurel Vey allowed one former friend to run a business out of the upper levels (1A-v3 and 1B-v1) so long as they stayed upstairs. Over the years, the friend became corrupt and hired local thieves and mercenaries. Vey has no love for the upstairs crew and would prefer they be cleared out, though the party probably does not meet Vey unless they descend into the deeper levels (1C-v1) and look for him. Meanwhile, a few operatives of the low-profile Syndicate operate primarily through the rear cliff pass (1D-v1) and a secret lab behind the 1A-v3 barracks. Former Idea Group maps (1E-v1, 1F-v1, 1H-v1) have been completely decoupled and stripped of all Vey references."
 geography:
   location_kind: dungeon
   parent_location_id: location.severed-valleys.severed-valleys
@@ -116,7 +113,7 @@ geography:
   biomes:
   - name: high alpine crags
     role: primary
-    notes: Ancient elven stone citadel built into the sheer cliffs of Mount Vey.
+    notes: Fortified stone complex built into the sheer cliffs of Mount Vey.
   access_notes: "Front approach ascends from Talon Outpost via The Crossroads Stone to the 1A-v3 gatehouse overlooking the deep valley of Elen-Solaar; rear cliff pass (1D-v1) connects to the subterranean cavern (1C-v1) and descends south toward the Harrowed Verge and Vael-Solaar."
   spatial_notes: "Active Vey's Fortress consists of five maps: 1A-v3 (front gatehouse/intake), 1B-v1 (upper trade hall and elemental boiler), 1C-v1 (Vey's botanical lower threshold), 1D-v1 (rear cliff pass and Syndicate hoist), and 1G-v1 (sealed utility and armory vault)."
 population:
@@ -145,7 +142,7 @@ maps:
   other_map_asset_ids: []
   map_revision_notes: "The active Vey's Fortress map set comprises 1A-v3, 1B-v1, 1C-v1, 1D-v1, and 1G-v1."
 current_condition:
-  summary: "Vey's corrupt former friend and his hired mercenaries occupy the upper gatehouse and trade hall (1A-v3, 1B-v1), the Syndicate conducts covert operations through the rear pass (1D-v1) and secret lab, and Magister Vey remains secluded in his overgrown subterranean sanctum (1C-v1). Vey kidnapped and mistreated a Fire Elemental for mechanical and magical power, trapping it in the crucible boiler in Room B04—an act he deeply regrets. If released, the elemental will attack the upstairs fortress guards in its fury; it did NOT blow a hole in the roof and did NOT burn Vey's house down. Vey resides in deep subterranean level 1C-v1 (Room C05) accompanied by Oakenheart, has no love for the people upstairs, and wants them cleared out. The fortress is of ancient Elven construction (linked to Elen-Solaar / Vael-Solaar) with no Dwarven architectural origin. There are no Crag Griffons in 1D-v1."
+  summary: "Vey's corrupt former friend and local thieves and mercenaries occupy the upper gatehouse and trade hall (1A-v3, 1B-v1), a few operatives of the Syndicate conduct covert operations through the rear pass (1D-v1) and secret lab, and Magister Vey remains secluded in his overgrown subterranean sanctum (1C-v1). Vey kidnapped and mistreated a Fire Elemental for mechanical and magical power, trapping it in the crucible boiler in Room B04—an act he deeply regrets. If released, the elemental will attack the upstairs fortress guards in its fury; it did NOT blow a hole in the roof and did NOT burn Vey's house down. Vey resides in deep subterranean level 1C-v1 (Room C05) accompanied by Oakenheart, has no love for the people upstairs, and wants them cleared out. There are no Crag Griffons in 1D-v1."
   effective_from_event_id: null
   source_references: []
   notes: ''

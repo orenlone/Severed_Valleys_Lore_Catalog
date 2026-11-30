@@ -24,6 +24,7 @@ related_ids:
 - location.severed-valleys.harrowed-verge
 - location.severed-valleys.veys-dungeon
 - location.severed-valleys.elen-solaar
+- story.severed-valleys.elves-of-vael-solaar
 source_manuscripts: []
 asset_ids: []
 conflict_ids: []
@@ -64,7 +65,8 @@ population:
   creature_ids: []
   faction_ids: []
 story_links:
-  story_ids: []
+  story_ids:
+  - story.severed-valleys.elves-of-vael-solaar
   adventure_ids: []
   encounter_ids: []
   event_ids: []

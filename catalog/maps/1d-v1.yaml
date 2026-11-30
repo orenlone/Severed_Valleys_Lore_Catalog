@@ -39,12 +39,12 @@ source_references:
   ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
   locator: Entire locked synopsis
   evidence_kind: direct
-  notes: Reconciled with operator lore rulings (2026-11-10) removing Crag Griffons and anachronistic firearms/western terminology, and linking Elen-Solaar and the southern route to the Harrowed Verge.
+  notes: Reconciled with operator lore rulings removing Crag Griffons and anachronistic firearms/western terminology, and linking Elen-Solaar and the southern route to the Harrowed Verge.
 - source_path: C:/Work/DungeonDraft/Maps/docs/MAP_BACKSTORIES.md
   ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
   locator: Map 1D-v1
   evidence_kind: direct
-  notes: Reconciled with operator lore rulings (2026-11-10) removing gryphons.
+  notes: Reconciled with operator lore rulings removing gryphons.
 - source_path: docs/logs/canon-decisions/decision-20261101-veys-dungeon-maps.md
   ingestion_batch_id: ingest-20261101-veys-dungeon-maps
   locator: Owner approval and controlling corrections
@@ -60,19 +60,19 @@ provenance:
   - ingest-20261101-veys-dungeon-maps
   - ingest-20261102-veys-fortress-and-idea-group
   creator: ''
-  source: Operator-approved DungeonDraft map documents and 2026-11-10 lore rulings
+  source: Operator-approved DungeonDraft map documents and lore rulings
   created_or_acquired: '2026-11-01'
   ownership_or_license: operator-supplied
   source_asset_id: null
   transformations:
-  - Reconciled with operator lore rulings (2026-11-10): removed Crag Griffons completely; replaced anachronistic firearms/western tropes with high-fantasy medieval ranged combat; linked Elen-Solaar and the southern pass to the Harrowed Verge and Vael-Solaar.
+  - Reconciled with operator lore rulings: removed Crag Griffons completely; replaced anachronistic firearms/western tropes with high-fantasy medieval ranged combat; linked Elen-Solaar and the southern pass to the Harrowed Verge and Vael-Solaar.
   notes: ''
 publication:
   intended_game: None
   foundry_targets: []
 notes: "Operator ruling: No Crag Griffons appear on 1D-v1, and anachronistic firearm/western terminology is replaced with medieval fantasy equivalents. The Syndicate conducts most of its covert smuggling operations through this rear mountain pass (1D-v1 / 1D+), which connects south via cliff switchbacks and a gorge curtain wall (Set-1D-K--Set-2-Final-b) toward the undead-blighted Harrowed Verge and the ancient ruins of Vael-Solaar."
 map_data:
-  backstory: "Ancient stonecutters originally cut these rear cliff paths and installed hoists to move stone behind Silvaren (Vey's Fortress). Because Talon Outpost guards the main western road, the low-profile Syndicate now conducts most of its operations through this back pass, hauling contraband up the cliffside hoist and slipping it into the subterranean cavern (1C-v1). Guarded breastworks, crossbow lookouts, and heavy loot caches make the exposed route a perilous daylight engagement overlooking the sunken valley ruins of Elen-Solaar."
+  backstory: "Stonecutters originally cut these rear cliff paths and installed hoists to move stone behind Vey's Fortress. Because Talon Outpost guards the main western road, the low-profile Syndicate now conducts most of its operations through this back pass, hauling contraband up the cliffside hoist and slipping it into the subterranean cavern (1C-v1). Guarded breastworks, crossbow lookouts, and heavy loot caches make the exposed route a perilous daylight engagement overlooking the sunken valley ruins of Elen-Solaar."
   synopsis: |
     # STORY AND MAP SYNOPSIS: 1D-v1
     ================================================================================

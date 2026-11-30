@@ -54,13 +54,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Half-Orc
   species_id: null
-  occupation: ''
+  occupation: master seamstress
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Half-Orc matriarch with warm olive-green skin, graying braided crown, polished tusks, burgundy artisan vest, silver shears, and enchanted silk.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -77,12 +78,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Half-Orc matriarch with warm olive-green skin, graying braided crown, polished tusks, burgundy artisan vest, silver shears, and enchanted silk.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Artificer / master seamstress. Token source: SV_122_Maresh_Kethari.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

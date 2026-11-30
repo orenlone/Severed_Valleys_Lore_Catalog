@@ -52,13 +52,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: High Elf
   species_id: null
-  occupation: ''
+  occupation: historical noble
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Pre-Shattering High Elf with luminous golden-ivory skin, long sun-gold hair, emerald eyes, cloth-of-gold gown, and a crystalline rose.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -75,12 +76,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Pre-Shattering High Elf with luminous golden-ivory skin, long sun-gold hair, emerald eyes, cloth-of-gold gown, and a crystalline rose.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Sorcerer / historical noble. Token source: SV_120_Elyndra_Saelovar.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

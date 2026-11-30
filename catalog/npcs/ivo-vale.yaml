@@ -59,13 +59,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Human
   species_id: null
-  occupation: ''
+  occupation: retired traveler
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Elder Yoruba-inspired human with deep dark-brown skin, close silver beard, indigo-and-gold mantle, melancholy eyes, and an heirloom compass.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -82,12 +83,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Elder Yoruba-inspired human with deep dark-brown skin, close silver beard, indigo-and-gold mantle, melancholy eyes, and an heirloom compass.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Ranger / retired traveler. Token source: SV_114_Babatunde_Aderin.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

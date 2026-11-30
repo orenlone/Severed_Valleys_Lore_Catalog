@@ -1031,7 +1031,6 @@ locations:
   title: Vey's Dungeon
   aliases:
   - Vey's Fortress
-  - Silvaren
   - Bastion of the Whispering Crags
   status: canon
   location_kind: dungeon
@@ -1048,16 +1047,14 @@ locations:
   keywords:
   - Vey's Dungeon
   - Vey's Fortress
-  - Silvaren
   - Talon Outpost
   - Elen-Solaar
   - Harrowed Verge
   tags:
   - veys-dungeon
   - alpine
-  - elven-ruins
-  summary: An ancient elven mountain fortress (Silvaren) in the Alpine range near
-    Talon Outpost. Magister Aurel Vey allowed one former friend to run a business
-    upstairs (1A-v3, 1B-v1), but over the years the friend became corrupt and hired
-    questionable people while the Syndicate infiltrated the complex from the rear
+  summary: A fortified mountain complex in the Alpine range near Talon Outpost. Magister
+    Aurel Vey allowed one former friend to run a business upstairs (1A-v3, 1B-v1),
+    but over the years the friend became corrupt and hired local thieves and mercenaries
+    while a few operatives of the Syndicate infiltrated the complex from the rear
     cliff pass (1D-v1).

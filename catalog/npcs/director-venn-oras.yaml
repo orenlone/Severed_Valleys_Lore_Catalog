@@ -70,18 +70,20 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Wood Elf
   species_id: null
-  occupation: director
+  occupation: DFA director
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Mature Wood Elf with chestnut-bronze skin, silver-white braided hair, hazel eyes, forest-green administrative brocade, and departmental seals.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
   current_location_id: location.severed-valleys.oakhaven
-  faction_ids: []
+  faction_ids:
+  - faction.severed-valleys.department-of-forbidden-archaeology
   relationship_ids: []
   event_ids: []
   chronology_notes: ''
@@ -93,12 +95,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Mature Wood Elf with chestnut-bronze skin, silver-white braided hair, hazel eyes, forest-green administrative brocade, and departmental seals.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Wizard (Scribes) / DFA director. Token source: SV_103_Director_Thaelir_Vaeross.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

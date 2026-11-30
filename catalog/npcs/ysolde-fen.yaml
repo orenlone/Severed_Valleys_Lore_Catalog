@@ -52,13 +52,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Stout Halfling
   species_id: null
-  occupation: ''
+  occupation: young herbalist
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Young Stout Halfling with warm brown skin, copper curls, determined green eyes, patched field dress, healing-herb basket, pruning knife, and protective ward ribbons.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -75,12 +76,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Young Stout Halfling with warm brown skin, copper curls, determined green eyes, patched field dress, healing-herb basket, pruning knife, and protective ward ribbons.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Druid / young herbalist. Token source: SV_154_Yara_Belu.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

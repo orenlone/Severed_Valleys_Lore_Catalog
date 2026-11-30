@@ -53,13 +53,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Stout Halfling
   species_id: null
-  occupation: prior
+  occupation: monastery prior
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Elder Stout Halfling with medium-brown skin, bald crown, white side curls, formal saffron-and-charcoal vestments, abbey keys, and a worn seal.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.unassigned
@@ -77,12 +78,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Elder Stout Halfling with medium-brown skin, bald crown, white side curls, formal saffron-and-charcoal vestments, abbey keys, and a worn seal.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Cleric / monastery prior. Token source: SV_138_Prior_Belro_Tavan.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

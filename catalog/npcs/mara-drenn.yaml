@@ -54,13 +54,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: she/her
+  ancestry_or_species: Earth Genasi
   species_id: null
-  occupation: ''
+  occupation: mine owner
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Granite-brown Earth Genasi with copper and pyrite veins, dark braids, mining armor, ore pouch, and glowing agromantic pickaxe.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -77,12 +78,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Granite-brown Earth Genasi with copper and pyrite veins, dark braids, mining armor, ore pouch, and glowing agromantic pickaxe.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Fighter / mine owner. Token source: SV_124_Tazara_Khurum.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

@@ -6,7 +6,8 @@ aliases:
 - Lookout Daryna Vale
 status: canon
 visibility: internal
-summary: 'Lookout Daryna Vale — Early warning lookout for the cliff hoist and cave mouth leading to 1C. in Map 1D-v1 (Lower Switchback & Cave Mouth Entry).'
+summary: Lookout Daryna Vale — Early warning lookout for the cliff hoist and cave
+  mouth leading to 1C. in Map 1D-v1 (Lower Switchback & Cave Mouth Entry).
 collection_ids:
 - severed-valleys
 location_ids:
@@ -37,15 +38,22 @@ source_references: []
 claims: []
 identity:
   name: Lookout Daryna Vale
-  lineage: 'Human Woman (she/her) (Slavic), light crossbow & brass signal horn'
-  occupation: 'Early warning lookout for the cliff hoist and cave mouth leading to 1C.'
-  location: 'Map 1D-v1 (Lower Switchback & Cave Mouth Entry)'
+  lineage: Human Woman (she/her) (Slavic), light crossbow & brass signal horn
+  occupation: Early warning lookout for the cliff hoist and cave mouth leading to
+    1C.
+  location: Map 1D-v1 (Lower Switchback & Cave Mouth Entry)
+  ancestry_or_species: Human (Slavic)
+  pronouns: she/her
 appearance:
-  visual_description: 'Early warning lookout for the cliff hoist and cave mouth leading to 1C. (Human Woman (she/her) (Slavic), light crossbow & brass signal horn). Depicted in token SV_185_Lookout_Daryna_Vale.png.'
+  visual_description: Early warning lookout for the cliff hoist and cave mouth leading
+    to 1C. (Human Woman (she/her) (Slavic), light crossbow & brass signal horn). Depicted
+    in token SV_185_Lookout_Daryna_Vale.png.
 personality:
-  traits: 'Alert, shivering from the gorge wind, quick to sound her signal horn at unexpected movement.'
+  traits: Alert, shivering from the gorge wind, quick to sound her signal horn at
+    unexpected movement.
 background:
-  history: 'Grew up in the alpine foothills; knows every natural echo in Needlewash Gorge.'
+  history: Grew up in the alpine foothills; knows every natural echo in Needlewash
+    Gorge.
 voice:
-  model_id: '6877aabea99d4b41a874f475e4cf37e4'
+  model_id: 6877aabea99d4b41a874f475e4cf37e4
 notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

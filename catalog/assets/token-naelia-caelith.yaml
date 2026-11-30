@@ -1,20 +1,20 @@
 schema_version: 2
-id: asset.severed-valleys.token-naelia-fenn
+id: asset.severed-valleys.token-naelia-caelith
 record_type: asset
-title: Token — Naelia Fenn
+title: Token — Naelia Caelith
 aliases:
-- SV_167_Naelia_Fenn.png
+- SV_167_Naelia_Caelith.png
 status: canon
 visibility: internal
-summary: Accepted canonical NPC token for Naelia Fenn (Pack-mule and draft-beast wrangler, harness repair specialist.).
+summary: Accepted canonical NPC token for Naelia Caelith (High Elf Woman; pack-mule and draft-beast wrangler, harness repair specialist.).
 collection_ids:
 - severed-valleys
 location_ids:
 - location.severed-valleys.the-vael
 area_ids: []
 keywords:
-- Naelia Fenn
-- SV_167_Naelia_Fenn.png
+- Naelia Caelith
+- SV_167_Naelia_Caelith.png
 - graphic token
 - Set 1 Vey Fortress
 - Talon Outpost
@@ -26,7 +26,7 @@ tags:
 - visual-source-of-truth
 canon_dependencies: []
 related_ids:
-- npc.severed-valleys.naelia-fenn
+- npc.severed-valleys.naelia-caelith
 source_manuscripts: []
 asset_ids: []
 conflict_ids: []
@@ -35,7 +35,7 @@ claims: []
 provenance:
   source_type: operator-directed-reconciliation
   source_paths:
-  - assets/tokens/npcs/SV_167_Naelia_Fenn.png
+  - assets/tokens/npcs/SV_167_Naelia_Caelith.png
   ingestion_batch_ids:
   - ingest-20261111-batch-4-vael-chronicles-1
   creator: ''
@@ -44,14 +44,14 @@ provenance:
   ownership_or_license: operator-supplied
   source_asset_id: null
   transformations:
-  - Ingested into tektos-lite and Lore Catalog token libraries for The Vael Chronicles #1.
-  notes: 'Authoritative runtime filename: SV_167_Naelia_Fenn.png.'
+  - Ingested into tektos-lite and Lore Catalog token libraries for The Vael Chronicles #1 as High Elf Woman Naelia Caelith.
+  notes: 'Authoritative runtime filename: SV_167_Naelia_Caelith.png.'
 publication:
   intended_game: None
   foundry_targets: []
 notes: ''
 file:
-  path: assets/tokens/npcs/SV_167_Naelia_Fenn.png
+  path: assets/tokens/npcs/SV_167_Naelia_Caelith.png
   media_type: image/png
   sha256: 28c2ea196aa3ae2a1fa917ccc299c2f002f427ee9bba13e6e1c277ec040ec2fa
   byte_size: 6642544
@@ -60,7 +60,7 @@ file:
   duration_seconds: null
 usage:
   subject_ids:
-  - npc.severed-valleys.naelia-fenn
+  - npc.severed-valleys.naelia-caelith
   manuscript_ids: []
   allowed_transformations: []
   publication_restrictions: []

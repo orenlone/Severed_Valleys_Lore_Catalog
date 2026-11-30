@@ -4021,12 +4021,12 @@ records:
     An elderly gray-green Orc woman with a lined face, pointed ears, layered shawls,
     and crates of herbs and salvaged goods.'
   adventure_facets: null
-- id: asset.severed-valleys.token-naelia-fenn
-  path: catalog/assets/token-naelia-fenn.yaml
+- id: asset.severed-valleys.token-naelia-caelith
+  path: catalog/assets/token-naelia-caelith.yaml
   record_type: asset
-  title: Token — Naelia Fenn
+  title: Token — Naelia Caelith
   aliases:
-  - SV_167_Naelia_Fenn.png
+  - SV_167_Naelia_Caelith.png
   status: canon
   collection_ids:
   - severed-valleys
@@ -4034,8 +4034,8 @@ records:
   - location.severed-valleys.the-vael
   area_ids: []
   keywords:
-  - Naelia Fenn
-  - SV_167_Naelia_Fenn.png
+  - Naelia Caelith
+  - SV_167_Naelia_Caelith.png
   - graphic token
   - Set 1 Vey Fortress
   - Talon Outpost
@@ -4045,7 +4045,7 @@ records:
   - token
   - token-backed
   - visual-source-of-truth
-  summary: Accepted canonical NPC token for Naelia Fenn (Pack-mule and draft-beast
+  summary: Accepted canonical NPC token for Naelia Caelith (High Elf Woman; pack-mule and draft-beast
     wrangler, harness repair specialist.).
   adventure_facets: null
 - id: asset.severed-valleys.token-nella-brine
@@ -7961,7 +7961,7 @@ records:
   - The Predator
   - The Harrower
   - Context-Eater
-  status: draft
+  status: canon
   collection_ids:
   - severed-valleys
   location_ids: []
@@ -7979,8 +7979,9 @@ records:
   - patron
   - cosmology
   - non-actor
-  summary: A distant deity and conceptual patron whose predatory influence underlies
-    the Shattering crisis, but who never appears as a direct gameplay actor.
+  summary: The distant Predator entity whose connection to the physical world was
+    severed by the Agromancers, sealing it into an eternal blindness and self-contained
+    fantasy behind the Shroud; it never appears as a direct gameplay actor.
   adventure_facets: null
 - id: deity.severed-valleys.keesha
   path: catalog/deities/keesha.yaml
@@ -8011,35 +8012,47 @@ records:
   - severed-valleys
   location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
+  - location.severed-valleys.vael-solaar
   area_ids: []
   keywords:
   - Scorched Earth Defense
   - veil
   - separation
+  - Vael-Solaar star portal
+  - feedback loop
   tags:
   - historical-event
-  summary: The Agromancers' imperfect Scorched Earth Defense, which severed relationships
-    among groups of consciousness and manifested reality to restrict Gar De Shah's
-    access.
+  - cosmology
+  summary: The cataclysmic dimensional separation that occurred when the Agromancers
+    worked with the Vael-Solaar elves to seal Gar-De-Shah into eternal blindness and
+    the Vael-Solaar star-portal was destroyed, creating an unintended feedback loop
+    of separation across The Vael.
   adventure_facets: null
 - id: faction.severed-valleys.agromancers
   path: catalog/factions/agromancers.yaml
   record_type: faction
   title: The Agromancers
   aliases: []
-  status: draft
+  status: canon
   collection_ids:
   - severed-valleys
   location_ids:
-  - location.severed-valleys.unassigned
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - The Agromancers
+  - Agromancy
+  - Wizard Tradition
+  - The Shroud
+  - The Shattering
   tags:
-  - faction
-  summary: A diverse occult tradition of mathematicians, arcanists, philosophers,
-    healers, artists, and other reality-workers who discovered the mathematical structure
-    of consciousness.
+  - wizard-tradition
+  - non-faction
+  - cosmology
+  summary: An ancient wizard tradition—not a political faction—of reality-working
+    arcanists who severed the connection between Gar-De-Shah's dimension and the physical
+    world around The Vael, weaving the Shroud to seal the Predator into eternal blindness.
   adventure_facets: null
 - id: faction.severed-valleys.crimson-synod
   path: catalog/factions/crimson-synod.yaml
@@ -8394,8 +8407,8 @@ records:
   - Vey's Fortress
   tags:
   - veys-dungeon
-  summary: An ancient elven-forged warhammer stored in the sealed armory vault (1G-v1
-    Room G06) of Vey's Fortress.
+  summary: An ancient warhammer stored in the sealed armory vault (1G-v1 Room G06)
+    of Vey's Fortress.
   adventure_facets: null
 - id: item.severed-valleys.grave-wax
   path: catalog/items/grave-wax.yaml
@@ -8435,8 +8448,8 @@ records:
   - Vey's Fortress
   tags:
   - veys-dungeon
-  summary: An ancient elven-forged longsword displayed in the sealed vault (1G-v1
-    Room G07) of Vey's Fortress.
+  summary: An ancient longsword displayed in the sealed vault (1G-v1 Room G07) of
+    Vey's Fortress.
   adventure_facets: null
 - id: item.severed-valleys.sanguine-map
   path: catalog/items/sanguine-map.yaml
@@ -9436,7 +9449,6 @@ records:
   title: Vey's Dungeon
   aliases:
   - Vey's Fortress
-  - Silvaren
   - Bastion of the Whispering Crags
   status: canon
   collection_ids:
@@ -9447,18 +9459,16 @@ records:
   keywords:
   - Vey's Dungeon
   - Vey's Fortress
-  - Silvaren
   - Talon Outpost
   - Elen-Solaar
   - Harrowed Verge
   tags:
   - veys-dungeon
   - alpine
-  - elven-ruins
-  summary: An ancient elven mountain fortress (Silvaren) in the Alpine range near
-    Talon Outpost. Magister Aurel Vey allowed one former friend to run a business
-    upstairs (1A-v3, 1B-v1), but over the years the friend became corrupt and hired
-    questionable people while the Syndicate infiltrated the complex from the rear
+  summary: A fortified mountain complex in the Alpine range near Talon Outpost. Magister
+    Aurel Vey allowed one former friend to run a business upstairs (1A-v3, 1B-v1),
+    but over the years the friend became corrupt and hired local thieves and mercenaries
+    while a few operatives of the Syndicate infiltrated the complex from the rear
     cliff pass (1D-v1).
   adventure_facets: null
 - id: map.severed-valleys.1a-v3
@@ -9476,16 +9486,14 @@ records:
   - 1A-v3
   - Vey's Dungeon
   - Vey's Fortress
-  - Silvaren
   - Talon Outpost
   tags:
   - map
   - maps
   - veys-dungeon
-  summary: Guarded front gatehouse and intake chambers of Vey's Fortress (Silvaren),
-    operated by hirelings of Vey's corrupt former friend alongside a concealed Syndicate
-    specimen laboratory (Room 3), prison cells (Room 4), and routes to 1B-v1, 1C-v1,
-    and 1D-v1.
+  summary: Guarded front gatehouse and intake chambers of Vey's Fortress, operated
+    by hirelings of Vey's corrupt former friend alongside a concealed Syndicate specimen
+    laboratory (Room 3), prison cells (Room 4), and routes to 1B-v1, 1C-v1, and 1D-v1.
   adventure_facets: null
 - id: map.severed-valleys.1b-v1
   path: catalog/maps/1b-v1.yaml
@@ -9502,16 +9510,15 @@ records:
   - 1B-v1
   - Vey's Dungeon
   - Vey's Fortress
-  - Silvaren
   - Fire Elemental
   tags:
   - map
   - maps
   - veys-dungeon
-  summary: Upper halls of Vey's Fortress (Silvaren) where Vey's corrupt former friend
-    runs a dubious trading operation powered by the furious Fire Elemental whom Vey
-    kidnapped and mistreated for power. Releasing the elemental kills many of the
-    upstairs guards so the party can rob the upper room.
+  summary: Upper halls of Vey's Fortress where Vey's corrupt former friend runs a
+    dubious trading operation powered by the furious Fire Elemental whom Vey kidnapped
+    and mistreated for power. Releasing the elemental kills many of the upstairs guards
+    so the party can rob the upper room.
   adventure_facets: null
 - id: map.severed-valleys.1c-v1
   path: catalog/maps/1c-v1.yaml
@@ -9528,13 +9535,12 @@ records:
   - 1C-v1
   - Vey's Dungeon
   - Vey's Fortress
-  - Silvaren
   tags:
   - map
   - maps
   - veys-dungeon
-  summary: Magister Aurel Vey's overgrown subterranean elven threshold and botanical
-    sanctum, where the secluded Agromancer maintains protective wards alongside Oakenheart
+  summary: Magister Aurel Vey's overgrown subterranean threshold and botanical sanctum,
+    where the secluded Agromancer maintains protective wards alongside Oakenheart
     the Treant and offers the Counter-Sigil and Vey's Scroll of Sword Diffusion to
     parties who seek him out.
   adventure_facets: null
@@ -9626,7 +9632,6 @@ records:
   - 1G-v1
   - Vey's Dungeon
   - Vey's Fortress
-  - Silvaren
   - Eagle's Nest
   - Fire Beetles
   - Animated Flying Longswords
@@ -9634,11 +9639,11 @@ records:
   - map
   - maps
   - veys-dungeon
-  summary: Sealed ancient elven weapon stores and armory vault beneath Vey's Fortress,
-    where the G02 scout camp holds the secret that the Town Mayor of Eagle's Nest
-    is a Syndicate spy, the Animated Flying Longswords (G05) are diffused using Vey's
-    Scroll of Sword Diffusion from 1C-v1, and the Fire Beetles (G04) are killed by
-    dipping those longswords into the runoff water on the West side of the map (G03).
+  summary: Sealed weapon stores and armory vault beneath Vey's Fortress, where the
+    G02 scout camp holds the secret that the Town Mayor of Eagle's Nest is a Syndicate
+    spy, the Animated Flying Longswords (G05) are diffused using Vey's Scroll of Sword
+    Diffusion from 1C-v1, and the Fire Beetles (G04) are killed by dipping those longswords
+    into the runoff water on the West side of the map (G03).
   adventure_facets: null
 - id: map.severed-valleys.1h-v1
   path: catalog/maps/1h-v1.yaml
@@ -12908,12 +12913,12 @@ records:
   summary: Urda's stall is the Mud Market's clearinghouse for small salvage, household
     remedies, and news too minor for Garrick's counter.
   adventure_facets: null
-- id: npc.severed-valleys.naelia-fenn
-  path: catalog/npcs/naelia-fenn.yaml
+- id: npc.severed-valleys.naelia-caelith
+  path: catalog/npcs/naelia-caelith.yaml
   record_type: npc
-  title: Naelia Fenn
+  title: Naelia Caelith
   aliases:
-  - Naelia Fenn
+  - Naelia Caelith
   status: canon
   collection_ids:
   - severed-valleys
@@ -12921,8 +12926,8 @@ records:
   - location.severed-valleys.the-vael
   area_ids: []
   keywords:
-  - Naelia Fenn
-  - SV_167_Naelia_Fenn.png
+  - Naelia Caelith
+  - SV_167_Naelia_Caelith.png
   - Set 1
   - Talon Outpost
   - Vey Fortress
@@ -12933,7 +12938,7 @@ records:
   - token-backed
   - set-1
   - vael-chronicles
-  summary: Naelia Fenn — Pack-mule and draft-beast wrangler, harness repair specialist.
+  summary: Naelia Caelith — Pack-mule and draft-beast wrangler, harness repair specialist.
     in Outpost Stables & Paddock.
   adventure_facets: null
 - id: npc.severed-valleys.nella-brine
@@ -16023,4 +16028,40 @@ records:
   - historical-account
   summary: The historical thread connecting the Agromancers' discoveries, Gar De Shah's
     threat and decline, the Shattering, and the present Severed Valleys.
+  adventure_facets: null
+- id: story.severed-valleys.elves-of-vael-solaar
+  path: catalog/stories/elves-of-vael-solaar.yaml
+  record_type: story
+  title: The Elves of Vael-Solaar and the Star-Portal Rumor
+  aliases:
+  - The Vael-Solaar Elves
+  - The Star-Portal Departure of Vael-Solaar
+  status: canon
+  collection_ids:
+  - severed-valleys
+  location_ids:
+  - location.severed-valleys.vael-solaar
+  - location.severed-valleys.elen-solaar
+  - location.severed-valleys.the-vael
+  - location.severed-valleys.severed-valleys
+  area_ids: []
+  keywords:
+  - Vael-Solaar
+  - Elen-Solaar
+  - Elves of Vael-Solaar
+  - star portal
+  - The Shattering
+  - Gar De Shah
+  - The Agromancers
+  - feedback loop
+  tags:
+  - historical-account
+  - legend
+  - elven-ruins
+  - shattering
+  summary: The mysterious elves tied to Vael-Solaar believed they came from another
+    star in the sky and sought to return through a portal; it is rumored that their
+    collaboration with the Agromancers to blind Gar-De-Shah—and their destruction of
+    the star-portal so they could not be followed—accidentally triggered the dimensional
+    feedback loop that caused the Shattering.
   adventure_facets: null

@@ -55,13 +55,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Silver Dragonborn
   species_id: null
   occupation: magistrate
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Silver Dragonborn with frosted scales, ringed crest spines, icy eyes, purple-and-black ermine-trimmed robes, and the Seal of Oakhaven.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -78,12 +79,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Silver Dragonborn with frosted scales, ringed crest spines, icy eyes, purple-and-black ermine-trimmed robes, and the Seal of Oakhaven.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Expert / magistrate. Token source: SV_123_Magistrate_Rhazek_Sorynth.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

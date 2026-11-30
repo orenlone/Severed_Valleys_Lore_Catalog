@@ -6,7 +6,9 @@ aliases:
 - Master Artificer Corin Nareth
 status: canon
 visibility: internal
-summary: 'Master Artificer Corin Nareth — Chief engineer forced to maintain the bound fire elemental boiler heating the upper fortress. in Map 1B-v1, Room B03/B04 (Elemental Boiler Room & Steam Pipe Floor).'
+summary: Master Artificer Corin Nareth — Chief engineer forced to maintain the bound
+  fire elemental boiler heating the upper fortress. in Map 1B-v1, Room B03/B04 (Elemental
+  Boiler Room & Steam Pipe Floor).
 collection_ids:
 - severed-valleys
 location_ids:
@@ -37,15 +39,24 @@ source_references: []
 claims: []
 identity:
   name: Master Artificer Corin Nareth
-  lineage: 'Half-Elf Man (he/him), soot-streaked chief engineer'
-  occupation: 'Chief engineer forced to maintain the bound fire elemental boiler heating the upper fortress.'
-  location: 'Map 1B-v1, Room B03/B04 (Elemental Boiler Room & Steam Pipe Floor)'
+  lineage: Half-Elf Man (he/him), soot-streaked chief engineer
+  occupation: Chief engineer forced to maintain the bound fire elemental boiler heating
+    the upper fortress.
+  location: Map 1B-v1, Room B03/B04 (Elemental Boiler Room & Steam Pipe Floor)
+  ancestry_or_species: Half-Elf
+  pronouns: he/him
 appearance:
-  visual_description: 'Chief engineer forced to maintain the bound fire elemental boiler heating the upper fortress. (Half-Elf Man (he/him), soot-streaked chief engineer). Depicted in token SV_159_Master_Artificer_Corin_Nareth.png.'
+  visual_description: Chief engineer forced to maintain the bound fire elemental boiler
+    heating the upper fortress. (Half-Elf Man (he/him), soot-streaked chief engineer).
+    Depicted in token SV_159_Master_Artificer_Corin_Nareth.png.
 personality:
-  traits: 'Terrified, exhausted, frantically monitoring steam gauges; terrified the trapped elemental is going to incinerate him.'
+  traits: Terrified, exhausted, frantically monitoring steam gauges; terrified the
+    trapped elemental is going to incinerate him.
 background:
-  history: 'Captured from an alpine ironworks and forced by Sula Vahn to keep the ancient boiler running. Discovered that the boiler doesn''t run on coal—it draws heat from an enraged fire elemental trapped in an iron containment cell by Ansel Vey centuries ago.'
+  history: Captured from an alpine ironworks and forced by Sula Vahn to keep the ancient
+    boiler running. Discovered that the boiler doesn't run on coal—it draws heat from
+    an enraged fire elemental trapped in an iron containment cell by Ansel Vey centuries
+    ago.
 voice:
-  model_id: '6d74b73ad609442d989c4102baad0053'
+  model_id: 6d74b73ad609442d989c4102baad0053
 notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

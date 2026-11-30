@@ -60,13 +60,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: he/him
+  ancestry_or_species: Deep Gnome (Svirfneblin)
   species_id: null
-  occupation: ''
+  occupation: local historian and witness
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Deep Gnome man with slate-gray skin, neatly cropped pale hair, modest civic clothes, old Oakhaven documents, ledger, and a careful observant expression.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -83,12 +84,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Deep Gnome man with slate-gray skin, neatly cropped pale hair, modest civic clothes, old Oakhaven documents, ledger, and a careful observant expression.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Expert / local historian and witness. Token source: SV_150_Tovik_Nivrix.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'

@@ -54,13 +54,14 @@ publication:
   foundry_targets: []
 notes: ''
 identity:
-  pronouns: ''
-  ancestry_or_species: ''
+  pronouns: they/them
+  ancestry_or_species: Hexblood
   species_id: null
-  occupation: ''
+  occupation: local witch and herbal practitioner
   narrative_roles:
   - adventure NPC
-  distinguishing_features: []
+  distinguishing_features:
+  - Older Hexblood with russet-brown skin, subtle bark-like markings, black-and-copper hair, layered herb robes, warding cords, and a crooked blackthorn staff.
 continuity:
   current_status: unknown
   home_location_id: location.severed-valleys.oakhaven
@@ -77,12 +78,11 @@ presentation:
   personality: ''
   motivations: []
   voice_notes: ''
-  appearance: ''
+  appearance: Older Hexblood with russet-brown skin, subtle bark-like markings, black-and-copper hair, layered herb robes, warding cords, and a crooked blackthorn staff.
 mechanics:
-  system: None
+  system: D&D 5e
   dossier_status: draft
-  actor_notes: ''
+  actor_notes: 'Druid / local witch. Token source: SV_126_Saevrin_Of_The_Briar.png.'
   stat_block_ids: []
-
 voice:
   model_id: 'NA'
