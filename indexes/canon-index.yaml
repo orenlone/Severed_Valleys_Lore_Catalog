@@ -8096,8 +8096,10 @@ records:
   - faction
   - blackwood-basin
   - volume-1
-  summary: A mixed-discipline research institution whose Blackwood field office investigates
-    pre-Shattering sites under survey, medical, logistics, and containment rules.
+  summary: An Agromancer-linked, mixed-discipline investigation team headquartered
+    in Lumenreach (H7, The Nacre Crown) at the Hall of Recovered Arts, operating field
+    offices across the world—including Blackwood Basin—to investigate pre-Shattering
+    sites under survey, medical, logistics, and containment rules.
   adventure_facets: null
 - id: faction.severed-valleys.ironwood-watch
   path: catalog/factions/ironwood-watch.yaml
@@ -8272,10 +8274,11 @@ records:
   - Eagle's Nest
   tags:
   - veys-dungeon
-  summary: A low-profile criminal and occult syndicate operating primarily through
-    the rear cliff pass (1D-v1) behind Vey's Fortress, maintaining a covert specimen
-    lab behind the 1A-v3 barracks and holding a secret spy in the Town Mayor's office
-    of Eagle's Nest.
+  summary: A powerful magical and occult order—following the doctrine of the One Will
+    with ranks of Confessors, Tallymen, and Gathered—that also operates as a low-profile
+    criminal and espionage syndicate through the rear cliff pass (1D-v1) behind Vey's
+    Fortress, maintaining a covert specimen lab behind the 1A-v3 barracks and holding
+    a secret spy in the Town Mayor's office of Eagle's Nest.
   adventure_facets: null
 - id: item.severed-valleys.amulet-of-slumber
   path: catalog/items/amulet-of-slumber.yaml
@@ -8730,6 +8733,33 @@ records:
   summary: A jagged coast above a black sea, marked by decaying lighthouse towns,
     deep-sea threats, and creeping madness.
   adventure_facets: null
+- id: location.severed-valleys.drowned-march
+  path: catalog/locations/drowned-march.yaml
+  record_type: location
+  title: The Drowned March
+  aliases:
+  - Drowned March
+  status: canon
+  collection_ids:
+  - severed-valleys
+  location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
+  area_ids: []
+  keywords:
+  - The Drowned March
+  - Drowned March
+  - wetland corridor
+  - raised causeway
+  - marsh
+  tags:
+  - region
+  - wetland
+  - the-vael
+  summary: A broad, distant basin-side wetland corridor on The Vael traversed by sinking
+    raised causeways and marsh communities, completely distinct from The Drowned Coast
+    and The Ashen Wastes and far removed from the Harrowed Verge and Alpine sector.
+  adventure_facets: null
 - id: location.severed-valleys.eagles-nest
   path: catalog/locations/eagles-nest.yaml
   record_type: location
@@ -8751,10 +8781,11 @@ records:
   tags:
   - settlement
   - alpine
-  summary: A high-altitude city in the massive Alpine mountain range above Needlewash
-    Gorge, serving as the seat of a regional government that administers frontier
-    outposts such as Talon Outpost. Unknown to the public, its Town Mayor is a covert
-    Syndicate spy.
+  summary: A high-fantasy trading hub in the massive Alpine mountain range (Sector
+    1) rebuilt on ancient elven terraces along a continuous mountainside with multiple
+    approaches and a major north-south through-road, overlooking a ravine that leads
+    to Needlewash Gorge. It governs frontier outposts such as Talon Outpost, features
+    the Eagle's Nest Inn, and its Town Mayor is secretly a Syndicate spy.
   adventure_facets: null
 - id: location.severed-valleys.elen-solaar
   path: catalog/locations/elen-solaar.yaml
@@ -10851,8 +10882,8 @@ records:
   - token-backed
   - set-1
   - vael-chronicles
-  summary: Deren Cole — Cook, brewer of small ale, cellar manager. in The Roost Kitchen
-    & Root Cellar.
+  summary: Deren Cole — Cook, brewer of small ale, cellar manager. in The Wayfarer's
+    Rest Kitchen & Root Cellar (Talon Outpost).
   adventure_facets: null
 - id: npc.severed-valleys.dfa-surveyor-apprentice
   path: catalog/npcs/dfa-surveyor-apprentice.yaml
@@ -11500,7 +11531,7 @@ records:
   - set-1
   - vael-chronicles
   summary: Hessa Vale — Innkeeper, provisioner of warm hearths, and informal news
-    broker. in Common Room & Tap counter, The Roost Inn.
+    broker. in Common Room & Tap counter, The Wayfarer's Rest (Talon Outpost).
   adventure_facets: null
 - id: npc.severed-valleys.high-priestess-zara
   path: catalog/npcs/high-priestess-zara.yaml
@@ -11773,8 +11804,8 @@ records:
   - set-1
   - vael-chronicles
   summary: Joran Vane — Former Syndicate logistics factor seeking reliable contractors
-    to rob Vey's Fortress before the Synod purges it. in The Roost Inn (Talon Outpost),
-    corner booth near the cellar stairs.
+    to rob Vey's Fortress before the Synod purges it. in The Wayfarer's Rest (Talon
+    Outpost), corner booth near the cellar stairs.
   adventure_facets: null
 - id: npc.severed-valleys.joric-nall
   path: catalog/npcs/joric-nall.yaml

@@ -7,7 +7,7 @@ aliases:
 - DOFA
 status: canon
 visibility: gm-only
-summary: A mixed-discipline research institution whose Blackwood field office investigates pre-Shattering sites under survey, medical, logistics, and containment rules.
+summary: An Agromancer-linked, mixed-discipline investigation team headquartered in Lumenreach (H7, The Nacre Crown) at the Hall of Recovered Arts, operating field offices across the world—including Blackwood Basin—to investigate pre-Shattering sites under survey, medical, logistics, and containment rules.
 collection_ids:
 - severed-valleys
 location_ids:
@@ -66,10 +66,10 @@ provenance:
 publication:
   intended_game: None
   foundry_targets: []
-notes: ''
+notes: 'Headquarters is in Lumenreach (H7, The Nacre Crown) at the Hall of Recovered Arts, NOT Blackwood Basin. location_ids remains location.severed-valleys.unassigned pending ingestion of The Nacre Crown and Lumenreach into the Lore Catalog.'
 identity:
   faction_kind: research organization
-  public_description: A mixed-discipline research institution whose Blackwood field office investigates pre-Shattering sites under survey, medical, logistics, and containment rules.
+  public_description: An Agromancer-linked, mixed-discipline investigation team headquartered in Lumenreach (H7, The Nacre Crown) at the Hall of Recovered Arts, maintaining field offices such as the Blackwood Basin office to investigate pre-Shattering sites under survey, medical, logistics, and containment rules.
   symbols: []
 organization:
   leader_ids:
@@ -77,10 +77,9 @@ organization:
   - npc.severed-valleys.nia-okoye
   parent_faction_id: null
   branch_faction_ids: []
-  territory_location_ids:
-  - location.severed-valleys.blackwood-basin
+  territory_location_ids: []
   goals:
   - Investigate forbidden archaeology and Agromantic remains.
   doctrines: []
   methods: []
-  organization_notes: ''
+  organization_notes: 'Headquartered in Lumenreach (H7, The Nacre Crown) at the Hall of Recovered Arts; Blackwood Basin hosts a field office rather than the DFA''s headquarters. Re-anchor location_ids to Lumenreach once The Nacre Crown locations are ingested.'

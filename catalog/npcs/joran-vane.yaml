@@ -6,7 +6,7 @@ aliases:
 - Joran Vane
 status: canon
 visibility: internal
-summary: 'Joran Vane — Former Syndicate logistics factor seeking reliable contractors to rob Vey''s Fortress before the Synod purges it. in The Roost Inn (Talon Outpost), corner booth near the cellar stairs.'
+summary: 'Joran Vane — Former Syndicate logistics factor seeking reliable contractors to rob Vey''s Fortress before the Synod purges it. in The Wayfarer''s Rest (Talon Outpost), corner booth near the cellar stairs.'
 collection_ids:
 - severed-valleys
 location_ids:
@@ -39,7 +39,7 @@ identity:
   name: Joran Vane
   lineage: 'Human Man (he/him), weathered highland stock'
   occupation: 'Former Syndicate logistics factor seeking reliable contractors to rob Vey''s Fortress before the Synod purges it.'
-  location: 'The Roost Inn (Talon Outpost), corner booth near the cellar stairs'
+  location: 'The Wayfarer''s Rest (Talon Outpost), corner booth near the cellar stairs'
 appearance:
   visual_description: 'Former Syndicate logistics factor seeking reliable contractors to rob Vey''s Fortress before the Synod purges it. (Human Man (he/him), weathered highland stock). Depicted in token SV_164_Joran_Vane.png.'
 personality:

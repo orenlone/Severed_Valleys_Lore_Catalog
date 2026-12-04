@@ -52,7 +52,7 @@ geography:
   - name: rain-soaked black-pine forest
     role: primary
     notes: ''
-  access_notes: Connected by lower basin logging roads and trails.
+  access_notes: Connected by lower basin logging roads and trails. Serves as a Blackwood Basin airship stop near Oakhaven (alongside the stop near Old Ada-Rell Estate).
   spatial_notes: ''
 population:
   resident_ids: []

@@ -7,7 +7,7 @@ aliases:
 - "City of Eagle's Nest"
 status: canon
 visibility: gm-only
-summary: "A high-altitude city in the massive Alpine mountain range above Needlewash Gorge, serving as the seat of a regional government that administers frontier outposts such as Talon Outpost. Unknown to the public, its Town Mayor is a covert Syndicate spy."
+summary: "A high-fantasy trading hub in the massive Alpine mountain range (Sector 1) rebuilt on ancient elven terraces along a continuous mountainside with multiple approaches and a major north-south through-road, overlooking a ravine that leads to Needlewash Gorge. It governs frontier outposts such as Talon Outpost, features the Eagle's Nest Inn, and its Town Mayor is secretly a Syndicate spy."
 collection_ids:
 - severed-valleys
 location_ids:
@@ -56,7 +56,7 @@ provenance:
 publication:
   intended_game: None
   foundry_targets: []
-notes: "Eagle's Nest sits in the massive Alpine mountain range (Sector 1) above Needlewash Gorge and governs a network of regional outposts, including Talon Outpost near Vey's Fortress. Eagle's Nest itself does not appear directly in the first products, though its frontier jurisdiction at Talon Outpost does. Secret lore stored at the Syndicate scout camp in 1G-v1 (Room G02) reveals that the Town Mayor of Eagle's Nest is a covert spy for the Syndicate."
+notes: "Eagle's Nest sits on a continuous mountainside in the massive Alpine mountain range (Sector 1) overlooking a ravine that eventually leads to Needlewash Gorge (not a solitary mountaintop reached by only one bridge). Situated in a region of The Vael that was once an elven province with many small elven towns and spiritual centers, its rebuilt terraces carry an alpine elven civic cultural identity shared with established dwarven, goliath, and diverse non-human communities alongside occasional human residents and travelers. Its central inn and tavern is Eagle's Nest Inn (distinct from The Wayfarer's Rest at Talon Outpost south along the road). Eagle's Nest governs a network of regional outposts, including Talon Outpost near Vey's Fortress. Secret lore stored at the Syndicate scout camp in 1G-v1 (Room G02) reveals that the Town Mayor of Eagle's Nest is a covert spy for the Syndicate."
 geography:
   location_kind: settlement
   parent_location_id: location.severed-valleys.severed-valleys
@@ -69,8 +69,8 @@ geography:
   biomes:
   - name: high alpine crags
     role: primary
-    notes: Situated in the massive Alpine mountain range above Needlewash Gorge.
-  access_notes: "Connected by the High Alpine road across Needlewash Gorge down to Talon Outpost and the spur to Vey's Fortress."
+    notes: Continuous mountainside in the massive Alpine mountain range overlooking a ravine leading toward Needlewash Gorge.
+  access_notes: "Multiple approaches and a major north-south through-road connect Eagle's Nest south to Talon Outpost (north of the T-junction), across Needlewash Gorge, and onward to Vey's Fortress."
   spatial_notes: "Far removed from Blackwood Basin and the Drowned March across hundreds of miles of the realm."
 population:
   resident_ids:
@@ -90,7 +90,7 @@ maps:
   other_map_asset_ids: []
   map_revision_notes: ''
 current_condition:
-  summary: "Active seat of regional government in the Alpine mountain range, maintaining frontier outposts like Talon Outpost while its Town Mayor secretly serves as a Syndicate spy. Government Scope: Eagle's Nest maintains a legitimate regional government strictly governing the Alpine high passes and border approaches immediately surrounding Eagle's Nest, with a mandate confined to trade facilitation, regional defense, and public safety. It does not exercise global or totalitarian control over unmapped valleys or independent enclaves."
+  summary: "Active high-fantasy trading hub and seat of regional government on a continuous Alpine mountainside, featuring Eagle's Nest Inn, an alpine elven civic identity with dwarven, goliath, and diverse non-human communities, and frontier outposts like Talon Outpost while its Town Mayor secretly serves as a Syndicate spy. Government Scope: Eagle's Nest maintains a legitimate regional government strictly governing the Alpine high passes and border approaches immediately surrounding Eagle's Nest, with a mandate confined to trade facilitation, regional defense, and public safety. It does not exercise global or totalitarian control over unmapped valleys or independent enclaves."
   effective_from_event_id: null
   source_references: []
   notes: ''

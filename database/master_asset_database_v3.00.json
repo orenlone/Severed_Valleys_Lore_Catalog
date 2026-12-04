@@ -6414,7 +6414,7 @@
         "title": "Joran Vane",
         "lineage": "Human Man (he/him), weathered highland stock",
         "role": "Former Syndicate logistics factor seeking reliable contractors to rob Vey's Fortress before the Synod purges it.",
-        "location": "The Roost Inn (Talon Outpost), corner booth near the cellar stairs",
+        "location": "The Wayfarer's Rest (Talon Outpost), corner booth near the cellar stairs",
         "status": "canon",
         "dossier_status": "complete"
       },
@@ -6426,7 +6426,7 @@
         "title": "Hessa Vale",
         "lineage": "Human Woman (she/her), mature alpine settler",
         "role": "Innkeeper, provisioner of warm hearths, and informal news broker.",
-        "location": "Common Room & Tap counter, The Roost Inn",
+        "location": "Common Room & Tap counter, The Wayfarer's Rest (Talon Outpost)",
         "status": "canon",
         "dossier_status": "complete"
       },
@@ -6438,7 +6438,7 @@
         "title": "Deren Cole",
         "lineage": "Stout Halfling Man (he/him)",
         "role": "Cook, brewer of small ale, cellar manager.",
-        "location": "The Roost Kitchen & Root Cellar",
+        "location": "The Wayfarer's Rest Kitchen & Root Cellar (Talon Outpost)",
         "status": "canon",
         "dossier_status": "complete"
       },

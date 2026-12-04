@@ -6,7 +6,7 @@ aliases:
 - "The Syndicate"
 status: canon
 visibility: gm-only
-summary: "A low-profile criminal and occult syndicate operating primarily through the rear cliff pass (1D-v1) behind Vey's Fortress, maintaining a covert specimen lab behind the 1A-v3 barracks and holding a secret spy in the Town Mayor's office of Eagle's Nest."
+summary: "A powerful magical and occult order—following the doctrine of the One Will with ranks of Confessors, Tallymen, and Gathered—that also operates as a low-profile criminal and espionage syndicate through the rear cliff pass (1D-v1) behind Vey's Fortress, maintaining a covert specimen lab behind the 1A-v3 barracks and holding a secret spy in the Town Mayor's office of Eagle's Nest."
 collection_ids:
 - severed-valleys
 location_ids:
@@ -88,10 +88,10 @@ provenance:
 publication:
   intended_game: None
   foundry_targets: []
-notes: "Operator ruling: Magister Vey allowed one former friend to run a business out of the upper levels (1A-v3, 1B-v1); over the years that friend became corrupt and hired questionable people. The Syndicate itself is a low-profile criminal/occult organization that conducts most of its operations through the back cliff pass (1D-v1), maintains a covert foothold behind the 1A barracks (Room 3), and has a scout camp in 1G-v1 (G02) holding intelligence that the Town Mayor of Eagle's Nest is a covert Syndicate spy."
+notes: "Operator ruling: Magister Vey allowed one former friend to run a business out of the upper levels (1A-v3, 1B-v1); over the years that friend became corrupt and hired questionable people. The Syndicate itself is both a powerful magical/occult order (doctrine of the One Will; ranks: Confessors, Tallymen, and Gathered) and a low-profile criminal/espionage organization that conducts most of its local operations through the back cliff pass (1D-v1), maintains a covert foothold behind the 1A barracks (Room 3), and has a scout camp in 1G-v1 (G02) holding intelligence that the Town Mayor of Eagle's Nest is a covert Syndicate spy."
 identity:
-  faction_kind: Occult magical order and criminal syndicate
-  public_description: "An occult magical order operating with morally agnostic views that utilizes criminal methods (smuggling, extortion, infiltration, bribery, and covert specimen experimentation) to fund research and establish territorial networks."
+  faction_kind: Powerful occult magical order and criminal syndicate
+  public_description: "A powerful magical and occult order organized around the doctrine of the One Will—seeking authoritarian unification of consciousness and opposing the Shroud—structured into Confessors, Tallymen, and Gathered, while utilizing covert criminal methods (smuggling, extortion, infiltration, bribery, and covert specimen experimentation) to fund research and establish territorial networks."
   cosmology:
     gar_de_shah: "Rejects and does not believe in Gar-De-Shah."
     agromancers: "Views the Agromancers as evil tyrannical puppet-masters who caused the Shattering and must be stopped; blames the world's ruined condition directly on the Shroud and Agromancers."
@@ -109,5 +109,6 @@ organization:
   methods:
   - Covert rear-cliff hoist operations (1D-v1) and secret laboratory work behind the 1A-v3 barracks.
   - Espionage at the highest level of Eagle's Nest regional government (the Town Mayor is a covert Syndicate spy).
-  doctrines: []
-  organization_notes: "The scout camp in 1G-v1 (G02, Corbin 'The Rat') belongs to a Syndicate scouting party and holds secret dispatches proving that the Town Mayor of Eagle's Nest is a Syndicate spy."
+  doctrines:
+  - "The One Will: authoritarian unification of consciousness and opposition to the Shroud's dimensional separation."
+  organization_notes: "Internal rank hierarchy consists of Confessors, Tallymen, and Gathered. The scout camp in 1G-v1 (G02, Corbin 'The Rat') belongs to a Syndicate scouting party and holds secret dispatches proving that the Town Mayor of Eagle's Nest is a Syndicate spy."

@@ -1,5 +1,5 @@
 schema_version: 2
-last_updated: '2026-11-12'
+last_updated: '2026-12-02'
 locations:
 - id: location.severed-valleys.abandoned-toll-house
   path: catalog/locations/abandoned-toll-house.yaml
@@ -206,6 +206,33 @@ locations:
   - area
   summary: A jagged coast above a black sea, marked by decaying lighthouse towns,
     deep-sea threats, and creeping madness.
+- id: location.severed-valleys.drowned-march
+  path: catalog/locations/drowned-march.yaml
+  title: The Drowned March
+  aliases:
+  - Drowned March
+  status: canon
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - The Drowned March
+  - Drowned March
+  - wetland corridor
+  - raised causeway
+  - marsh
+  tags:
+  - region
+  - wetland
+  - the-vael
+  summary: A broad, distant basin-side wetland corridor on The Vael traversed by sinking
+    raised causeways and marsh communities, completely distinct from The Drowned Coast
+    and The Ashen Wastes and far removed from the Harrowed Verge and Alpine sector.
 - id: location.severed-valleys.eagles-nest
   path: catalog/locations/eagles-nest.yaml
   title: Eagle's Nest
@@ -232,10 +259,11 @@ locations:
   tags:
   - settlement
   - alpine
-  summary: A high-altitude city in the massive Alpine mountain range above Needlewash
-    Gorge, serving as the seat of a regional government that administers frontier
-    outposts such as Talon Outpost. Unknown to the public, its Town Mayor is a covert
-    Syndicate spy.
+  summary: A high-fantasy trading hub in the massive Alpine mountain range (Sector
+    1) rebuilt on ancient elven terraces along a continuous mountainside with multiple
+    approaches and a major north-south through-road, overlooking a ravine that leads
+    to Needlewash Gorge. It governs frontier outposts such as Talon Outpost, features
+    the Eagle's Nest Inn, and its Town Mayor is secretly a Syndicate spy.
 - id: location.severed-valleys.elen-solaar
   path: catalog/locations/elen-solaar.yaml
   title: Elen-Solaar

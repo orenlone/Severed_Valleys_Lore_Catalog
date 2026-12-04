@@ -102,8 +102,11 @@ geography:
     role: hazard
     notes: Wet lowland terrain along the Basin's waterways.
   access_notes: Ordinary internal roads connect Oakhaven, farms, camps, and the Mountain
-    Ascent. Crossing the outer Shroud requires a certified Grave-Wax lantern, trained
-    guide, or exceptional warding.
+    Ascent. Airships visiting Blackwood Basin stop near Old Ada-Rell Estate and at
+    Miller's Watermill (the Windmill near Oakhaven); mystery items at Old Ada-Rell
+    Estate remain separate from and do not interfere with the airship routes. Crossing
+    the outer Shroud requires a certified Grave-Wax lantern, trained guide, or exceptional
+    warding.
   spatial_notes: "Situated within the vast hundreds-of-miles expanse of the Blackwood Forest; far removed from the Alpine mountain range (Eagle's Nest, Talon Outpost, Vey's Fortress), the Drowned March, Vael-Solaar, and the Harrowed Verge."
 population:
   resident_ids:

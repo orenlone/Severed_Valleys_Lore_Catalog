@@ -6,7 +6,7 @@ aliases:
 - Deren Cole
 status: canon
 visibility: internal
-summary: 'Deren Cole — Cook, brewer of small ale, cellar manager. in The Roost Kitchen & Root Cellar.'
+summary: 'Deren Cole — Cook, brewer of small ale, cellar manager. in The Wayfarer''s Rest Kitchen & Root Cellar (Talon Outpost).'
 collection_ids:
 - severed-valleys
 location_ids:
@@ -39,7 +39,7 @@ identity:
   name: Deren Cole
   lineage: 'Stout Halfling Man (he/him)'
   occupation: 'Cook, brewer of small ale, cellar manager.'
-  location: 'The Roost Kitchen & Root Cellar'
+  location: 'The Wayfarer''s Rest Kitchen & Root Cellar (Talon Outpost)'
 appearance:
   visual_description: 'Cook, brewer of small ale, cellar manager. (Stout Halfling Man (he/him)). Depicted in token SV_166_Deren_Cole.png.'
 personality:

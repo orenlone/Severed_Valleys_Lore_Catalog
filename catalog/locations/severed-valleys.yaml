@@ -77,6 +77,7 @@ geography:
   child_location_ids:
   - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.drowned-march
   - location.severed-valleys.eagles-nest
   - location.severed-valleys.elen-solaar
   - location.severed-valleys.harrowed-verge
