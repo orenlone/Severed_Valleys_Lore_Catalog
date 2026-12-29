@@ -11,6 +11,7 @@ collection_ids:
 - severed-valleys
 location_ids:
 - location.severed-valleys.severed-valleys
+- location.severed-valleys.the-vael
 keywords:
 - dead pines
 - logging
@@ -62,6 +63,7 @@ provenance:
   transformations:
   - Extracted and reconciled into a schema-version-2 draft catalog record.
   - Volume 1 resident and faction links reconciled on 2026-09-10.
+  - "Updated 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor (parented under The Vael; wooded passes north of Oakhaven into NW Ironwood Forest; single-channel estuaries)."
   notes: ''
 publication:
   intended_game: None
@@ -69,7 +71,7 @@ publication:
 notes: "Operator ruling: Early adventure notes for 'The Scourge of Blackwood Basin' compressed scale for localized play; in canonical lore, the surrounding Blackwood Forest is hundreds of miles across (not 15 miles), Sectors 5, 6, and 7 are connected across vast distances rather than a single small valley, and Blackwood Basin is nowhere near Eagle's Nest, Vey's Fortress, Vael-Solaar, or the Harrowed Verge."
 geography:
   location_kind: region
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   child_location_ids:
   - location.severed-valleys.oakhaven
   - location.severed-valleys.thornes-folly
@@ -84,7 +86,8 @@ geography:
   - location.severed-valleys.blackwood-forest
   - location.severed-valleys.mud-markets
   contained_location_ids: []
-  connected_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.reliquary-road
   biomes:
   - name: rain-soaked black-pine forest
     role: primary
@@ -107,7 +110,7 @@ geography:
     Estate remain separate from and do not interfere with the airship routes. Crossing
     the outer Shroud requires a certified Grave-Wax lantern, trained guide, or exceptional
     warding.
-  spatial_notes: "Situated within the vast hundreds-of-miles expanse of the Blackwood Forest; far removed from the Alpine mountain range (Eagle's Nest, Talon Outpost, Vey's Fortress), the Drowned March, Vael-Solaar, and the Harrowed Verge."
+  spatial_notes: "Situated within the vast hundreds-of-miles expanse of the Blackwood Forest on western The Vael. North of Oakhaven, dark-pine woodland extends continuously through natural wooded openings/passes in the western mountain ridges directly into the broad northwestern Ironwood Forest (no bare rock wall severs them). Basin rivers form dendritic tributaries merging into graded trunk rivers reaching the sea through clean single-channel coastal estuaries without oversized deltas. Far removed from the Alpine mountain range (Eagle's Nest, Talon Outpost, Vey's Fortress), the Drowned March, Vael-Solaar, and the Harrowed Verge."
 population:
   resident_ids:
   - npc.severed-valleys.barkeep-garrick

@@ -11,6 +11,7 @@ collection_ids:
 - severed-valleys
 location_ids:
 - location.severed-valleys.severed-valleys
+- location.severed-valleys.the-vael
 area_ids: []
 keywords:
 - "Vael-Solaar"
@@ -42,6 +43,7 @@ provenance:
   source_asset_id: null
   transformations:
   - Created canonical location record for Vael-Solaar per operator ruling.
+  - "Updated 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor (parented under The Vael within compact inland Harrowed Verge, SW of Cliffharbor)."
   notes: ''
 publication:
   intended_game: None
@@ -49,7 +51,7 @@ publication:
 notes: "Operator ruling: Vael-Solaar is the name of ancient ruins, NOT a plateau. The Harrowed Verge is near Vael-Solaar; the Drowned March and Blackwood Basin are not near it."
 geography:
   location_kind: location
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids:
@@ -58,8 +60,8 @@ geography:
   - name: blighted ancient ruins
     role: primary
     notes: Ancient elven ruins bordering the Harrowed Verge.
-  access_notes: "Reached via the southern descent through the Harrowed Verge below Vey's Fortress."
-  spatial_notes: "Near the Harrowed Verge; far removed from the Drowned March and Blackwood Basin."
+  access_notes: "Reached via the southern descent from Vey's Fortress past the Elven Highland Meadow and eastern stone gatehouse into the compact inland Harrowed Verge / Lands."
+  spatial_notes: "Inland within/beside the compact Harrowed Verge south of Vey's Fortress, separated from the south and southeast ocean shore by living green coastal woodland and hills, southwest of Cliffharbor / The Drowned Coast, and far removed from the Drowned March and Blackwood Basin."
 population:
   resident_ids: []
   creature_ids: []

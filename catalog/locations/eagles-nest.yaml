@@ -12,6 +12,7 @@ collection_ids:
 - severed-valleys
 location_ids:
 - location.severed-valleys.severed-valleys
+- location.severed-valleys.the-vael
 area_ids: []
 keywords:
 - "Eagle's Nest"
@@ -52,6 +53,7 @@ provenance:
   source_asset_id: null
   transformations:
   - Created canonical location record for Eagle's Nest per operator ruling.
+  - "Updated 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor (parented under The Vael; continuous granite/slate mountainside, ravine to Needlewash Gorge, N-S road)."
   notes: ''
 publication:
   intended_game: None
@@ -59,7 +61,7 @@ publication:
 notes: "Eagle's Nest sits on a continuous mountainside in the massive Alpine mountain range (Sector 1) overlooking a ravine that eventually leads to Needlewash Gorge (not a solitary mountaintop reached by only one bridge). Situated in a region of The Vael that was once an elven province with many small elven towns and spiritual centers, its rebuilt terraces carry an alpine elven civic cultural identity shared with established dwarven, goliath, and diverse non-human communities alongside occasional human residents and travelers. Its central inn and tavern is Eagle's Nest Inn (distinct from The Wayfarer's Rest at Talon Outpost south along the road). Eagle's Nest governs a network of regional outposts, including Talon Outpost near Vey's Fortress. Secret lore stored at the Syndicate scout camp in 1G-v1 (Room G02) reveals that the Town Mayor of Eagle's Nest is a covert spy for the Syndicate."
 geography:
   location_kind: settlement
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   child_location_ids:
   - location.severed-valleys.talon-outpost
   contained_location_ids: []
@@ -70,8 +72,8 @@ geography:
   - name: high alpine crags
     role: primary
     notes: Continuous mountainside in the massive Alpine mountain range overlooking a ravine leading toward Needlewash Gorge.
-  access_notes: "Multiple approaches and a major north-south through-road connect Eagle's Nest south to Talon Outpost (north of the T-junction), across Needlewash Gorge, and onward to Vey's Fortress."
-  spatial_notes: "Far removed from Blackwood Basin and the Drowned March across hundreds of miles of the realm."
+  access_notes: "Multiple approaches and a major north-south through-road along the continuous granite-and-slate east-central alpine mountainside continue north beside Needlewash Gorge (with smaller descending tracks into the gorge) and south to Talon Outpost (just north of the east-west T-junction). No solitary peak with a single bridge; no 'Star-Gouge Switchbacks'."
+  spatial_notes: "Sits on ancient rebuilt elven terraces along a continuous east-central alpine mountainside overlooking a local ravine that eventually leads to Needlewash Gorge (does not directly overlook the gorge itself). Far removed from Blackwood Basin and the Drowned March across hundreds of miles."
 population:
   resident_ids:
   - npc.severed-valleys.scholar-lyra-vance

@@ -6,7 +6,7 @@ aliases:
 - "Drowned March"
 status: canon
 visibility: gm-only
-summary: "A broad, distant basin-side wetland corridor on The Vael traversed by sinking raised causeways and marsh communities, completely distinct from The Drowned Coast and The Ashen Wastes and far removed from the Harrowed Verge and Alpine sector."
+summary: "A compact, distant basin-side wetland corridor in southwestern The Vael traversed by sinking raised causeways and marsh communities, completely distinct from The Drowned Coast and The Ashen Wastes and far removed from the Harrowed Verge and Alpine sector."
 collection_ids:
 - severed-valleys
 location_ids:
@@ -43,23 +43,24 @@ provenance:
   source_asset_id: null
   transformations:
   - Created canonical location record for The Drowned March per operator ruling.
+  - "Updated 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor (parented under The Vael; compact low-gradient SW floodplain footprint)."
   notes: ''
 publication:
   intended_game: None
   foundry_targets: []
-notes: "The Drowned March is a distinct basin-side wetland corridor on The Vael. It is NOT the same place as The Drowned Coast (location.severed-valleys.drowned-coast) or The Ashen Wastes (location.severed-valleys.ashen-wastes), and it is far removed from the Harrowed Verge, Vael-Solaar, Eagle's Nest, and Vey's Fortress."
+notes: "The Drowned March is a compact, geographically realistic basin-side wetland corridor in southwestern The Vael. Per decision-20261229-the-vael-continent-layout-and-cliffharbor, it must NOT consume a huge swath of the southwestern continent. It is NOT the same place as The Drowned Coast (location.severed-valleys.drowned-coast) or The Ashen Wastes (location.severed-valleys.ashen-wastes), and it is far removed from the Harrowed Verge, Vael-Solaar, Eagle's Nest, and Vey's Fortress."
 geography:
   location_kind: region
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids: []
   biomes:
   - name: basin-side wetland corridor
     role: primary
-    notes: Expansive marshland crossed by raised timber-and-stone causeways.
-  access_notes: "Reached via raised causeways across the basin-side marshlands and seasonal airship transfers at Reedhook."
-  spatial_notes: "Distant basin-side wetland corridor on The Vael; far removed from the Harrowed Verge, Eagle's Nest, and Vey's Fortress, and completely distinct from The Drowned Coast and The Ashen Wastes."
+    notes: Compact low-gradient southwestern floodplain marsh crossed by raised timber-and-stone causeways.
+  access_notes: "Reached via raised causeways across the compact basin-side marshlands and seasonal airship transfers at Reedhook."
+  spatial_notes: "Compact, distant low-gradient wetland corridor in southwestern The Vael; does not dominate the SW coastline or form an oversized delta. Far removed from the Harrowed Verge, Eagle's Nest, and Vey's Fortress, and completely distinct from The Drowned Coast and The Ashen Wastes."
 population:
   resident_ids: []
   creature_ids: []

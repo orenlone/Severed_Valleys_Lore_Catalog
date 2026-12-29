@@ -4,16 +4,20 @@ record_type: location
 title: "The Harrowed Verge"
 aliases:
 - "Harrowed Verge"
+- "The Harrowed Lands"
+- "Harrowed Lands"
 status: canon
 visibility: gm-only
-summary: "An undead-blighted region located directly south of Vey's Fortress beyond the southern mountain pass and curtain wall, situated near the ancient ruins of Vael-Solaar."
+summary: "A compact, inland undead-blighted region located directly south of Vey's Fortress beyond the eastern gatehouse, near Vael-Solaar and Sanctuary of the Broken Vigil, buffered from the living southeastern coast and southwest of Cliffharbor / The Drowned Coast."
 collection_ids:
 - severed-valleys
 location_ids:
 - location.severed-valleys.severed-valleys
+- location.severed-valleys.the-vael
 area_ids: []
 keywords:
 - "Harrowed Verge"
+- "The Harrowed Lands"
 - "undead"
 - "Vael-Solaar"
 tags:
@@ -24,6 +28,7 @@ canon_dependencies: []
 related_ids:
 - location.severed-valleys.veys-dungeon
 - location.severed-valleys.vael-solaar
+- location.severed-valleys.drowned-coast
 - map.severed-valleys.1d-v1
 source_manuscripts: []
 asset_ids: []
@@ -42,25 +47,27 @@ provenance:
   source_asset_id: null
   transformations:
   - Created canonical location record for The Harrowed Verge per operator ruling.
+  - "Updated 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor (parented under The Vael; compact inland blight, living SE coast, Cliffharbor NE)."
   notes: ''
 publication:
   intended_game: None
   foundry_targets: []
-notes: "Located below and directly south of Vey's Fortress, past the cliff switchbacks and fortified gorge curtain wall (Set-1D-K--Set-2-Final-b). Tonally similar to the undead-blighted regions of World of Warcraft, it lies near the ancient ruins of Vael-Solaar. Neither the Drowned March nor Blackwood Basin is near the Harrowed Verge."
+notes: "Located below and directly south of Vey's Fortress, past the tiny sunlit Elven Highland Meadow, cliff switchbacks, and fortified eastern stone gatehouse (Set-1D-K--Set-2-Final-b; West Ravine Gate is separate to the west). Near the ancient ruins of Vael-Solaar and Sanctuary of the Broken Vigil. Per decision-20261229-the-vael-continent-layout-and-cliffharbor, keep this region compact and inland — it does NOT cover the entire southeastern coastline; living green coastal woodland and walkable rolling hills border the south and southeast ocean shore. Cliffharbor / The Drowned Coast lies on the rocky coast to the northeast. Neither the Drowned March nor Blackwood Basin is near the Harrowed Verge."
 geography:
   location_kind: region
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids:
   - location.severed-valleys.veys-dungeon
   - location.severed-valleys.vael-solaar
+  - location.severed-valleys.drowned-coast
   biomes:
   - name: undead-blighted lowlands
     role: primary
-    notes: Necrotic, haunted region south of the Mount Vey pass.
-  access_notes: "Reached by descending south from Vey's Fortress along the rear mountain pass (1D-v1), switchbacks, and southern curtain wall gatehouse."
-  spatial_notes: "Directly south of Vey's Fortress and near the ancient ruins of Vael-Solaar; far removed from the Drowned March and Blackwood Basin."
+    notes: Compact, inland necrotic region south of Vey's cliff shelf; does not consume the SE coastline.
+  access_notes: "Reached by descending south from Vey's Fortress along the rear mountain pass (1D-v1), switchbacks, tiny sunlit Elven Highland Meadow, and eastern curtain wall gatehouse. Overland approaches east-northeast lead toward Cliffharbor / The Drowned Coast."
+  spatial_notes: "Compact inland region on southeastern The Vael directly south of Vey's Fortress and near Vael-Solaar; living green coastal woodland and rolling hills lie to its south/southeast, Cliffharbor / The Drowned Coast lies on the rocky coast to its northeast, and it is far removed from the Drowned March and Blackwood Basin."
 population:
   resident_ids: []
   creature_ids: []

@@ -76,16 +76,8 @@ geography:
   parent_location_id: null
   child_location_ids:
   - location.severed-valleys.the-vael
-  - location.severed-valleys.blackwood-basin
-  - location.severed-valleys.drowned-march
-  - location.severed-valleys.eagles-nest
-  - location.severed-valleys.elen-solaar
-  - location.severed-valleys.harrowed-verge
-  - location.severed-valleys.needlewash-gorge
-  - location.severed-valleys.reliquary-road
+  - location.severed-valleys.noreval
   - location.severed-valleys.unassigned
-  - location.severed-valleys.vael-solaar
-  - location.severed-valleys.veys-dungeon
   contained_location_ids: []
   connected_location_ids: []
   biomes: []

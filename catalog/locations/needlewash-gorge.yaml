@@ -6,11 +6,12 @@ aliases:
 - "The Needlewash"
 status: canon
 visibility: gm-only
-summary: "A deep, wind-scoured chasm in the massive Alpine mountain range below Eagle's Nest, spanned by the High Alpine road leading toward Talon Outpost and Vey's Fortress."
+summary: "A deep, wind-scoured granite-and-slate alpine gorge reached from the road continuing north of Eagle's Nest; the settlement overlooks a separate ravine that eventually leads to the gorge."
 collection_ids:
 - severed-valleys
 location_ids:
 - location.severed-valleys.severed-valleys
+- location.severed-valleys.the-vael
 area_ids: []
 keywords:
 - "Needlewash Gorge"
@@ -26,11 +27,17 @@ related_ids:
 source_manuscripts: []
 asset_ids: []
 conflict_ids: []
-source_references: []
+source_references:
+- source_path: docs/logs/canon-decisions/decision-20261229-the-vael-continent-layout-and-cliffharbor.md
+  ingestion_batch_id: null
+  locator: Decision, section 5
+  evidence_kind: operator-ruling
+  notes: Eagle's Nest overlooks a local ravine leading to Needlewash Gorge; the road continues north beside the gorge and south to Talon Outpost.
 claims: []
 provenance:
   source_type: operator-supplied
-  source_paths: []
+  source_paths:
+  - docs/logs/canon-decisions/decision-20261229-the-vael-continent-layout-and-cliffharbor.md
   ingestion_batch_ids:
   - ingest-20261102-veys-fortress-and-idea-group
   creator: ''
@@ -40,14 +47,15 @@ provenance:
   source_asset_id: null
   transformations:
   - Created canonical location record for Needlewash Gorge per operator ruling.
+  - "Updated 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor (parented under The Vael; ravine-to-gorge link and N-S road beside gorge)."
   notes: ''
 publication:
   intended_game: None
   foundry_targets: []
-notes: "A major gorge in the Alpine mountain range between Eagle's Nest and Talon Outpost."
+notes: "Eagle's Nest overlooks a local ravine that eventually leads to Needlewash Gorge. The major road continues north along the mountainside beside the gorge, while Talon Outpost lies south of Eagle's Nest."
 geography:
   location_kind: area
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids:
@@ -56,9 +64,9 @@ geography:
   biomes:
   - name: alpine chasm
     role: primary
-    notes: Deep mountain gorge below Eagle's Nest.
-  access_notes: "Crossed by the High Alpine road descending from Eagle's Nest to Talon Outpost."
-  spatial_notes: "Situated in the Alpine range between Eagle's Nest and Talon Outpost."
+    notes: Deep granite-and-slate alpine gorge reached by descending tracks from the northbound mountainside road.
+  access_notes: "Reached from the major north-south mountainside road continuing north from Eagle's Nest beside the gorge, with smaller descending tracks leading down into the gorge itself; distinct from Chasm of the Silver Stag on the Reliquary Road."
+  spatial_notes: "Granite-and-slate alpine gorge fed by the ravine overlooked by Eagle's Nest (Eagle's Nest does not sit directly over the gorge)."
 population:
   resident_ids: []
   creature_ids: []
@@ -74,7 +82,7 @@ maps:
   other_map_asset_ids: []
   map_revision_notes: ''
 current_condition:
-  summary: "Deep mountain gorge traversed by the high road between Eagle's Nest and Talon Outpost."
+  summary: "Wind-scoured alpine gorge reached by descending tracks from the road north of Eagle's Nest; fed by the separate ravine overlooked by the settlement."
   effective_from_event_id: null
   source_references: []
   notes: ''

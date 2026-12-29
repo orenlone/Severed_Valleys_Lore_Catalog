@@ -1,5 +1,5 @@
 schema_version: 2
-last_updated: '2026-12-02'
+last_updated: '2026-12-29'
 locations:
 - id: location.severed-valleys.abandoned-toll-house
   path: catalog/locations/abandoned-toll-house.yaml
@@ -11,6 +11,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   child_location_ids: []
   contained_location_ids: []
@@ -35,6 +36,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   child_location_ids: []
   contained_location_ids: []
@@ -81,10 +83,11 @@ locations:
   aliases: []
   status: canon
   location_kind: region
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   child_location_ids:
   - location.severed-valleys.oakhaven
   - location.severed-valleys.thornes-folly
@@ -99,7 +102,8 @@ locations:
   - location.severed-valleys.blackwood-forest
   - location.severed-valleys.mud-markets
   contained_location_ids: []
-  connected_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.reliquary-road
   keywords:
   - dead pines
   - logging
@@ -119,6 +123,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -141,6 +146,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   child_location_ids: []
   contained_location_ids: []
@@ -166,6 +172,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   child_location_ids: []
   contained_location_ids: []
@@ -186,26 +193,31 @@ locations:
   aliases:
   - Area 4
   - Cliffharbor and the Drowned Maritime Reach
+  - Cliffharbor
   status: canon
   location_kind: area
-  parent_location_id: location.severed-valleys.unassigned
+  parent_location_id: location.severed-valleys.the-vael
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
-  - location.severed-valleys.unassigned
+  - location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
-  connected_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.harrowed-verge
   keywords:
   - black sea
   - lighthouses
   - coastal horror
+  - Cliffharbor
+  - Jonas's Lighthouse
   tags:
   - region
   - coast
   - area
-  summary: A jagged coast above a black sea, marked by decaying lighthouse towns,
-    deep-sea threats, and creeping madness.
+  summary: A jagged dark sea-cliff coastline on The Vael northeast of The Harrowed
+    Verge, marked by Cliffharbor's decaying breakwater pier, whaling docks, tidal
+    caves, Jonas's Lighthouse, and an offshore wrecked flagship hull.
 - id: location.severed-valleys.drowned-march
   path: catalog/locations/drowned-march.yaml
   title: The Drowned March
@@ -213,10 +225,11 @@ locations:
   - Drowned March
   status: canon
   location_kind: region
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids: []
@@ -230,9 +243,10 @@ locations:
   - region
   - wetland
   - the-vael
-  summary: A broad, distant basin-side wetland corridor on The Vael traversed by sinking
-    raised causeways and marsh communities, completely distinct from The Drowned Coast
-    and The Ashen Wastes and far removed from the Harrowed Verge and Alpine sector.
+  summary: A compact, distant basin-side wetland corridor in southwestern The Vael
+    traversed by sinking raised causeways and marsh communities, completely distinct
+    from The Drowned Coast and The Ashen Wastes and far removed from the Harrowed
+    Verge and Alpine sector.
 - id: location.severed-valleys.eagles-nest
   path: catalog/locations/eagles-nest.yaml
   title: Eagle's Nest
@@ -241,10 +255,11 @@ locations:
   - City of Eagle's Nest
   status: canon
   location_kind: settlement
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   child_location_ids:
   - location.severed-valleys.talon-outpost
   contained_location_ids: []
@@ -272,10 +287,11 @@ locations:
   - Ruins of Elen-Solaar
   status: canon
   location_kind: location
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids:
@@ -301,6 +317,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -326,6 +343,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   child_location_ids:
   - location.severed-valleys.sanguine-reliquary-cathedral
@@ -360,6 +378,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   child_location_ids: []
   contained_location_ids: []
@@ -378,28 +397,34 @@ locations:
   title: The Harrowed Verge
   aliases:
   - Harrowed Verge
+  - The Harrowed Lands
+  - Harrowed Lands
   status: canon
   location_kind: region
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids:
   - location.severed-valleys.veys-dungeon
   - location.severed-valleys.vael-solaar
+  - location.severed-valleys.drowned-coast
   keywords:
   - Harrowed Verge
+  - The Harrowed Lands
   - undead
   - Vael-Solaar
   tags:
   - region
   - undead
   - gothic-horror
-  summary: An undead-blighted region located directly south of Vey's Fortress beyond
-    the southern mountain pass and curtain wall, situated near the ancient ruins of
-    Vael-Solaar.
+  summary: A compact, inland undead-blighted region located directly south of Vey's
+    Fortress beyond the eastern gatehouse, near Vael-Solaar and Sanctuary of the Broken
+    Vigil, buffered from the living southeastern coast and southwest of Cliffharbor
+    / The Drowned Coast.
 - id: location.severed-valleys.ironwood-canopy-outpost
   path: catalog/locations/ironwood-canopy-outpost.yaml
   title: Ironwood Canopy Outpost
@@ -410,6 +435,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   child_location_ids: []
   contained_location_ids: []
@@ -434,6 +460,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -456,6 +483,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -481,6 +509,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -505,10 +534,11 @@ locations:
   - The Needlewash
   status: canon
   location_kind: area
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids:
@@ -521,8 +551,37 @@ locations:
   tags:
   - area
   - alpine
-  summary: A deep, wind-scoured chasm in the massive Alpine mountain range below Eagle's
-    Nest, spanned by the High Alpine road leading toward Talon Outpost and Vey's Fortress.
+  summary: A deep, wind-scoured granite-and-slate alpine gorge reached from the road
+    continuing north of Eagle's Nest; the settlement overlooks a separate ravine that
+    eventually leads to the gorge.
+- id: location.severed-valleys.noreval
+  path: catalog/locations/noreval.yaml
+  title: Noreval — The Unlit North
+  aliases:
+  - Noreval
+  - The Unlit North
+  status: draft
+  location_kind: continent
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.the-vael
+  keywords:
+  - Noreval
+  - The Unlit North
+  - The Frost-Neck
+  - Frost-Neck
+  - land bridge
+  tags:
+  - continent
+  - macro-geography
+  summary: Separate northern arctic continent connected to north-central The Vael
+    via a narrow sub-arctic rocky/tundra land bridge leading northeastward to The
+    Frost-Neck, with snow and ice kept restrained for playable travel.
 - id: location.severed-valleys.oakhaven
   path: catalog/locations/oakhaven.yaml
   title: Oakhaven
@@ -534,6 +593,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids:
   - location.severed-valleys.parish-of-the-dawn
@@ -559,6 +619,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -582,6 +643,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   - location.severed-valleys.oakhaven
   child_location_ids: []
@@ -605,6 +667,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -627,6 +690,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   child_location_ids: []
   contained_location_ids: []
@@ -647,10 +711,11 @@ locations:
   aliases: []
   status: canon
   location_kind: region
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   child_location_ids:
   - location.severed-valleys.dead-mans-curve
   - location.severed-valleys.ironwood-canopy-outpost
@@ -663,7 +728,8 @@ locations:
   - location.severed-valleys.sealed-outbuilding
   - location.severed-valleys.abyssal-peak
   contained_location_ids: []
-  connected_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.blackwood-basin
   keywords:
   - Reliquary Road
   - Northern Alpine Heights
@@ -685,6 +751,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   - location.severed-valleys.false-cathedral
   child_location_ids: []
@@ -709,6 +776,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   - location.severed-valleys.false-cathedral
   child_location_ids: []
@@ -732,6 +800,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   - location.severed-valleys.false-cathedral
   child_location_ids: []
@@ -753,6 +822,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   child_location_ids: []
   contained_location_ids: []
@@ -779,15 +849,8 @@ locations:
   ancestor_location_ids: []
   child_location_ids:
   - location.severed-valleys.the-vael
-  - location.severed-valleys.blackwood-basin
-  - location.severed-valleys.eagles-nest
-  - location.severed-valleys.elen-solaar
-  - location.severed-valleys.harrowed-verge
-  - location.severed-valleys.needlewash-gorge
-  - location.severed-valleys.reliquary-road
+  - location.severed-valleys.noreval
   - location.severed-valleys.unassigned
-  - location.severed-valleys.vael-solaar
-  - location.severed-valleys.veys-dungeon
   contained_location_ids: []
   connected_location_ids: []
   keywords:
@@ -808,6 +871,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -829,6 +893,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.reliquary-road
   child_location_ids: []
   contained_location_ids: []
@@ -853,6 +918,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -878,6 +944,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.eagles-nest
   child_location_ids: []
   contained_location_ids: []
@@ -908,6 +975,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -931,6 +999,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   - location.severed-valleys.oakhaven
   child_location_ids: []
@@ -958,15 +1027,18 @@ locations:
   - location.severed-valleys.severed-valleys
   child_location_ids:
   - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.drowned-coast
+  - location.severed-valleys.drowned-march
   - location.severed-valleys.eagles-nest
-  - location.severed-valleys.talon-outpost
-  - location.severed-valleys.veys-dungeon
-  - location.severed-valleys.needlewash-gorge
   - location.severed-valleys.elen-solaar
-  - location.severed-valleys.vael-solaar
   - location.severed-valleys.harrowed-verge
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.reliquary-road
+  - location.severed-valleys.vael-solaar
+  - location.severed-valleys.veys-dungeon
   contained_location_ids: []
-  connected_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.noreval
   keywords:
   - The Vael
   - Vael
@@ -974,6 +1046,10 @@ locations:
   - Sun-Light
   - Dawn-Light
   - Severed Valleys
+  - Frost-Neck
+  - Noreval
+  - Cliffharbor
+  - Ironwood Forest
   tags:
   - continent
   - macro-geography
@@ -991,6 +1067,7 @@ locations:
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.blackwood-basin
   child_location_ids: []
   contained_location_ids: []
@@ -1017,7 +1094,6 @@ locations:
   - location.severed-valleys.severed-valleys
   child_location_ids:
   - location.severed-valleys.ashen-wastes
-  - location.severed-valleys.drowned-coast
   contained_location_ids: []
   connected_location_ids: []
   keywords:
@@ -1036,10 +1112,11 @@ locations:
   - Ruins of Vael-Solaar
   status: canon
   location_kind: location
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids:
@@ -1062,10 +1139,11 @@ locations:
   - Bastion of the Whispering Crags
   status: canon
   location_kind: dungeon
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   area_ids: []
   ancestor_location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids:

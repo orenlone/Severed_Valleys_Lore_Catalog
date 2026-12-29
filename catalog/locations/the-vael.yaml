@@ -20,16 +20,25 @@ keywords:
 - Sun-Light
 - Dawn-Light
 - Severed Valleys
+- Frost-Neck
+- Noreval
+- Cliffharbor
+- Ironwood Forest
 tags:
 - continent
 - macro-geography
 canon_dependencies: []
 related_ids:
 - location.severed-valleys.severed-valleys
+- location.severed-valleys.noreval
 - location.severed-valleys.blackwood-basin
+- location.severed-valleys.reliquary-road
+- location.severed-valleys.drowned-march
+- location.severed-valleys.drowned-coast
 - location.severed-valleys.eagles-nest
 - location.severed-valleys.veys-dungeon
 - location.severed-valleys.talon-outpost
+- location.severed-valleys.harrowed-verge
 source_manuscripts: []
 asset_ids: []
 conflict_ids: []
@@ -47,28 +56,44 @@ provenance:
   source_asset_id: null
   transformations:
   - Created canonical continental landmass record for The Vael.
+  - "Updated 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor (Frost-Neck bridge, drainage, Oakhaven-Ironwood woods, compact March/Harrowed, Cliffharbor NE, hierarchy fix)."
   notes: ''
 publication:
   intended_game: None
   foundry_targets: []
-notes: "The term 'Severed Valleys' refers to the cosmological phenomenon of the world's fragmentation separated by the Shroud and the product line name. The continent itself is canonically named The Vael. The valleys and forests are massive continental features spanning hundreds of miles."
+notes: "The term 'Severed Valleys' refers to the cosmological phenomenon of the world's fragmentation separated by the Shroud and the product line name. The continent itself is canonically named The Vael. Per decision-20261229-the-vael-continent-layout-and-cliffharbor: open ocean closes the west, south, and east coasts (no southern peninsula); connected granite-and-slate alpine ranges form drainage divides (pale limestone is local to Vey's Overlook shelf); dendritic headwaters feed clean single-channel coastal estuaries without oversized deltas; dark-pine woodland extends continuously north of Oakhaven through wooded mountain openings into NW Ironwood Forest; the SW Drowned March and inland SE Harrowed Verge / Lands stay compact with living green SE coastal hills/woodland; Cliffharbor / The Drowned Coast sits on the jagged cliffs northeast of The Harrowed Verge; and a narrow sub-arctic Frost-Neck land bridge exits north-central The Vael (slightly west of center) northeastward to Noreval with restrained ice."
 geography:
   location_kind: region
   parent_location_id: location.severed-valleys.severed-valleys
   child_location_ids:
   - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.drowned-coast
+  - location.severed-valleys.drowned-march
   - location.severed-valleys.eagles-nest
-  - location.severed-valleys.talon-outpost
-  - location.severed-valleys.veys-dungeon
-  - location.severed-valleys.needlewash-gorge
   - location.severed-valleys.elen-solaar
-  - location.severed-valleys.vael-solaar
   - location.severed-valleys.harrowed-verge
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.reliquary-road
+  - location.severed-valleys.vael-solaar
+  - location.severed-valleys.veys-dungeon
   contained_location_ids: []
-  connected_location_ids: []
-  biomes: []
-  access_notes: "Vast continental landmass divided into isolated sectors by the Shroud."
-  spatial_notes: "Macro scale spanning hundreds of miles across mountain ranges, deep ancient forests, and high alpine passes."
+  connected_location_ids:
+  - location.severed-valleys.noreval
+  biomes:
+  - name: granite-and-slate alpine ranges
+    role: primary
+    notes: Connected northern and east-central mountain divides; pale limestone is local only to Vey's Overlook shelf.
+  - name: temperate dark-pine woodland
+    role: primary
+    notes: Continuous woodland spanning Blackwood Basin north through wooded western ridge openings into NW Ironwood Forest.
+  - name: living coastal woodland and rolling hills
+    role: secondary
+    notes: Lines the eastern coast toward Ilyrath and buffers the south and southeast ocean shore outside the compact inland Harrowed Verge.
+  - name: sub-arctic rocky tundra
+    role: secondary
+    notes: Narrow northern Frost-Neck land bridge toward Noreval with restrained playable ice.
+  access_notes: "A narrow sub-arctic rocky/tundra land bridge exits north-central The Vael (slightly west of center) northeastward to The Frost-Neck on Noreval. Western corridor runs from Oakhaven north through wooded ridge openings into NW Ironwood Forest, Shrouded Road Mire, Dead Man's Curve, Shrouded Switchbacks, Silver Stag chasm, Reliquary Grounds, and False Cathedral. Eastern Alpine north-south road links Eagle's Nest (beside Needlewash Gorge) south to Talon Outpost north of an east-west T-junction; westbound passes three southbound turns (eastern cliff cave track, public front entrance, western rear cargo entrance) before crossing the foggy Mistwater corridor to just south of Dead Man's Curve, while eastbound crosses living coastal woodland toward Ilyrath. The Shroud fractures overland travel across isolated pockets."
+  spatial_notes: "Macro scale spanning hundreds of miles with a closed southern coastline (no southern peninsula) and clean single-channel coastal estuaries (no oversized deltas or continent-eating marshes). Compact SW Drowned March (Reedhook) is distinct from both The Drowned Coast and The Harrowed Verge. Compact inland SE Harrowed Verge / Lands (Vael-Solaar) does not cover the entire SE coast; Cliffharbor / The Drowned Coast lies on the jagged dark sea-cliff coast northeast of The Harrowed Verge."
 population:
   resident_ids: []
   creature_ids: []

@@ -1594,6 +1594,75 @@ footer p {
 }
 
 
+/* Official Commercial Suite Return Link (Tools.agromancy.com) */
+.masthead-nav-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin-bottom: 0.75rem;
+}
+
+.agromancy-suite-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.38rem 0.75rem;
+  border-radius: 7px;
+  background: var(--panel-strong);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  line-height: 1.1;
+  width: fit-content;
+  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
+}
+
+.agromancy-suite-link:hover {
+  border-color: var(--copper-bright);
+  background: rgba(209, 154, 102, 0.16);
+  box-shadow: 0 0 0 1px rgba(239, 178, 118, 0.25);
+}
+
+.agromancy-suite-link:focus-visible {
+  outline: 2px solid var(--copper-bright);
+  outline-offset: 2px;
+}
+
+.suite-link-icon {
+  color: var(--copper-bright);
+  flex-shrink: 0;
+}
+
+.suite-link-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+
+.suite-link-eyebrow {
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.suite-link-domain {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.agromancy-suite-link:hover .suite-link-domain {
+  color: var(--copper-bright);
+}
+
+.masthead-nav-stack .main-hub-link {
+  margin-bottom: 0;
+}
+
 /* UNIVERSAL MAIN HUB NAVIGATION BUTTON */
 .main-hub-link {
   display: inline-flex;

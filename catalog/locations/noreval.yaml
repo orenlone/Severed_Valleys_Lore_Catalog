@@ -1,0 +1,86 @@
+schema_version: 2
+id: location.severed-valleys.noreval
+record_type: location
+title: "Noreval — The Unlit North"
+aliases:
+- "Noreval"
+- "The Unlit North"
+status: draft
+visibility: gm-only
+summary: "Separate northern arctic continent connected to north-central The Vael via a narrow sub-arctic rocky/tundra land bridge leading northeastward to The Frost-Neck, with snow and ice kept restrained for playable travel."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- "Noreval"
+- "The Unlit North"
+- "The Frost-Neck"
+- "Frost-Neck"
+- "land bridge"
+tags:
+- continent
+- macro-geography
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.the-vael
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: docs/logs/canon-decisions/decision-20261229-the-vael-continent-layout-and-cliffharbor.md
+  ingestion_batch_id: null
+  locator: Decision, section 1
+  evidence_kind: operator-ruling
+  notes: Establishes Noreval as a separate northern land, The Frost-Neck as its southern sub-arctic belt, and a narrow land bridge from The Vael; the record remains draft.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - docs/logs/canon-decisions/decision-20261229-the-vael-continent-layout-and-cliffharbor.md
+  ingestion_batch_ids: []
+  creator: ''
+  source: Operator continental layout ruling recorded in decision-20261229-the-vael-continent-layout-and-cliffharbor.
+  created_or_acquired: '2026-12-29'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created draft continent record linking The Frost-Neck and Noreval — The Unlit North to The Vael per 2026-12-29 layout decision.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Draft northern land record based on decision-20261229-the-vael-continent-layout-and-cliffharbor. The Frost-Neck is its southern belt. Detailed arctic regions, biomes, settlements, and encounters remain undeveloped."
+geography:
+  location_kind: continent
+  parent_location_id: location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.the-vael
+  biomes:
+  - name: sub-arctic rocky tundra
+    role: primary
+    notes: The Frost-Neck transition belt; keep snow and ice restrained so routes remain playable and traversable.
+  access_notes: "Connected to the north-central coast of The Vael (slightly west of center) by a narrow sub-arctic rocky/tundra land bridge trending northeastward into The Frost-Neck."
+  spatial_notes: "Separate northern continent north-northeast of The Vael. Its southern sub-arctic belt is The Frost-Neck."
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: "Draft northern land connected to The Vael by a narrow land bridge leading into its southern Frost-Neck belt; detailed lore and sub-regions remain undefined."
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

@@ -49,7 +49,6 @@ geography:
   parent_location_id: location.severed-valleys.severed-valleys
   child_location_ids:
   - location.severed-valleys.ashen-wastes
-  - location.severed-valleys.drowned-coast
   contained_location_ids: []
   connected_location_ids: []
   biomes: []

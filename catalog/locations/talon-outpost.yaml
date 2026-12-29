@@ -13,6 +13,7 @@ collection_ids:
 - severed-valleys
 location_ids:
 - location.severed-valleys.severed-valleys
+- location.severed-valleys.the-vael
 - location.severed-valleys.eagles-nest
 area_ids: []
 keywords:
@@ -47,6 +48,7 @@ provenance:
   source_asset_id: null
   transformations:
   - Created canonical location record for Talon Outpost (formerly Eagle's Nest Outpost / Vael Outpost) per operator ruling.
+  - "Updated 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor (T-junction south of Talon, three westbound turns past Vey's shelf, eastbound road to Ilyrath)."
   notes: ''
 publication:
   intended_game: None
@@ -66,8 +68,8 @@ geography:
   - name: sub-alpine timberline shelf
     role: primary
     notes: Positioned below the high crags of Mount Vey along the road from Eagle's Nest.
-  access_notes: "Reached from Eagle's Nest via the High Alpine road across Needlewash Gorge; connects eastward past The Crossroads Stone to the front gatehouse of Vey's Fortress (1A-v3)."
-  spatial_notes: "Near Vey's Fortress and the deep valley of Elen-Solaar; hundreds of miles removed from Blackwood Basin."
+  access_notes: "Stands on the north-south mountain road south of Eagle's Nest and a short distance north of the T-junction with the east-west regional road. Westbound from the T-junction (north of Vey's cliff shelf), the road passes three separate southbound turns in order: (1) closest to the T, an inconspicuous dirt track to the concealed east-side cave approaches below the eastern cliff edge (1D-v1; no west-side cave), (2) the public/customer upper-terrace front entrance to Vey's Fortress (1A-v3), and (3) farther west, the rear cargo/service entrance — then continues far west across the foggy Mistwater wet corridor to join a small access road just south of Dead Man's Curve. Eastbound crosses living eastern coastal woodland north of Elen-Solaar toward Ilyrath."
+  spatial_notes: "Walled roadside outpost compound (guardhouse/bell tower, The Wayfarer's Rest inn, smithy, merchant stalls, Talon Cloudhook hoist) north of the T-junction on the granite-and-slate eastern Alpine mountainside, northeast of Vey's pale-limestone cliff shelf and the lower Elen-Solaar valley; hundreds of miles east of Blackwood Basin and Ironwood Forest."
 population:
   resident_ids: []
   creature_ids: []

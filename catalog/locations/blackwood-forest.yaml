@@ -51,8 +51,8 @@ geography:
   - name: rain-soaked black-pine forest
     role: primary
     notes: "Spans hundreds of miles across the realm."
-  access_notes: "Connected internally by logging roads and long-distance fog-corridors across hundreds of miles."
-  spatial_notes: "Hundreds of miles across (not 15 miles). Far removed from the Alpine mountain range (Eagle's Nest, Talon Outpost, Vey's Fortress), Vael-Solaar, and the Harrowed Verge."
+  access_notes: "Connected internally by logging roads and long-distance fog-corridors across hundreds of miles. North of Oakhaven, continuous dark-pine woodland passes through natural wooded openings in the western mountain ridges directly into northwestern Ironwood Forest."
+  spatial_notes: "Hundreds of miles across (not 15 miles), extending continuously northward through wooded western ridge passes from Oakhaven into NW Ironwood Forest without a bare rock barrier. Far removed from the Alpine mountain range (Eagle's Nest, Talon Outpost, Vey's Fortress), Vael-Solaar, and the Harrowed Verge."
 population:
   resident_ids: []
   creature_ids: []

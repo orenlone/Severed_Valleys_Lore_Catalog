@@ -12,6 +12,7 @@ collection_ids:
 - severed-valleys
 location_ids:
 - location.severed-valleys.severed-valleys
+- location.severed-valleys.the-vael
 area_ids: []
 keywords:
 - "Vey's Dungeon"
@@ -95,7 +96,8 @@ provenance:
   ownership_or_license: operator-supplied
   source_asset_id: null
   transformations:
-  - Reconciled with operator lore rulings: Vey's corrupt former friend upstairs with local thieves and mercenaries, Fire Elemental upper-room heist mechanics, Syndicate rear-pass operations, and complete removal of Idea Group maps (1E-v1, 1F-v1, 1H-v1).
+  - "Reconciled with operator lore rulings: Vey's corrupt former friend upstairs with local thieves and mercenaries, Fire Elemental upper-room heist mechanics, Syndicate rear-pass operations, and complete removal of Idea Group maps (1E-v1, 1F-v1, 1H-v1)."
+  - "Updated 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor (parented under The Vael; local limestone shelf, two low surface buildings, three Talon T-junction turns)."
   notes: ''
 publication:
   intended_game: None
@@ -103,7 +105,7 @@ publication:
 notes: "Magister Aurel Vey allowed one former friend to run a business out of the upper levels (1A-v3 and 1B-v1) so long as they stayed upstairs. Over the years, the friend became corrupt and hired local thieves and mercenaries. Vey has no love for the upstairs crew and would prefer they be cleared out, though the party probably does not meet Vey unless they descend into the deeper levels (1C-v1) and look for him. Meanwhile, a few operatives of the low-profile Syndicate operate primarily through the rear cliff pass (1D-v1) and a secret lab behind the 1A-v3 barracks. Former Idea Group maps (1E-v1, 1F-v1, 1H-v1) have been completely decoupled and stripped of all Vey references."
 geography:
   location_kind: dungeon
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids:
@@ -111,11 +113,11 @@ geography:
   - location.severed-valleys.elen-solaar
   - location.severed-valleys.harrowed-verge
   biomes:
-  - name: high alpine crags
+  - name: local pale-limestone cliff shelf
     role: primary
-    notes: Fortified stone complex built into the sheer cliffs of Mount Vey.
-  access_notes: "Front approach ascends from Talon Outpost via The Crossroads Stone to the 1A-v3 gatehouse overlooking the deep valley of Elen-Solaar; rear cliff pass (1D-v1) connects to the subterranean cavern (1C-v1) and descends south toward the Harrowed Verge and Vael-Solaar."
-  spatial_notes: "Active Vey's Fortress consists of five maps: 1A-v3 (front gatehouse/intake), 1B-v1 (upper trade hall and elemental boiler), 1C-v1 (Vey's botanical lower threshold), 1D-v1 (rear cliff pass and Syndicate hoist), and 1G-v1 (sealed utility and armory vault)."
+    notes: High local pale-limestone shelf set within the wider granite-and-slate Alpine ranges, overlooking the much lower wooded Elen-Solaar valley.
+  access_notes: "Southwest of the T-junction south of Talon Outpost. Westbound along the regional road north of the shelf, three separate southbound turns serve the site in order: (1) closest to the T, an inconspicuous dirt track to the concealed east-side cave approaches below the eastern cliff edge (1D-v1; no west-side cave); (2) the public/customer upper-terrace front entrance (1A-v3); and (3) farther west, the rear cargo/service entrance. To the south, the eastern descent passes the tiny sunlit Elven Highland Meadow directly above the fortified stone gatehouse leading into the compact inland Harrowed Verge / Lands (West Ravine Gate is separate to the west)."
+  spatial_notes: "High shelf with two modest low horizontal elven surface residence/work buildings (1A-v3 west, 1B-v1 east) and NO tall surface tower; subterranean complex lies below. Active Vey's Fortress consists of five maps: 1A-v3 (front gatehouse/intake), 1B-v1 (upper trade hall and elemental boiler), 1C-v1 (Vey's botanical lower threshold), 1D-v1 (rear cliff pass and Syndicate hoist), and 1G-v1 (sealed utility and armory vault)."
 population:
   resident_ids:
   - npc.severed-valleys.aurel-vey

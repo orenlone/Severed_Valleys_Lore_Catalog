@@ -12,6 +12,7 @@ collection_ids:
 - severed-valleys
 location_ids:
 - location.severed-valleys.severed-valleys
+- location.severed-valleys.the-vael
 area_ids: []
 keywords:
 - "Elen-Solaar"
@@ -43,6 +44,7 @@ provenance:
   source_asset_id: null
   transformations:
   - Created canonical location record for the ancient elven valley ruins of Elen-Solaar per operator ruling.
+  - "Updated 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor (parented under The Vael; lower wooded valley beneath Vey's shelf with living coastal woods east)."
   notes: ''
 publication:
   intended_game: None
@@ -50,7 +52,7 @@ publication:
 notes: "Elen-Solaar ('The Sunken Halls of the Star-Weavers') is an ancient elven ruin complex situated in the deep valley below Vey's Fortress."
 geography:
   location_kind: location
-  parent_location_id: location.severed-valleys.severed-valleys
+  parent_location_id: location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
   connected_location_ids:
@@ -60,8 +62,8 @@ geography:
   - name: mist-choked mountain valley
     role: primary
     notes: Deep chasm floor beneath the high crags of Mount Vey.
-  access_notes: "Overlooked by the western cliffs and bridge-spans approaching Vey's Fortress."
-  spatial_notes: "Located in the deep valley below Vey's Fortress."
+  access_notes: "Overlooked from the much higher local pale-limestone shelf of Vey's Fortress. Living eastern coastal woodland lies north and east of the valley without a mountain barrier, crossed by the regional road east toward Ilyrath."
+  spatial_notes: "Deep lower wooded valley beneath Vey's pale-limestone shelf, distinct from the tiny sunlit Elven Highland Meadow above the eastern Harrowed gate and distinct from Vael-Solaar farther south."
 population:
   resident_ids: []
   creature_ids: []

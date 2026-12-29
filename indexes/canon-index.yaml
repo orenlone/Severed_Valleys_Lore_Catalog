@@ -11,7 +11,7 @@ runtime_target: None
 publication_target: None
 handoff_target: None
 consumer_relationship: None
-last_updated: '2026-11-12'
+last_updated: '2026-12-29'
 mandatory_context: []
 records:
 - id: asset.severed-valleys.token-ada-rell
@@ -4045,8 +4045,8 @@ records:
   - token
   - token-backed
   - visual-source-of-truth
-  summary: Accepted canonical NPC token for Naelia Caelith (High Elf Woman; pack-mule and draft-beast
-    wrangler, harness repair specialist.).
+  summary: Accepted canonical NPC token for Naelia Caelith (High Elf Woman; pack-mule
+    and draft-beast wrangler, harness repair specialist.).
   adventure_facets: null
 - id: asset.severed-valleys.token-nella-brine
   path: catalog/assets/token-nella-brine.yaml
@@ -6800,18 +6800,23 @@ records:
   record_type: concept
   title: Agromancy
   aliases: []
-  status: draft
+  status: canon
   collection_ids:
   - severed-valleys
   location_ids:
-  - location.severed-valleys.unassigned
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - Agromancy
+  - Agromancers
+  - The Shroud
+  - Dimensional Separation
   tags:
   - lore-concept
-  summary: An occult discipline founded on the mathematical structure of consciousness
-    and its relationships with manifested reality.
+  - world-rule
+  summary: The wizardry and mathematical reality-working discipline practiced by the
+    Agromancers to split the connection between Gar-De-Shah's dimension and the physical
+    world around The Vael.
   adventure_facets: null
 - id: concept.severed-valleys.mathematical-structure-of-consciousness
   path: catalog/concepts/mathematical-structure-of-consciousness.yaml
@@ -8633,6 +8638,7 @@ records:
   - severed-valleys
   location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - dead pines
@@ -8716,22 +8722,27 @@ records:
   aliases:
   - Area 4
   - Cliffharbor and the Drowned Maritime Reach
+  - Cliffharbor
   status: canon
   collection_ids:
   - severed-valleys
   location_ids:
-  - location.severed-valleys.unassigned
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - black sea
   - lighthouses
   - coastal horror
+  - Cliffharbor
+  - Jonas's Lighthouse
   tags:
   - region
   - coast
   - area
-  summary: A jagged coast above a black sea, marked by decaying lighthouse towns,
-    deep-sea threats, and creeping madness.
+  summary: A jagged dark sea-cliff coastline on The Vael northeast of The Harrowed
+    Verge, marked by Cliffharbor's decaying breakwater pier, whaling docks, tidal
+    caves, Jonas's Lighthouse, and an offshore wrecked flagship hull.
   adventure_facets: null
 - id: location.severed-valleys.drowned-march
   path: catalog/locations/drowned-march.yaml
@@ -8756,9 +8767,10 @@ records:
   - region
   - wetland
   - the-vael
-  summary: A broad, distant basin-side wetland corridor on The Vael traversed by sinking
-    raised causeways and marsh communities, completely distinct from The Drowned Coast
-    and The Ashen Wastes and far removed from the Harrowed Verge and Alpine sector.
+  summary: A compact, distant basin-side wetland corridor in southwestern The Vael
+    traversed by sinking raised causeways and marsh communities, completely distinct
+    from The Drowned Coast and The Ashen Wastes and far removed from the Harrowed
+    Verge and Alpine sector.
   adventure_facets: null
 - id: location.severed-valleys.eagles-nest
   path: catalog/locations/eagles-nest.yaml
@@ -8772,6 +8784,7 @@ records:
   - severed-valleys
   location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - Eagle's Nest
@@ -8799,6 +8812,7 @@ records:
   - severed-valleys
   location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - Elen-Solaar
@@ -8890,23 +8904,28 @@ records:
   title: The Harrowed Verge
   aliases:
   - Harrowed Verge
+  - The Harrowed Lands
+  - Harrowed Lands
   status: canon
   collection_ids:
   - severed-valleys
   location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - Harrowed Verge
+  - The Harrowed Lands
   - undead
   - Vael-Solaar
   tags:
   - region
   - undead
   - gothic-horror
-  summary: An undead-blighted region located directly south of Vey's Fortress beyond
-    the southern mountain pass and curtain wall, situated near the ancient ruins of
-    Vael-Solaar.
+  summary: A compact, inland undead-blighted region located directly south of Vey's
+    Fortress beyond the eastern gatehouse, near Vael-Solaar and Sanctuary of the Broken
+    Vigil, buffered from the living southeastern coast and southwest of Cliffharbor
+    / The Drowned Coast.
   adventure_facets: null
 - id: location.severed-valleys.ironwood-canopy-outpost
   path: catalog/locations/ironwood-canopy-outpost.yaml
@@ -9009,6 +9028,7 @@ records:
   - severed-valleys
   location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - Needlewash Gorge
@@ -9017,8 +9037,35 @@ records:
   tags:
   - area
   - alpine
-  summary: A deep, wind-scoured chasm in the massive Alpine mountain range below Eagle's
-    Nest, spanned by the High Alpine road leading toward Talon Outpost and Vey's Fortress.
+  summary: A deep, wind-scoured granite-and-slate alpine gorge reached from the road
+    continuing north of Eagle's Nest; the settlement overlooks a separate ravine that
+    eventually leads to the gorge.
+  adventure_facets: null
+- id: location.severed-valleys.noreval
+  path: catalog/locations/noreval.yaml
+  record_type: location
+  title: Noreval — The Unlit North
+  aliases:
+  - Noreval
+  - The Unlit North
+  status: draft
+  collection_ids:
+  - severed-valleys
+  location_ids:
+  - location.severed-valleys.severed-valleys
+  area_ids: []
+  keywords:
+  - Noreval
+  - The Unlit North
+  - The Frost-Neck
+  - Frost-Neck
+  - land bridge
+  tags:
+  - continent
+  - macro-geography
+  summary: Separate northern arctic continent connected to north-central The Vael
+    via a narrow sub-arctic rocky/tundra land bridge leading northeastward to The
+    Frost-Neck, with snow and ice kept restrained for playable travel.
   adventure_facets: null
 - id: location.severed-valleys.oakhaven
   path: catalog/locations/oakhaven.yaml
@@ -9133,6 +9180,7 @@ records:
   - severed-valleys
   location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - Reliquary Road
@@ -9324,6 +9372,7 @@ records:
   - severed-valleys
   location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   - location.severed-valleys.eagles-nest
   area_ids: []
   keywords:
@@ -9400,6 +9449,10 @@ records:
   - Sun-Light
   - Dawn-Light
   - Severed Valleys
+  - Frost-Neck
+  - Noreval
+  - Cliffharbor
+  - Ironwood Forest
   tags:
   - continent
   - macro-geography
@@ -9462,6 +9515,7 @@ records:
   - severed-valleys
   location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - Vael-Solaar
@@ -9486,6 +9540,7 @@ records:
   - severed-valleys
   location_ids:
   - location.severed-valleys.severed-valleys
+  - location.severed-valleys.the-vael
   area_ids: []
   keywords:
   - Vey's Dungeon
@@ -14890,7 +14945,7 @@ records:
 - id: npc.severed-valleys.vezha-the-fox-kethari
   path: catalog/npcs/vezha-the-fox-kethari.yaml
   record_type: npc
-  title: Vezha The Fox Kethari
+  title: Vezha "The Fox" Kethari
   aliases:
   - Vezha The Fox Kethari
   status: canon
@@ -16092,7 +16147,7 @@ records:
   - shattering
   summary: The mysterious elves tied to Vael-Solaar believed they came from another
     star in the sky and sought to return through a portal; it is rumored that their
-    collaboration with the Agromancers to blind Gar-De-Shah—and their destruction of
-    the star-portal so they could not be followed—accidentally triggered the dimensional
+    collaboration with the Agromancers to blind Gar-De-Shah—and their destruction
+    of the star-portal so they could not be followed—accidentally triggered the dimensional
     feedback loop that caused the Shattering.
   adventure_facets: null

@@ -61,8 +61,8 @@ geography:
   - location.severed-valleys.the-leaky-flagon
   connected_location_ids: []
   biomes: []
-  access_notes: ''
-  spatial_notes: ''
+  access_notes: 'Ordinary basin roads lead SW to Fallow Family Farmstead and Reed Family Cattle Grounds, SE downstream to Miller''s Watermill and The Mud-Markets, NE to Old Ada-Rell Estate, east to Spore-scarred Logging Camp and Limber Flumes, west to Thorne''s Folly, and north through wooded mountain openings into NW Ironwood Forest and the Reliquary ascent.'
+  spatial_notes: 'Western Blackwood Basin settlement at the river confluence. Per decision-20261229-the-vael-continent-layout-and-cliffharbor, dark-pine woodland extends continuously north of Oakhaven through natural wooded passes in the western mountain ridges directly into the broad northwestern Ironwood Forest, and downstream rivers drain via clean single-channel coastal estuaries without oversized deltas.'
 population:
   resident_ids:
   - npc.severed-valleys.amra-pell

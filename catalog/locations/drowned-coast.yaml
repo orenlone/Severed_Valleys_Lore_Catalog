@@ -5,24 +5,29 @@ title: The Drowned Coast
 aliases:
 - Area 4
 - Cliffharbor and the Drowned Maritime Reach
+- Cliffharbor
 status: canon
 visibility: gm-only
-summary: A jagged coast above a black sea, marked by decaying lighthouse towns, deep-sea
-  threats, and creeping madness.
+summary: A jagged dark sea-cliff coastline on The Vael northeast of The Harrowed Verge, marked by Cliffharbor's decaying breakwater pier, whaling docks, tidal caves, Jonas's Lighthouse, and an offshore wrecked flagship hull.
 collection_ids:
 - severed-valleys
 location_ids:
-- location.severed-valleys.unassigned
+- location.severed-valleys.severed-valleys
+- location.severed-valleys.the-vael
 keywords:
 - black sea
 - lighthouses
 - coastal horror
+- Cliffharbor
+- Jonas's Lighthouse
 tags:
 - region
 - coast
 - area
 canon_dependencies: []
-related_ids: []
+related_ids:
+- location.severed-valleys.the-vael
+- location.severed-valleys.harrowed-verge
 source_manuscripts:
 - manuscript.severed-valleys.blackwood-basin-world-setting-source
 - manuscript.severed-valleys.hemingway-severed-valleys
@@ -56,20 +61,25 @@ provenance:
   source_asset_id: null
   transformations:
   - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Updated on 2026-12-29 per decision-20261229-the-vael-continent-layout-and-cliffharbor placing The Drowned Coast / Cliffharbor on The Vael northeast of The Harrowed Verge / Lands.
   notes: ''
 publication:
   intended_game: None
   foundry_targets: []
-notes: ''
+notes: "Per decision-20261229-the-vael-continent-layout-and-cliffharbor, The Drowned Coast (incorporating Cliffharbor) sits on The Vael's rugged dark sea-cliff coastline northeast of The Harrowed Verge / Lands, between the Harrowed eastern flank and the living eastern coastal woodland toward Ilyrath. Features include a tiny decaying stone breakwater pier and whaling docks, dark sea-level tidal caves, tiny cliffside Jonas's Lighthouse, and the offshore silhouette of an ancient wrecked/petrified flagship hull. Distinct from The Drowned March (SW wetland corridor)."
 geography:
   location_kind: area
-  parent_location_id: location.severed-valleys.unassigned
+  parent_location_id: location.severed-valleys.the-vael
   child_location_ids: []
   contained_location_ids: []
-  connected_location_ids: []
-  biomes: []
-  access_notes: ''
-  spatial_notes: ''
+  connected_location_ids:
+  - location.severed-valleys.harrowed-verge
+  biomes:
+  - name: jagged dark sea cliffs
+    role: primary
+    notes: Rugged cliff coastline above deep stormy waters with tidal caves, stone breakwater pier, whaling docks, and cliffside Jonas's Lighthouse.
+  access_notes: "Reached overland along the eastern coastal approaches between Ilyrath's woodland corridor and The Harrowed Verge, or by hazardous coastal sailing past the offshore flagship wreck."
+  spatial_notes: "On The Vael's eastern/southeastern shoulder northeast of the compact inland Harrowed Verge / Lands; completely distinct from the southwestern Drowned March."
 population:
   resident_ids: []
   creature_ids: []
@@ -85,7 +95,7 @@ maps:
   other_map_asset_ids: []
   map_revision_notes: ''
 current_condition:
-  summary: ''
+  summary: "Declining cliffside port and dark sea-cliff reach northeast of The Harrowed Verge, marked by storm-worn piers, tidal caves, Jonas's Lighthouse, and the offshore wrecked flagship hull."
   effective_from_event_id: null
   source_references: []
   notes: ''
