@@ -25,7 +25,6 @@ related_ids: []
 source_manuscripts:
 - manuscript.severed-valleys.severed-valleys-core-lore-source
 - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
-- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
 asset_ids:
 - asset.severed-valleys.token-snarf
 conflict_ids: []
@@ -45,11 +44,6 @@ source_references:
   locator: Snarf adventure material
   evidence_kind: aggregated
   notes: ''
-- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
-  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
-  locator: entire supporting manuscript
-  evidence_kind: direct
-  notes: Supporting or comparison evidence; higher-authority reconciled lore controls the structured summary.
 claims: []
 provenance:
   source_type: source-extraction
@@ -57,7 +51,6 @@ provenance:
   - manuscripts/sources/lore/severed-valleys-core-lore-source.md
   - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
   - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
-  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
   ingestion_batch_ids:
   - ingest-20260809-main-lore-npcs-tokens
   creator: ''

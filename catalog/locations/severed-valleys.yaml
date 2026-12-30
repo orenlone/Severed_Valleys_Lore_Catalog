@@ -22,7 +22,6 @@ related_ids: []
 source_manuscripts:
 - manuscript.severed-valleys.severed-valleys-core-lore-source
 - manuscript.severed-valleys.blackwood-basin-world-setting-source
-- manuscript.severed-valleys.hemingway-severed-valleys
 - manuscript.severed-valleys.ravenloft-comparison-and-redefinition-source
 asset_ids: []
 conflict_ids: []
@@ -37,12 +36,6 @@ source_references:
   locator: THE SEVERED VALLEYS
   evidence_kind: direct
   notes: ''
-- source_path: manuscripts/sources/adventures/hemingway-severed-valleys.md
-  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
-  locator: entire supporting manuscript
-  evidence_kind: direct
-  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
-    the structured summary.
 - source_path: manuscripts/sources/lore/ravenloft-comparison-and-redefinition-source.md
   ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
   locator: entire supporting manuscript
@@ -55,7 +48,6 @@ provenance:
   source_paths:
   - manuscripts/sources/lore/severed-valleys-core-lore-source.md
   - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
-  - manuscripts/sources/adventures/hemingway-severed-valleys.md
   - manuscripts/sources/lore/ravenloft-comparison-and-redefinition-source.md
   ingestion_batch_ids:
   - ingest-20260809-main-lore-npcs-tokens

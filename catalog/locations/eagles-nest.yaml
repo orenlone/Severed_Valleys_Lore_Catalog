@@ -31,7 +31,8 @@ related_ids:
 - npc.severed-valleys.scholar-lyra-vance
 - npc.severed-valleys.corbin-the-rat
 - map.severed-valleys.1g-v1
-source_manuscripts: []
+source_manuscripts:
+- manuscript.severed-valleys.vael-places-and-alpine-settlements
 asset_ids: []
 conflict_ids: []
 source_references:

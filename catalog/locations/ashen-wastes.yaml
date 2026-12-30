@@ -25,7 +25,6 @@ canon_dependencies: []
 related_ids: []
 source_manuscripts:
 - manuscript.severed-valleys.blackwood-basin-world-setting-source
-- manuscript.severed-valleys.hemingway-severed-valleys
 - manuscript.severed-valleys.area-geography-breakdown
 asset_ids: []
 conflict_ids: []
@@ -35,18 +34,11 @@ source_references:
   locator: The Ashen Wastes
   evidence_kind: direct
   notes: ''
-- source_path: manuscripts/sources/adventures/hemingway-severed-valleys.md
-  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
-  locator: entire supporting manuscript
-  evidence_kind: direct
-  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
-    the structured summary.
 claims: []
 provenance:
   source_type: source-extraction
   source_paths:
   - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
-  - manuscripts/sources/adventures/hemingway-severed-valleys.md
   ingestion_batch_ids:
   - ingest-20260809-main-lore-npcs-tokens
   creator: ''

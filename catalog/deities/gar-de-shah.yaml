@@ -35,7 +35,6 @@ related_ids:
 source_manuscripts:
 - manuscript.severed-valleys.severed-valleys-core-lore-source
 - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
-- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
 asset_ids: []
 conflict_ids: []
 source_references:
@@ -49,11 +48,6 @@ source_references:
   locator: COSMIC / SHROUD ENTITIES
   evidence_kind: direct
   notes: Supporting entity summary; the operator's later classification ruling controls the record type.
-- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
-  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
-  locator: entire supporting manuscript
-  evidence_kind: direct
-  notes: Supporting or comparison evidence; higher-authority reconciled lore controls the structured summary.
 - source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
   ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
   locator: 'Adventure 71: The Dreaming God > Gar De Shah'
@@ -90,7 +84,6 @@ provenance:
   source_paths:
   - manuscripts/sources/lore/severed-valleys-core-lore-source.md
   - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
-  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
   - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
   - docs/logs/canon-decisions/decision-20260809-deity-record-model-and-classifications.md
   ingestion_batch_ids:

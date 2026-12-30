@@ -31,7 +31,6 @@ canon_dependencies: []
 related_ids: []
 source_manuscripts:
 - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
-- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
 asset_ids:
 - asset.severed-valleys.token-damon-the-initiate
 conflict_ids: []
@@ -41,18 +40,11 @@ source_references:
   locator: Damon the Initiate
   evidence_kind: direct
   notes: ''
-- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
-  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
-  locator: entire supporting manuscript
-  evidence_kind: direct
-  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
-    the structured summary.
 claims: []
 provenance:
   source_type: source-extraction
   source_paths:
   - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
-  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
   ingestion_batch_ids:
   - ingest-20260809-main-lore-npcs-tokens
   - ingest-20260910-blackwood-basin-volume-1-reconciliation
